@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
+
+- [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-11-29
+
+- [Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)](https://yumfam.com/buffets/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
+
 - [Shenzhen Greater China Sheraton Buffet — Lunch for 1 Adult + 1 Child from ¥138 (≈$19)](https://yumfam.com/buffets/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
 
 - [Shenzhen MGallery Seafood Buffet Dinner for Two from ¥358 (≈$50)](https://yumfam.com/buffets/shenzhen-mgallery-seafood-buffet/) — 2026-11-27
@@ -62,8 +68,6 @@
 - [Xiamen Haiyue Shanzhuang — 5-Visit Buffet Pass from ¥666 (≈$93): Lunch or Dinner, Weekends OK](https://yumfam.com/buffets/xiamen-haiyue-shanzhuang-buffet-pass/) — 2026-10-16
 
 - [Xiamen Millennium Harbourview Hotel — 1 Adult + 1 Kid Buffet ¥198 (≈$28), Weekends No Surcharge](https://yumfam.com/buffets/xiamen-millennium-harbourview-buffet/) — 2026-10-16
-
-- [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥138 (≈$19), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-10-16
 
 - [Foshan Marriott Zhen Chu — Dinner Buffet from ¥279 (≈$39) for 1 Adult + 1 Kid (Wed/Thu/Sun)](https://yumfam.com/buffets/foshan-marriott-zhenchu-dinner-buffet/) — 2026-10-14
 

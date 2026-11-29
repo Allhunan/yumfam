@@ -5,6 +5,34 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)](https://yumfam.com/buffets/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
+
+- [Xiamen Tianyuan Hotel Buffet](https://yumfam.com/go/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
+
+- [Xiamen Sheraton Buffet](https://yumfam.com/go/xiamen-sheraton-buffet-weekend/) — 2026-11-29
+
+- [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-11-29
+
+- [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
+
+- [Xiamen Kempinski Afternoon Tea Buffet](https://yumfam.com/go/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
+
+- [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
+
+- [Suzhou Candy World](https://yumfam.com/go/suzhou-candy-world/) — 2026-11-29
+
+- [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
+
+- [Shenzhen Apsaras Qixingwan Yacht Hotel](https://yumfam.com/go/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
+
+- [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
+
+- [Ningxia Desert Ice & Snow Family Tour](https://yumfam.com/go/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
+
+- [Foshan Sanshui Phoenix Hotel — Forest Hot Springs + Breakfast for 2 Adults + 2 Kids from ¥398 (≈$55)](https://yumfam.com/resorts/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
+
+- [Foshan Sanshui Phoenix Hot Spring Hotel](https://yumfam.com/go/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
+
 - [Xinxing Chanquan Hot Spring Resort — Zen Retreat + Unlimited Hot Springs from ¥999 (≈$139)](https://yumfam.com/resorts/xinxing-chanquan-hot-spring-resort/) — 2026-11-28
 
 - [Xinxing Chanquan Hot Spring Resort](https://yumfam.com/go/xinxing-chanquan-hot-spring-resort/) — 2026-11-28
@@ -36,32 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Shanghai Sun Island Resort Stay — Island Room + Forest Hot Spring from ¥699 (≈$97)](https://yumfam.com/resorts/shanghai-sun-island-resort-stay-hot-spring/) — 2026-11-27
 
 - [Shanghai Sun Island Resort Stay](https://yumfam.com/go/shanghai-sun-island-resort-stay-hot-spring/) — 2026-11-27
-
-- [Jiaxing Kaiyuan Senbo — 1 Night + Hot Spring or Fantasy Island from ¥799 (≈$111)](https://yumfam.com/resorts/jiaxing-kaiyuan-senbo-xihe-hot-spring/) — 2026-11-27
-
-- [Jiaxing Kaiyuan Senbo](https://yumfam.com/go/jiaxing-kaiyuan-senbo-xihe-hot-spring/) — 2026-11-27
-
-- [Hengdian Film City Family Tour](https://yumfam.com/go/hengdian-film-city-3-day-family-tour/) — 2026-11-27
-
-- [Hengdian Film City — 3 Days / 2 Nights + 9 Attractions from ¥1,478 (≈$205)](https://yumfam.com/family-packages/hengdian-film-city-3-day-family-tour/) — 2026-11-27
-
-- [China Hotel Buffets with Kids: What to Expect (and What to Pay)](https://yumfam.com/guides/china-hotel-buffets-with-kids-guide/) — 2026-11-27
-
-- [Zhangzhou Duoleng Hot Spring Ticket from ¥59.9 (≈$8): 1 Adult + 1 Child, Weekends & Holidays with No Surcharge](https://yumfam.com/resorts/zhangzhou-duoleng-hot-spring-ticket/) — 2026-11-26
-
-- [Zhangzhou Duoleng Hot Spring Ticket — booking page](https://yumfam.com/go/zhangzhou-duoleng-hot-spring-ticket/) — 2026-11-26
-
-- [Xiamen Kempinski Lunch Buffet from ¥156 (≈$22): 2nd-Floor Café by Yundang Lake — 2 Adults Bring 1 Child Under 6 Free](https://yumfam.com/buffets/xiamen-yuanchang-kempinski-lunch-buffet/) — 2026-11-26
-
-- [Xiamen Kempinski Lunch Buffet — booking page](https://yumfam.com/go/xiamen-yuanchang-kempinski-lunch-buffet/) — 2026-11-26
-
-- [Wen'an Hilton 3-Night Family Stay — booking page](https://yumfam.com/go/wenan-green-hilton-3-night-family-stay/) — 2026-11-26
-
-- [Wen'an Hilton 3 Nights from ¥1,299 (≈$180): Family Stay by the Huamei Shengdi Ski Resort — No Surcharge on Weekends, New Year or Spring Festival](https://yumfam.com/resorts/wenan-green-hilton-3-night-family-stay/) — 2026-11-26
-
-- [Tianjin Polar Ocean Hotel from ¥699 (≈$97): Polar Room for 2 Adults + 1 Child with Unlimited Polar Park Entry](https://yumfam.com/resorts/tianjin-polar-ocean-hotel-family-stay/) — 2026-11-26
-
-- [Tianjin Polar Ocean Hotel — booking page](https://yumfam.com/go/tianjin-polar-ocean-hotel-family-stay/) — 2026-11-26
-
-- [Shanghai Sun Island Forest Hot Spring from ¥98 (≈$14): Outdoor Pools, Energy Sweat Rooms, Massage & Tea Break](https://yumfam.com/resorts/shanghai-sun-island-forest-hot-spring/) — 2026-11-26
 

@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
+
 - [Beijing Wukuang Junlan — Winter Family Stay with Super Wings Playland from ¥699 (≈$97)](https://yumfam.com/family-packages/beijing-wukuang-junlan-winter-family-stay/) — 2026-11-28
 
 - [Hengdian Film City — 3 Days / 2 Nights + 9 Attractions from ¥1,478 (≈$205)](https://yumfam.com/family-packages/hengdian-film-city-3-day-family-tour/) — 2026-11-27

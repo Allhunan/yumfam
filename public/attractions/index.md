@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
+
 - [Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)](https://yumfam.com/attractions/xiamen-jimei-guole-park/) — 2026-11-28
 
 - [Xiamen Eye Ferris Wheel from ¥39.9 (≈$6): Air-Conditioned Cabins with 360° Views of Gulangyu](https://yumfam.com/attractions/xiamen-eye-ferris-wheel/) — 2026-11-23

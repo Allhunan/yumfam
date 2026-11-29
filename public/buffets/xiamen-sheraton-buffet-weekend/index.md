@@ -1,20 +1,20 @@
-# Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥138 (≈$19), Weekends & Holidays
+# Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays
 
 - URL: https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/
-- Published: 2026-10-16
-- Updated: 2026-10-16
+- Published: 2026-11-29
+- Updated: 2026-11-29
 
 
-**Deal price: 1 adult + 1 kid (under 1.3 m) buffet — ¥138 (≈$19)** (was ¥298, about 46% of list) · Saturdays & Sundays · ⏰ valid through Dec 30, 2026
+**Deal price: 1 adult + 1 kid (under 1.3 m) buffet — ¥128 (≈$18)** (was ¥298, about 43% of list) · Saturdays & Sundays · ⏰ valid through Jan 31, 2027
 
 The **Xiamen Sheraton** on Jiahe Road in Huli — a 10-minute walk from the metro and right by the SM City mall — runs its all-you-can-eat at the **Ocean Wave Pan-Asian restaurant**. The format Xiamen families keep coming back for is the seafood: much of it is the day's catch, piled up at the seafood station — prawns, shellfish and scallops — next to a circular Japanese counter doing thick-cut sashimi (salmon, octopus, mackerel), a live teppanyaki grill station cooking skewers and meats to order, dozens of Chinese hot dishes and steamed dim sum, double-boiled soups, and a dessert spread with seasonal fruit to finish. Open kitchens and live-cooking counters keep it lively rather than hushed.
 
-This voucher covers **1 adult + 1 kid under 1.3 m**, and the price stays ¥138 on weekends — no Saturday uplift. That makes it one of the simplest family meals in the city: eat, then wander SM City or Yundang Lake afterwards.
+This voucher covers **1 adult + 1 kid under 1.3 m**, and the price stays ¥128 on weekends — no Saturday uplift. That makes it one of the simplest family meals in the city: eat, then wander SM City or Yundang Lake afterwards.
 
-⚠️ **Weekend-only, and dinner is Saturday-only:** the voucher works **Saturdays and Sundays for lunch (11:30–14:00)**; **dinner (17:30–21:00) runs on Saturdays only**. Reserve by phone (0592-5525888) **by 19:00 the day before** at the latest. The deal ends **Dec 30, 2026** — and unused vouchers refund automatically after expiry, or anytime before you reserve.
+⚠️ **Weekend-only:** the voucher works **Saturdays and Sundays for lunch (11:30–14:00) and dinner (17:30–21:00)**. Reserve by phone (0592-5525888) **by 19:00 the day before** at the latest. The deal ends **Jan 31, 2027** — and unused vouchers refund automatically after expiry, or anytime before you reserve.
 
 **Packages**
-- 1 adult + 1 kid (under 1.3 m), lunch Sat–Sun or dinner Sat, no weekend surcharge — **¥138** (≈$19)
+- 1 adult + 1 kid (under 1.3 m), lunch or dinner Sat–Sun, no weekend surcharge — **¥128** (≈$18)
 
 **Good to know**
 - **Taller kids:** a child 1.3–1.4 m pays a top-up of ¥114 (half the door price); over 1.4 m, just grab a second voucher.
@@ -25,7 +25,7 @@ This voucher covers **1 adult + 1 kid under 1.3 m**, and the price stays ¥138 o
 
 ## What guests say
 
-**452 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
+**455 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Unlimited salmon sashimi, durian pizza too, and the Chinese dishes were good as well. Satisfied."
 > — 杨*** · Oct 25, 2025

@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Foshan Sanshui Phoenix Hotel — Forest Hot Springs + Breakfast for 2 Adults + 2 Kids from ¥398 (≈$55)](https://yumfam.com/resorts/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
+
+- [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
+
 - [Anji Licheng Tangquan — Private Hot-Spring Villas from ¥499 (≈$69)](https://yumfam.com/resorts/anji-licheng-tangquan-private-hot-spring-villas/) — 2026-11-28
 
 - [Xinxing Chanquan Hot Spring Resort — Zen Retreat + Unlimited Hot Springs from ¥999 (≈$139)](https://yumfam.com/resorts/xinxing-chanquan-hot-spring-resort/) — 2026-11-28
@@ -126,8 +130,6 @@
 - [Tianjin Jingji Shengguang Hot Spring Resort from ¥499 (≈$69): Hot Spring or Kids' Park, 2-Night Deal ¥719](https://yumfam.com/resorts/tianjin-jingji-shengguang-hot-spring-resort/) — 2026-11-08
 
 - [Dongguan San Zheng Banshan Hotel from ¥399 (≈$56): Garden Rooms, Buffet Meals & a Jungle Water Slide](https://yumfam.com/resorts/dongguan-sanzheng-banshan-hotel/) — 2026-11-07
-
-- [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-05
 
 - [Shenzhen MGallery Fashion Town Hotel from ¥699 (≈$97): Themed Family Room + Breakfast + Kirin Cat Kids' Park](https://yumfam.com/resorts/shenzhen-mgallery-fashion-town-family-hotel/) — 2026-11-05
 
