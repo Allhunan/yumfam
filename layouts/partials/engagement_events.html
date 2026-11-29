@@ -1,0 +1,41 @@
+<script>
+//<![CDATA[
+(function () {
+  function send(name, params) {
+    if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+  }
+  var scrolled = false;
+  function checkScroll() {
+    if (scrolled) { return; }
+    var h = document.documentElement;
+    var total = h.scrollHeight - h.clientHeight;
+    if (total === 0) {
+      scrolled = true;
+      send('scroll_50', { percent_scrolled: 50 });
+      return;
+    }
+    if ((h.scrollTop + h.clientHeight) / h.scrollHeight >= 0.5) {
+      scrolled = true;
+      send('scroll_50', { percent_scrolled: 50 });
+      window.removeEventListener('scroll', checkScroll);
+    }
+  }
+  window.addEventListener('scroll', checkScroll, { passive: true });
+  checkScroll();
+  var visibleMs = 0, lastTs = Date.now(), fired = false;
+  function tick() {
+    if (fired) { return; }
+    var now = Date.now();
+    if (!document.hidden) { visibleMs += now - lastTs; }
+    lastTs = now;
+    if (visibleMs >= 60000) {
+      fired = true;
+      send('engaged_60s', { engagement_seconds: 60 });
+      return;
+    }
+    window.setTimeout(tick, 1000);
+  }
+  window.setTimeout(tick, 1000);
+})();
+//]]>
+</script>
