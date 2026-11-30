@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Qiandao Lake Rezen Hotel from ¥208 (≈$29): Mountain-View Room with Breakfast, Lunch and Dinner Included — up to 4 Nights](https://yumfam.com/resorts/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
+
+- [Tonglu Daye Jinglan Resort Stay from ¥399 (≈$55): New Forest Hotel in Hangzhou's Tonglu County — 1–3 Nights with Breakfast, Afternoon Tea & Craft Class](https://yumfam.com/resorts/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
+
+- [Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs](https://yumfam.com/resorts/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
+
 - [Foshan Sanshui Phoenix Hotel — Forest Hot Springs + Breakfast for 2 Adults + 2 Kids from ¥398 (≈$55)](https://yumfam.com/resorts/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
 
 - [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29

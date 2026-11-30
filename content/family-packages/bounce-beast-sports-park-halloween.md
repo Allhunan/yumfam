@@ -1,7 +1,7 @@
 ---
 title: "Bounce Beast Sports Park Halloween Month from ¥198 (≈$28): Parent-Child Sessions in Shanghai, Hangzhou & Chengdu"
 date: 2026-10-23
-draft: false
+draft: true
 location: "Shanghai / Hangzhou / Chengdu"
 price: "from ¥198 (≈$28)"
 was_price: "¥296"

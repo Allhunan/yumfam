@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Shangri-La Dim-Sum Buffet from ¥128 (≈$18): 9th-Anniversary Deal with an 8-Visit Pass & Peking Duck](https://yumfam.com/buffets/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
+
 - [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
 
 - [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-11-29

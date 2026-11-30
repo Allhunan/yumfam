@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Lingling Halloween from ¥59 (≈$8): Animal Kingdom + Award-Winning Circus Show"
 date: 2026-10-20
-draft: false
+draft: true
 location: "Lingling International Circus, Jimei, Xiamen"
 price: "from ¥59 (≈$8)"
 was_price: "¥140"

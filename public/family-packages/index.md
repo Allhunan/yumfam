@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Qingdao Sunac Ali Adventure Park from ¥49.9 (≈$7): 1 Adult + 1 Child, 5 Play Zones All Day](https://yumfam.com/family-packages/qingdao-sunac-ali-adventure-park/) — 2026-11-30
+
 - [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
 
 - [Beijing Wukuang Junlan — Winter Family Stay with Super Wings Playland from ¥699 (≈$97)](https://yumfam.com/family-packages/beijing-wukuang-junlan-winter-family-stay/) — 2026-11-28
@@ -65,8 +67,6 @@
 
 - [Xiamen Champions Ice Rink ¥148 (≈$21) for 2: 2 Hours on Xiamen's 1,600㎡ Olympic Real-Ice Sheet](https://yumfam.com/family-packages/xiamen-champions-ice-rink/) — 2026-10-24
 
-- [Bounce Beast Sports Park Halloween Month from ¥198 (≈$28): Parent-Child Sessions in Shanghai, Hangzhou & Chengdu](https://yumfam.com/family-packages/bounce-beast-sports-park-halloween/) — 2026-10-23
-
 - [Qiandaohu Powei Yiqu Resort from ¥299 (≈$42)/Night with 3 Daily Meals — Autumn 4-Night Bundle ¥699](https://yumfam.com/family-packages/qiandaohu-powei-yiqu-resort/) — 2026-10-23
 
 - [Shanghai Teddy Bear Jungle Park — ¥69 (≈$10): 9 Play Zones, Kids' Theater, LEGO Tables & DIY Crafts](https://yumfam.com/family-packages/shanghai-teddy-bear-jungle-park/) — 2026-10-23
@@ -80,8 +80,6 @@
 - [Shanghai Yaoxue Snow World + Ice-Snow Hotel from ¥799 (≈$112): 2-Day Snow-Play Passes + Hot Spring + 1 Night — Ski Bundles from ¥999](https://yumfam.com/family-packages/shanghai-yaoxue-ski-lingang-hotel/) — 2026-10-21
 
 - [Disney 100 Years of Wonder Exhibition — China Premiere in Beijing (from ¥108)](https://yumfam.com/family-packages/disney-100-years-exhibition-beijing/) — 2026-10-20
-
-- [Xiamen Lingling Halloween from ¥59 (≈$8): Animal Kingdom + Award-Winning Circus Show](https://yumfam.com/family-packages/xiamen-lingling-halloween-circus/) — 2026-10-20
 
 - [Qiandaohu 3-Night All-Meals Stay from ¥239 (≈$33): JunTing Hotel by Central Lake](https://yumfam.com/family-packages/qiandaohu-junting-3night-all-meals/) — 2026-10-19
 
@@ -114,8 +112,6 @@
 - [Hangzhou Yuan Exploration Hall — 1 Adult + 1 Kid 2-Visit Card ¥399 (≈$55)](https://yumfam.com/family-packages/hangzhou-yuan-exploration-hall/) — 2026-10-07
 
 - [Huzhou Longemont Dreamland — Theme-Park Hotel Stay from ¥479 (≈$67)](https://yumfam.com/family-packages/huzhou-longemont-dreamland-yashi/) — 2026-10-06
-
-- [Hangzhou Rotten Apple Land — Family Theme Park Tickets from ¥99.9](https://yumfam.com/family-packages/hangzhou-rotten-apple-land/) — 2026-10-05
 
 - [Qiandaohu Pure Fun Resort — 2 Nights + Full Board from ¥499](https://yumfam.com/family-packages/qiandaohu-pure-fun-resort/) — 2026-10-05
 

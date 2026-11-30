@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs](https://yumfam.com/resorts/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
+
+- [Zhangzhou Jintangwan Seaside Hot Spring — booking page](https://yumfam.com/go/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
+
+- [Xiamen Shangri-La Dim-Sum Buffet from ¥128 (≈$18): 9th-Anniversary Deal with an 8-Visit Pass & Peking Duck](https://yumfam.com/buffets/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
+
+- [Xiamen Shangri-La Dim-Sum Buffet — booking page](https://yumfam.com/go/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
+
+- [Tonglu Daye Jinglan Resort Stay from ¥399 (≈$55): New Forest Hotel in Hangzhou's Tonglu County — 1–3 Nights with Breakfast, Afternoon Tea & Craft Class](https://yumfam.com/resorts/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
+
+- [Tonglu Daye Jinglan Resort Stay — booking page](https://yumfam.com/go/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
+
+- [Qingdao Sunac Ali Adventure Park from ¥49.9 (≈$7): 1 Adult + 1 Child, 5 Play Zones All Day](https://yumfam.com/family-packages/qingdao-sunac-ali-adventure-park/) — 2026-11-30
+
+- [Qingdao Sunac Ali Adventure Park — booking page](https://yumfam.com/go/qingdao-sunac-ali-adventure-park/) — 2026-11-30
+
+- [Qiandao Lake Rezen Hotel from ¥208 (≈$29): Mountain-View Room with Breakfast, Lunch and Dinner Included — up to 4 Nights](https://yumfam.com/resorts/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
+
+- [Qiandao Lake Rezen Hotel 4-Night Stay — booking page](https://yumfam.com/go/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
+
 - [Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)](https://yumfam.com/buffets/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
 
 - [Xiamen Tianyuan Hotel Buffet](https://yumfam.com/go/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Shenzhen Greater China Sheraton Buffet — Lunch for 1 Adult + 1 Child from ¥138 (≈$19)](https://yumfam.com/buffets/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
 
 - [Shenzhen Greater China Sheraton Buffet](https://yumfam.com/go/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
-
-- [Beijing Wukuang Junlan — Winter Family Stay with Super Wings Playland from ¥699 (≈$97)](https://yumfam.com/family-packages/beijing-wukuang-junlan-winter-family-stay/) — 2026-11-28
-
-- [Beijing Wukuang Junlan — Winter Family Stay](https://yumfam.com/go/beijing-wukuang-junlan-winter-family-stay/) — 2026-11-28
-
-- [Anji Licheng Tangquan — Private Hot-Spring Villas from ¥499 (≈$69)](https://yumfam.com/resorts/anji-licheng-tangquan-private-hot-spring-villas/) — 2026-11-28
-
-- [Anji Licheng Tangquan — Private Hot-Spring Villas](https://yumfam.com/go/anji-licheng-tangquan-private-hot-spring-villas/) — 2026-11-28
-
-- [Zhoushan Kaiyuan Senbo — 1 Night + Water Park from ¥599 (≈$83)](https://yumfam.com/resorts/zhoushan-kaiyuan-senbo-2-night/) — 2026-11-27
-
-- [Zhoushan Kaiyuan Senbo](https://yumfam.com/go/zhoushan-kaiyuan-senbo-2-night/) — 2026-11-27
-
-- [Shenzhen MGallery Seafood Buffet Dinner for Two from ¥358 (≈$50)](https://yumfam.com/buffets/shenzhen-mgallery-seafood-buffet/) — 2026-11-27
-
-- [Shenzhen MGallery Seafood Buffet](https://yumfam.com/go/shenzhen-mgallery-seafood-buffet/) — 2026-11-27
-
-- [Shanghai Sun Island Resort Stay — Island Room + Forest Hot Spring from ¥699 (≈$97)](https://yumfam.com/resorts/shanghai-sun-island-resort-stay-hot-spring/) — 2026-11-27
-
-- [Shanghai Sun Island Resort Stay](https://yumfam.com/go/shanghai-sun-island-resort-stay-hot-spring/) — 2026-11-27
 
