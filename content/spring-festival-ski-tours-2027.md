@@ -2,13 +2,13 @@
 title: "Spring Festival Ski Tours 2027: Shennongjia vs Yichun — Dates, Child Prices & Rules Compared"
 date: 2026-11-19
 draft: false
-description: "Two guided family ski tours with confirmed Spring Festival 2027 departures — Shennongjia (Feb 6–11 and Feb 7–12) and Yichun (Feb 8–13) — compared side by side: child prices, skiing, helmets and rules. Verified against the live booking pages on November 19, 2026."
+description: "Two guided family ski tours with confirmed Spring Festival 2027 departures — Shennongjia (Feb 6–11 and Feb 7–12) and Yichun (Feb 8–13) — compared side by side: child prices, skiing, helmets and rules. Verified against the live booking pages on December 1, 2026."
 cover:
   image: "https://img.xialv.com/uploads/2026/10/09/item_pic1791557798558243.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shennongjia snow family tour — snow forest and ski slopes of Shennongjia"
 ---
 
-Spring Festival 2027 runs **February 5–13**, and it is peak season for family ski trips — the tours below are the two guided family ski tours on the booking platform with **confirmed departures inside the holiday**. Both are 6 days / 5 nights, both are still on sale, and every date and price below was checked against the live booking pages on **November 19, 2026**. Book early: Spring Festival departures sell out first, and both tours need a second confirmation with customer service after you book.
+Spring Festival 2027 runs **February 5–13**, and it is peak season for family ski trips — the tours below are the two guided family ski tours on the booking platform with **confirmed departures inside the holiday**. Both are 6 days / 5 nights, both are still on sale, and every date and price below was checked against the live booking pages on **December 1, 2026**. Book early: Spring Festival departures sell out first, and both tours need a second confirmation with customer service after you book. New Year's Eve is Friday, February 5 — train tickets for February 5 go on sale **January 22** on 12306 (15-day pre-sale, counting the travel day). If you're coming by train, set an alarm for the release: trains around the holiday sell out within minutes.
 
 ## The two tours at a glance
 
