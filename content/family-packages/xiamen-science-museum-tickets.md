@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Science Museum — Multi-Hall Tickets from ¥80 (≈$11): Main Hall + Sea Monster + Kids' Zone + Cinema"
 date: 2026-10-14
-draft: false
+draft: true
 location: "Xiamen, Fujian — Siming"
 price: "from ¥80 (≈$11)"
 was_price: "¥100"

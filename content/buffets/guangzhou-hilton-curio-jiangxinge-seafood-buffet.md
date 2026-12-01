@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Hilton Curio Seafood Buffet 1 Adult + 1 Kid ¥168 (≈$24): Oysters, Sashimi & Free-Flow Drinks"
 date: 2026-10-17
-draft: false
+draft: true
 location: "Yuexiu, Guangzhou"
 price: "from ¥168 (≈$24)"
 was_price: "¥308"

@@ -1,7 +1,7 @@
 ---
 title: "Riyuegu Hot Spring Ticket Xiamen ¥109 (≈$15): 100+ Pools, Kid Comes Free, Thai Meal Set + Healing Rituals"
 date: "2026-10-24"
-draft: "false"
+draft: true
 location: "Riyuegu Hot Spring Resort, 1888-1889 Fulian Road, Haicang, Xiamen (shuttle bus to Dongfu Metro Station)"
 price: "¥109 (≈$15)"
 was_price: "¥228"

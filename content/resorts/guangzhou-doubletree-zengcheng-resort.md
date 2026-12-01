@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou DoubleTree Zengcheng — Seafood Dinner + Infinity Pool from ¥499 (≈$69)"
 date: 2026-10-06
-draft: false
+draft: true
 location: "Guangzhou (Zengcheng)"
 price: "from ¥499 (≈$69)"
 was_price: "¥1288"

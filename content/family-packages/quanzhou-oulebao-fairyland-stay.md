@@ -1,7 +1,7 @@
 ---
 title: "Quanzhou Oulebao Fairyland ¥769 (≈$108): 1 Night Hotel + 2A2C Breakfast + Theme-Park Tickets"
 date: "2026-10-22"
-draft: "false"
+draft: true
 location: "Bashian Guohai Resort, Hui'an, Quanzhou, Fujian"
 price: "¥769 (≈$108)"
 was_price: "¥1888"

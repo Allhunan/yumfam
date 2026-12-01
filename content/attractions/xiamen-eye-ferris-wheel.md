@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Eye Ferris Wheel from ¥39.9 (≈$6): Air-Conditioned Cabins with 360° Views of Gulangyu"
 date: 2026-11-23
-draft: false
+draft: true
 location: "Haishang World, Huli, Xiamen"
 price: "from ¥39.9 (≈$6)"
 was_price: "¥78"

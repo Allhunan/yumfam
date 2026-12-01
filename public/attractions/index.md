@@ -3,11 +3,11 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
+
 - [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
 
 - [Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)](https://yumfam.com/attractions/xiamen-jimei-guole-park/) — 2026-11-28
-
-- [Xiamen Eye Ferris Wheel from ¥39.9 (≈$6): Air-Conditioned Cabins with 360° Views of Gulangyu](https://yumfam.com/attractions/xiamen-eye-ferris-wheel/) — 2026-11-23
 
 - [Longyan Tianzi Hot Spring & Water Park — 1 Adult + 1 Kid from ¥128 (≈$18)](https://yumfam.com/attractions/longyan-tianzi-hot-spring-water-park/) — 2026-11-21
 
@@ -25,13 +25,9 @@
 
 - [Xiamen Lingling Circus City: Animal Kingdom Ticket ¥79 (≈$11) or Circus Show + Zoo ¥159 (≈$22)](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom-ticket/) — 2026-11-11
 
-- [Yujian Minnan, Xiamen: Family Ticket for 1 Adult + 2 Kids — ¥99 (≈$14)](https://yumfam.com/attractions/xiamen-yujian-minnan-family-ticket/) — 2026-11-11
-
 - [Beijing Chocolate Museum from ¥29.9 (≈$4): Single Ticket with Stamp Booklet, was ¥198 — Family Ticket ¥198 with DIY](https://yumfam.com/attractions/beijing-chocolate-museum/) — 2026-11-08
 
 - [Paradox Museum Shanghai (The Bund) from ¥59 (≈$8): Single Ticket to 50+ Immersive Illusion Experiences, was ¥158](https://yumfam.com/attractions/shanghai-paradox-museum/) — 2026-11-08
-
-- [Shanghai Haichang Ocean Park Tickets from ¥99 (≈$14): Orca Show, Birthday & Student Deals](https://yumfam.com/attractions/shanghai-haichang-ocean-park-tickets/) — 2026-11-08
 
 - [Suzhou Paradise Forest World Annual Pass from ¥365 (≈$51): 30+ Rides, Family Pass ¥798, Valid to Dec 2027](https://yumfam.com/attractions/suzhou-paradise-forest-world-annual-pass/) — 2026-11-08
 
@@ -40,8 +36,6 @@
 - [Beijing Bird Paradise Exploration Park from ¥59.9 (≈$8): Forest Bird Encounters in Wenyu River Park](https://yumfam.com/attractions/beijing-bird-paradise-exploration-park/) — 2026-11-06
 
 - [Hangzhou Koala Jungle Adventure from ¥99 (≈$14): Treetop Ropes Courses in the Forest at Senbo Resort](https://yumfam.com/attractions/hangzhou-koala-jungle-adventure/) — 2026-11-06
-
-- [Hangzhou Paradise Double-11 Tickets from ¥99.9 (≈$14): Single ¥99.9 or Double ¥169.9, Entry from Noon](https://yumfam.com/attractions/hangzhou-paradise-double11-tickets/) — 2026-11-06
 
 - [Shanghai Trampoline Park (Bounce Town) from ¥39.9 (≈$6): All-Day Play for 1 Adult or 1 Adult + 1 Child](https://yumfam.com/attractions/shanghai-trampoline-park-tanli-town/) — 2026-11-06
 

@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Teddy Bear Jungle Park — ¥69 (≈$10): 9 Play Zones, Kids' Theater, LEGO Tables & DIY Crafts"
 date: "2026-10-23"
-draft: "false"
+draft: true
 location: "Zhuqiao, Pudong, Shanghai"
 price: "¥69 (≈$10) for 1 adult + 1 child"
 was_price: "¥109"

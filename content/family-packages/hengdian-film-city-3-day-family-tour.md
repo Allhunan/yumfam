@@ -1,7 +1,7 @@
 ---
 title: "Hengdian Film City — 3 Days / 2 Nights + 9 Attractions from ¥1,478 (≈$205)"
 date: 2026-11-27
-draft: false
+draft: true
 location: "Hengdian, Dongyang, Jinhua, Zhejiang — stay at the Radisson Manor Hotel or the Fairfield by Marriott Hengdian"
 price: "from ¥1,478 (≈$205)"
 was_price: "¥2,088"

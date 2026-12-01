@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Ruiyi Hotel Buffet from ¥184 (≈$26): 200+ Dishes with a Gulangyu View](https://yumfam.com/buffets/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
+
+- [Xiamen Ruiyi Hotel Buffet](https://yumfam.com/go/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
+
+- [Xiamen Ruiyi Hotel Buffet](https://yumfam.com/go/xiamen-baixiang-airport-buffet/) — 2026-12-01
+
+- [Xiamen Marco Polo Weekday Buffet](https://yumfam.com/go/xiamen-marco-polo-weekday-buffet/) — 2026-12-01
+
+- [Xiamen Marco Polo Buffet from ¥178 (≈$25): Napoleon Pastry, Steamed Seafood & Sushi](https://yumfam.com/buffets/xiamen-marco-polo-weekday-buffet/) — 2026-12-01
+
+- [Xiamen Baizhaitang Vegetarian Buffet — 1 Adult + 1 Kid ¥38.9 (≈$5.40): Hot Pot, Pizza & Desserts](https://yumfam.com/buffets/xiamen-baizhaitang-vegetarian-buffet/) — 2026-12-01
+
+- [Xiamen Baizhaitang Vegetarian Buffet](https://yumfam.com/go/xiamen-baizhaitang-vegetarian-buffet/) — 2026-12-01
+
+- [Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free](https://yumfam.com/buffets/xiamen-baixiang-airport-buffet/) — 2026-12-01
+
+- [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
+
+- [Shanghai Jingle Bells Christmas Concert](https://yumfam.com/go/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
+
 - [Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs](https://yumfam.com/resorts/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
 
 - [Zhangzhou Jintangwan Seaside Hot Spring — booking page](https://yumfam.com/go/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
 
 - [Shenzhen Apsaras Qixingwan Yacht Hotel](https://yumfam.com/go/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
-
-- [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
-
-- [Ningxia Desert Ice & Snow Family Tour](https://yumfam.com/go/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
-
-- [Foshan Sanshui Phoenix Hotel — Forest Hot Springs + Breakfast for 2 Adults + 2 Kids from ¥398 (≈$55)](https://yumfam.com/resorts/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
-
-- [Foshan Sanshui Phoenix Hot Spring Hotel](https://yumfam.com/go/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
-
-- [Xinxing Chanquan Hot Spring Resort — Zen Retreat + Unlimited Hot Springs from ¥999 (≈$139)](https://yumfam.com/resorts/xinxing-chanquan-hot-spring-resort/) — 2026-11-28
-
-- [Xinxing Chanquan Hot Spring Resort](https://yumfam.com/go/xinxing-chanquan-hot-spring-resort/) — 2026-11-28
-
-- [Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)](https://yumfam.com/attractions/xiamen-jimei-guole-park/) — 2026-11-28
-
-- [Xiamen Jimei Guole Park](https://yumfam.com/go/xiamen-jimei-guole-park/) — 2026-11-28
-
-- [Shenzhen Greater China Sheraton Buffet — Lunch for 1 Adult + 1 Child from ¥138 (≈$19)](https://yumfam.com/buffets/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
-
-- [Shenzhen Greater China Sheraton Buffet](https://yumfam.com/go/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
 

@@ -1,7 +1,7 @@
 ---
 title: "Yujian Minnan, Xiamen: Family Ticket for 1 Adult + 2 Kids — ¥99 (≈$14)"
 date: 2026-11-11
-draft: false
+draft: true
 location: "Huli District, Xiamen, Fujian"
 price: "¥99 (≈$14)"
 was_price: "¥286"

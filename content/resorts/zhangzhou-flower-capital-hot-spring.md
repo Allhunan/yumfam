@@ -1,7 +1,7 @@
 ---
 title: "Zhangzhou Hot Spring Villa Resort ¥499 (≈$70): 1 Night + Meals + Hot Springs, Flower Expo & Snail Village"
 date: "2026-10-22"
-draft: "false"
+draft: true
 location: "Zhangpu, Zhangzhou, Fujian"
 price: "from ¥499 (≈$70)"
 was_price: "¥798"

@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free](https://yumfam.com/buffets/xiamen-baixiang-airport-buffet/) — 2026-12-01
+
+- [Xiamen Baizhaitang Vegetarian Buffet — 1 Adult + 1 Kid ¥38.9 (≈$5.40): Hot Pot, Pizza & Desserts](https://yumfam.com/buffets/xiamen-baizhaitang-vegetarian-buffet/) — 2026-12-01
+
+- [Xiamen Marco Polo Buffet from ¥178 (≈$25): Napoleon Pastry, Steamed Seafood & Sushi](https://yumfam.com/buffets/xiamen-marco-polo-weekday-buffet/) — 2026-12-01
+
+- [Xiamen Ruiyi Hotel Buffet from ¥184 (≈$26): 200+ Dishes with a Gulangyu View](https://yumfam.com/buffets/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
+
 - [Xiamen Shangri-La Dim-Sum Buffet from ¥128 (≈$18): 9th-Anniversary Deal with an 8-Visit Pass & Peking Duck](https://yumfam.com/buffets/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
 
 - [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
@@ -63,10 +71,6 @@
 
 - [Xiamen Marco Polo Buffet — ¥138 (≈$19)/Person: Steamed Seafood, Unlimited Sashimi & the Famous Napoleon Pastry](https://yumfam.com/buffets/xiamen-marco-polo-oriental-buffet/) — 2026-10-23
 
-- [Guangzhou Emerald Hilton “Ice BBQ & Beer Festival” Buffet from ¥218 (≈$30): Charcoal Oysters, Thick-Cut Salmon & Free-Flow Drinks](https://yumfam.com/buffets/guangzhou-emerald-hilton-bbq-beer-buffet/) — 2026-10-18
-
-- [Guangzhou Hilton Curio Seafood Buffet 1 Adult + 1 Kid ¥168 (≈$24): Oysters, Sashimi & Free-Flow Drinks](https://yumfam.com/buffets/guangzhou-hilton-curio-jiangxinge-seafood-buffet/) — 2026-10-17
-
 - [Xiamen Haiyue Shanzhuang — 5-Visit Buffet Pass from ¥666 (≈$93): Lunch or Dinner, Weekends OK](https://yumfam.com/buffets/xiamen-haiyue-shanzhuang-buffet-pass/) — 2026-10-16
 
 - [Xiamen Millennium Harbourview Hotel — 1 Adult + 1 Kid Buffet ¥198 (≈$28), Weekends No Surcharge](https://yumfam.com/buffets/xiamen-millennium-harbourview-buffet/) — 2026-10-16
@@ -90,8 +94,6 @@
 - [Guangzhou Aoyuan Sheraton — Korean-Themed Buffet Dinner, 2 Adults + 2 Kids ¥368 (≈$51)](https://yumfam.com/buffets/guangzhou-aoyuan-sheraton-korean-buffet/) — 2026-10-07
 
 - [Xiamen Yuzhou Wyndham — Buffet + Adventure Island Play, 1 Adult + 1 Kid ¥198 (≈$28)](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-buffet-adventure-island/) — 2026-10-07
-
-- [Guangzhou DoubleTree by Hilton — Seafood Hotpot Buffet from ¥188](https://yumfam.com/buffets/guangzhou-doubletree-seafood-hotpot-buffet/) — 2026-10-05
 
 - [Xiamen Beihaiwan — 'Crayfish Festival' Buffet, 1 Adult + 1 Kid from ¥118 (+ Free Playground Ticket)](https://yumfam.com/buffets/beihaiwan-crayfish-buffet/) — 2026-10-03
 

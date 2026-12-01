@@ -101,8 +101,6 @@
 
 - [Beijing Hyatt Place Shiyuan — 1 Night from ¥699 (≈$96), was ¥1,938, with Ice-Snow Carnival Picks](https://yumfam.com/resorts/beijing-shiyuan-hyatt-place-winter/) — 2026-11-15
 
-- [Wuyi Huanglong Hot Spring Hotel — 1 Night from ¥399 (≈$55), was ¥584, in China's Hot Spring Town](https://yumfam.com/resorts/wuyi-huanglong-hot-spring-hotel/) — 2026-11-15
-
 - [Xiamen Shengzhixiang Hot Spring Resort — 1 Night + Hot Springs for 2 Adults + 1 Child from ¥588 (≈$81), was ¥1,699](https://yumfam.com/resorts/xiamen-shengzhixiang-hot-spring-2a1c/) — 2026-11-15
 
 - [Qingdao Shican Hotel, Curio Collection by Hilton — 1 Night from ¥559 (≈$78), was ¥1,298](https://yumfam.com/resorts/qingdao-shican-hotel-hilton-curio/) — 2026-11-14
@@ -213,13 +211,9 @@
 
 - [Tonglu Kaiyuan Senbo Resort: New Snow Park + Garden-View Room from ¥699 (≈$97)](https://yumfam.com/resorts/tonglu-kaiyuan-senbo-snow-paradise/) — 2026-10-25
 
-- [Riyuegu Hot Spring Ticket Xiamen ¥109 (≈$15): 100+ Pools, Kid Comes Free, Thai Meal Set + Healing Rituals](https://yumfam.com/resorts/riyuegu-hot-spring-ticket-xiamen/) — 2026-10-24
-
 - [Puyuan Fashion Ancient Town — ¥499 (≈$70): Fujin Hotel Night + Breakfast + Ancient Town Entry & Autumn Art Events](https://yumfam.com/resorts/puyuan-fujin-ancient-town-hotel/) — 2026-10-23
 
 - [Guangzhou Phoenix City Hotel ¥499 (≈$70): 1 Night + Breakfast & Dinner for 2 Adults + 1 Kid, No Weekend Surcharge](https://yumfam.com/resorts/guangzhou-phoenix-city-hotel-stay/) — 2026-10-22
-
-- [Zhangzhou Hot Spring Villa Resort ¥499 (≈$70): 1 Night + Meals + Hot Springs, Flower Expo & Snail Village](https://yumfam.com/resorts/zhangzhou-flower-capital-hot-spring/) — 2026-10-22
 
 - [Anji Moroccan-Style Art Resort ¥399 (≈$56): 2-Day Unlimited Elf Hill Tickets + Breakfast](https://yumfam.com/resorts/anji-xingcheng-moroccan-art-resort/) — 2026-10-21
 
@@ -258,8 +252,6 @@
 - [Beijing Minmetals Narada (Xishan) — 6th Anniversary Family Package from ¥799 (≈$111)](https://yumfam.com/resorts/beijing-minmetals-narada-anniversary/) — 2026-10-07
 
 - [Shanghai Luan Garden Hotel — 2 Nights from ¥548 (≈$76), Free Disney Shuttle](https://yumfam.com/resorts/shanghai-luan-garden-disney-hotel/) — 2026-10-07
-
-- [Guangzhou DoubleTree Zengcheng — Seafood Dinner + Infinity Pool from ¥499 (≈$69)](https://yumfam.com/resorts/guangzhou-doubletree-zengcheng-resort/) — 2026-10-06
 
 - [Hangzhou Hilton Garden Inn Luniao — Forest Retreat with Rafting from ¥499 (≈$69)](https://yumfam.com/resorts/hangzhou-hilton-garden-inn-luniao/) — 2026-10-06
 

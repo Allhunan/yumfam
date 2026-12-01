@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou DoubleTree by Hilton — Seafood Hotpot Buffet from ¥188"
 date: 2026-10-05
-draft: false
+draft: true
 location: "Guangzhou (Yuexiu)"
 price: "from ¥188 (≈$26)"
 was_price: "¥239"

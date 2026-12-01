@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Yuan Exploration Hall — 1 Adult + 1 Kid 2-Visit Card ¥399 (≈$55)"
 date: 2026-10-07
-draft: false
+draft: true
 location: "Hangzhou, Zhejiang"
 price: "¥399 (≈$55)"
 was_price: "¥776"

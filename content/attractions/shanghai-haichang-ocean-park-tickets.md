@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Haichang Ocean Park Tickets from ¥99 (≈$14): Orca Show, Birthday & Student Deals"
 date: 2026-11-08
-draft: false
+draft: true
 location: "Pudong New Area, Shanghai"
 price: "from ¥99 (≈$14)"
 was_price: "¥299"

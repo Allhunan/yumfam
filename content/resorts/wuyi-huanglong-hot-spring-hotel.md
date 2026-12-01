@@ -1,7 +1,7 @@
 ---
 title: "Wuyi Huanglong Hot Spring Hotel — 1 Night from ¥399 (≈$55), was ¥584, in China's Hot Spring Town"
 date: 2026-11-15
-draft: false
+draft: true
 location: "Wuyi County, Jinhua, Zhejiang (Wuyi Hot Spring Town)"
 price: "¥399 (≈$55)"
 was_price: "¥584"
