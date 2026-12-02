@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Zhangzhou Lingbo Nanjing Hotel from ¥398 (≈$56): New Tulou-Country Stay by Yunshuiyao & Tianluokeng](https://yumfam.com/resorts/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
+
+- [Zhangzhou Lingbo Nanjing Hotel — booking page](https://yumfam.com/go/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
+
+- [Suzhou Alice in Bubble Wonderland — Family Fantasy Show from ¥40 (≈$6): Dec 6 Only, Two Performances](https://yumfam.com/attractions/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
+
+- [Suzhou Alice in Bubble Wonderland — Family Fantasy Show — booking page](https://yumfam.com/go/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
+
+- [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day from ¥1,188 (≈$167): Huizhou Garden Resort by Lingshan Mountain](https://yumfam.com/resorts/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
+
+- [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day — booking page](https://yumfam.com/go/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
+
+- [Heyuan Kexia Hot Spring Resort from ¥299 (≈$42): Buy 1 Night Get 1 Free + Unlimited Crystal Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/heyuan-kexia-hot-spring-resort/) — 2026-12-02
+
+- [Heyuan Kexia Hot Spring Resort — booking page](https://yumfam.com/go/heyuan-kexia-hot-spring-resort/) — 2026-12-02
+
+- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
+
+- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet — booking page](https://yumfam.com/go/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
+
 - [Xiamen Ruiyi Hotel Buffet from ¥184 (≈$26): 200+ Dishes with a Gulangyu View](https://yumfam.com/buffets/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
 
 - [Xiamen Ruiyi Hotel Buffet](https://yumfam.com/go/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Qiandao Lake Rezen Hotel from ¥208 (≈$29): Mountain-View Room with Breakfast, Lunch and Dinner Included — up to 4 Nights](https://yumfam.com/resorts/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
 
 - [Qiandao Lake Rezen Hotel 4-Night Stay — booking page](https://yumfam.com/go/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
-
-- [Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)](https://yumfam.com/buffets/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
-
-- [Xiamen Tianyuan Hotel Buffet](https://yumfam.com/go/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
-
-- [Xiamen Sheraton Buffet](https://yumfam.com/go/xiamen-sheraton-buffet-weekend/) — 2026-11-29
-
-- [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-11-29
-
-- [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
-
-- [Xiamen Kempinski Afternoon Tea Buffet](https://yumfam.com/go/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
-
-- [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
-
-- [Suzhou Candy World](https://yumfam.com/go/suzhou-candy-world/) — 2026-11-29
-
-- [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
-
-- [Shenzhen Apsaras Qixingwan Yacht Hotel](https://yumfam.com/go/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
 

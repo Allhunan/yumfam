@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Heyuan Kexia Hot Spring Resort from ¥299 (≈$42): Buy 1 Night Get 1 Free + Unlimited Crystal Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/heyuan-kexia-hot-spring-resort/) — 2026-12-02
+
+- [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day from ¥1,188 (≈$167): Huizhou Garden Resort by Lingshan Mountain](https://yumfam.com/resorts/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
+
+- [Zhangzhou Lingbo Nanjing Hotel from ¥398 (≈$56): New Tulou-Country Stay by Yunshuiyao & Tianluokeng](https://yumfam.com/resorts/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
+
 - [Qiandao Lake Rezen Hotel from ¥208 (≈$29): Mountain-View Room with Breakfast, Lunch and Dinner Included — up to 4 Nights](https://yumfam.com/resorts/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
 
 - [Tonglu Daye Jinglan Resort Stay from ¥399 (≈$55): New Forest Hotel in Hangzhou's Tonglu County — 1–3 Nights with Breakfast, Afternoon Tea & Craft Class](https://yumfam.com/resorts/tonglu-daye-jinglan-resort-stay/) — 2026-11-30

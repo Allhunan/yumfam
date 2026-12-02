@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
+
 - [Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free](https://yumfam.com/buffets/xiamen-baixiang-airport-buffet/) — 2026-12-01
 
 - [Xiamen Baizhaitang Vegetarian Buffet — 1 Adult + 1 Kid ¥38.9 (≈$5.40): Hot Pot, Pizza & Desserts](https://yumfam.com/buffets/xiamen-baizhaitang-vegetarian-buffet/) — 2026-12-01
