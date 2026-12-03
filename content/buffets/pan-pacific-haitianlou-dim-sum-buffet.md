@@ -1,7 +1,7 @@
 ---
 title: "Pan Pacific Haitianlou All-You-Can-Eat Dim Sum, Xiamen — ¥128 (≈$18) for 1 Adult + 1 Child, was ¥188"
 date: 2026-11-18
-draft: false
+draft: true
 location: "Haitianlou Chinese Restaurant, 4F, Pan Pacific Xiamen, No. 19 Hubin North Road, Siming District — near Bailuzhou Park"
 price: "¥128 (≈$18) for 1 adult + 1 child"
 was_price: "¥188"

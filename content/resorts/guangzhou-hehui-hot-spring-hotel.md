@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Hehui Hot Spring Hotel — Pool Room for 2 Adults + 2 Kids from ¥699 (≈$97)"
 date: 2026-11-20
-draft: false
+draft: true
 location: "Guangzhou Hehui Hot Spring Hotel, No. 20 Beishan Road, Paitan Town, Zengcheng District, Guangzhou — near Baishuizhai Scenic Area"
 price: "from ¥699 (≈$97)"
 was_price: "¥1,288"

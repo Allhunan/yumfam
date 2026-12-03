@@ -7,7 +7,7 @@
 
 # China's 30-Day Visa-Free Entry: Extended to 31 December 2028 for 49 Countries
 
-**Information current as of 1 December 2026.** **Update, 1 December 2026:** China's Foreign Ministry announced the 30-day visa-free policy is extended to **31 December 2028 for 49 countries**. This page has been updated to reflect that announcement. Visa rules can change at short notice. This page is an information summary only — it is not a visa decision for any individual traveller. Before you book, confirm your own situation with the Chinese embassy or consulate in your country, or with your airline.
+**Information current as of 2 December 2026.** **Update, 1 December 2026:** China's Foreign Ministry announced the 30-day visa-free policy is extended to **31 December 2028 for 49 countries**. This page has been updated to reflect that announcement. **Update, 2 December 2026:** the full 49-country list from the consular notice of 1 December 2026 has been added below (section 5). Visa rules can change at short notice. This page is an information summary only — it is not a visa decision for any individual traveller. Before you book, confirm your own situation with the Chinese embassy or consulate in your country, or with your airline.
 
 ## The short answer
 
@@ -15,7 +15,7 @@
 - **Brunei has no published end date** and is not part of the 31 December 2028 deadline. Russia, previously extended separately to 31 December 2027, is now covered by the same extension to 31 December 2028.
 - **29 countries with bilateral mutual visa-exemption treaties are not affected** by the 31 December 2028 deadline at all — their arrangements run on separate terms.
 - **240-hour visa-free transit is a different scheme**, not a continuation of the 30-day policy. It has no end date tied to the 30-day policy and works under its own rules.
-- **On 1 December 2026, China's Foreign Ministry announced the extension to 31 December 2028 for 49 countries.** The full updated country list is to be confirmed in consular notices — check the new notice, not last year's list.
+- **On 1 December 2026, China's Foreign Ministry announced the extension to 31 December 2028 for 49 countries.** The full list is confirmed in the consular notice of 1 December 2026 and is reproduced in section 5 below — check your passport against it.
 - **Spring Festival 2027 is now covered.** The official holiday runs from Friday 5 February to Saturday 13 February 2027, entirely inside the extended visa-free period, so travellers from the 49 countries can visit visa-free for the festival.
 
 ![Shanghai skyline seen from the Bund](/images/visa-guide/shanghai-bund.jpg)
@@ -25,7 +25,7 @@
 
 China's unilateral visa-free policy lets holders of **ordinary passports** from **50 countries** enter China without a visa for **business, tourism, visiting family or friends, exchanges, or transit**, for a stay of **no more than 30 days** (counted from the day after arrival). It does not cover work, study, or journalism — those always need a visa applied for in advance.
 
-The current period for **49 of those 50 countries — the previous 48 plus Russia — now runs until 24:00 Beijing time on 31 December 2028**. The extension was announced by the Foreign Ministry on 1 December 2026. The previous end date (31 December 2026) was set by the extension notice of November 2025 (which also added Sweden from 10 November 2025), and the United Kingdom and Canada joined the list on 17 February 2026. The 49 include most of Europe, plus Japan, South Korea, Australia, New Zealand, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, Oman, Kuwait, Bahrain, the United Kingdom, Canada, and Russia. Brunei, the 50th country on the list, has no published end date.
+The current period for **49 of those 50 countries — the previous 48 plus Russia — now runs until 24:00 Beijing time on 31 December 2028**. The extension was announced by the Foreign Ministry on 1 December 2026. The previous end date (31 December 2026) was set by the extension notice of November 2025 (which also added Sweden from 10 November 2025), and the United Kingdom and Canada joined the list on 17 February 2026. The 49 include most of Europe, plus Japan, South Korea, Australia, New Zealand, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, Oman, Kuwait, Bahrain, the United Kingdom, Canada, and Russia — the full list is in section 5. Brunei, the 50th country on the list, has no published end date.
 
 What this means in practice:
 
@@ -35,7 +35,7 @@ What this means in practice:
 
 Spring Festival 2027 is now covered: the holiday runs from 5 to 13 February 2027, entirely inside the extended period, so a festival trip by a traveller from one of the 49 countries is covered by the visa-free rule.
 
-## 2. The one exception inside the 50-country list
+## 2. Brunei — the one exception inside the 50-country list
 
 **Russia — now extended to 31 December 2028.** Russia was previously extended separately to 31 December 2027 (announced 20 May 2026); the 1 December 2026 extension folds Russia into the same 31 December 2028 end date as the other 48 countries.
 
@@ -69,9 +69,20 @@ How it works:
 
 If your passport also qualifies for the 30-day policy or a mutual exemption, you may use those rules instead — they have no onward-ticket condition and no port restriction. The 240-hour route matters most for travellers whose passport is on the transit list but not on the 30-day list.
 
-## 5. What about 2027–2028?
+## 5. The full list: 49 countries to 31 December 2028
 
-The extension has now been announced: on **1 December 2026**, Foreign Ministry spokeswoman Mao Ning said the 30-day policy is extended to **31 December 2028 for 49 countries**. The full updated country list is to be confirmed in consular notices from the Ministry's Department of Consular Affairs and Chinese embassies and consulates.
+The extension has now been announced: on **1 December 2026**, Foreign Ministry spokeswoman Mao Ning said the 30-day policy is extended to **31 December 2028 for 49 countries**. The full list is confirmed in the consular notice of 1 December 2026 from the Ministry's Department of Consular Affairs, and is reproduced below.
+
+**The 49 countries (to 31 December 2028):** France, Germany, Spain, Italy, the Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Australia, New Zealand, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, the Republic of Korea, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Japan, Brazil, Argentina, Chile, Peru, Uruguay, Saudi Arabia, Oman, Kuwait, Bahrain, Russia, Sweden, Canada, and the United Kingdom.
+
+**Brunei is not in the 49.** Brunei is on the same 30-day list, but is listed separately: no official notice sets an end date for its exemption, so it is not part of the 31 December 2028 deadline.
+
+**The 30-day conditions** (from the same consular notice):
+
+- **Who:** holders of a valid ordinary passport. The passport must be valid for the duration of the stay in China. Travel documents or temporary/emergency documents other than an ordinary passport do not qualify.
+- **Purposes:** business, tourism, visiting family or friends, exchanges, or transit — and also sports competitions, conferences and exhibitions, and study tours (summer/winter camps), as long as the stay is no more than 30 days. Work, study, and journalism are **not** covered and always need a visa applied for in advance.
+- **How the 30 days are counted:** from the day after entry, for 30 consecutive calendar days.
+- **No advance declaration** to a Chinese embassy or consulate is needed, and the waiver can be used for multiple entries — the official FAQ states there is currently no limit on the number of entries or total days of stay.
 
 China has now renewed this scheme every year so far, each time with an announcement in **November or early December** (November 2024, 3 November 2025, and 1 December 2026 for the current period). The next renewal decision would fall around late 2028 — but that is a pattern, not a promise. Nobody outside the Chinese government knows whether the list will be renewed, trimmed, or changed then.
 
@@ -79,9 +90,9 @@ China has now renewed this scheme every year so far, each time with an announcem
 
 If you are planning travel in 2027 or 2028:
 
-1. Check the official notice from China's Consular Service (Ministry of Foreign Affairs) or the National Immigration Administration for the confirmed country list — that is where the details appear first.
+1. The list above is the confirmed list from the consular notice of 1 December 2026 — if your passport is on it, the extension covers you.
 2. A 2027 or 2028 trip by a traveller from one of the 49 countries is covered — no visa needed for a stay of up to 30 days.
-3. The extension may not cover every country on the previous list — check the new consular notice, not last year's, to confirm your passport is included.
+3. If your passport is not on the 49-country list, the 240-hour transit route (section 4) or a mutual visa-exemption treaty (section 3) may still cover your trip — otherwise, apply for a visa.
 
 ## 6. Before you travel
 
@@ -93,7 +104,7 @@ If you are planning travel in 2027 or 2028:
 
 ## Sources
 
-- Extension to 31 December 2028 for 49 countries, announced 1 December 2026 by Foreign Ministry spokeswoman Mao Ning: [Reuters, "China extends visa-free policy to end-2028"](https://www.reuters.com/world/asia-pacific/china-extends-visa-free-policy-end-2028-2026-12-01/) (1 December 2026) and [Xinhua, "China decides to extend visa-free policy for 49 countries"](https://english.news.cn/20261201/dca2973f28344c819ce6c1a6029da55c/c.html) (1 December 2026). The specific country list is to be confirmed in consular notices.
+- Extension to 31 December 2028 for 49 countries, announced 1 December 2026 by Foreign Ministry spokeswoman Mao Ning: [Reuters, "China extends visa-free policy to end-2028"](https://www.reuters.com/world/asia-pacific/china-extends-visa-free-policy-end-2028-2026-12-01/) (1 December 2026) and [Xinhua, "China decides to extend visa-free policy for 49 countries"](https://english.news.cn/20261201/dca2973f28344c819ce6c1a6029da55c/c.html) (1 December 2026). The full country list and the 30-day conditions are confirmed in the Ministry of Foreign Affairs' consular FAQ on the unilateral visa-free policy (updated 1 December 2026): [FAQs on Visa-free Entry into China](https://se.china-embassy.gov.cn/eng/lsyfw/202511/t20251110_11750037.htm).
 - Chinese Embassy in Iceland, "Notice on the Extension of the Unilateral Visa-Free Policy," 4 November 2025 — 45 countries extended until 24:00 on 31 December 2026. [Read the notice](https://is.china-embassy.gov.cn/eng/lsfw/202511/t20251104_11746901.htm)
 - Chinese Embassy in Latvia, "Notice on Extending the Unilateral Visa-Free Policy" — extension to 31 December 2026, 30-day stay, listed purposes. [Read the notice](https://lv.china-embassy.gov.cn/eng/lsyw/202511/t20251104_11746352.htm)
 - Russia's extension to 31 December 2027, announced 20 May 2026 by Foreign Ministry spokesman Guo Jiakun, as reported by the Shanghai Municipal People's Government and summarised in: [China Visa-Free Countries: 2026 List and 2027 Deadline](https://travelmarketnews.com/china-visa-free-countries) (last checked 20 October 2026).
@@ -102,5 +113,5 @@ If you are planning travel in 2027 or 2028:
 - Mutual visa-exemption treaties (29 countries, ordinary passports; terms and the Ecuador note): [China Mutual Visa Exemption: 29 Countries (2026 List)](https://visarunhanoi.com/blog/china-mutual-visa-exemption-countries/) (reviewed 21 October 2026).
 - 240-hour transit (57 countries, 65 ports, 24 regions, onward-ticket and counting rules; Kyrgyzstan and Vietnam added 20 August 2026, per the National Immigration Administration): [240-Hour Visa-Free Transit in China](https://www.linkedtours.com/visa-entry/240-hour-visa-free-in-china.html) (last updated 10 September 2026).
 
-*Information current as of 1 December 2026. Where sources disagreed (notably the exact count of mutual-treaty countries), this page follows the most recent dedicated lists and flags the disagreement rather than presenting a disputed figure as settled.*
+*Information current as of 2 December 2026. Where sources disagreed (notably the exact count of mutual-treaty countries), this page follows the most recent dedicated lists and flags the disagreement rather than presenting a disputed figure as settled.*
 

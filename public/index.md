@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Sheraton Buffet — Wave Pan-Asian Restaurant](https://yumfam.com/go/xiamen-sheraton-wave-buffet/) — 2026-12-03
+
+- [Xiamen Sheraton Buffet — 1 Adult + 1 Child ¥138 (≈$19): Weekend Lunch or Dinner at the Wave Pan-Asian Restaurant](https://yumfam.com/buffets/xiamen-sheraton-wave-buffet/) — 2026-12-03
+
+- [Qingyuan Fogang Qiaochun Hot Spring Resort from ¥199 (≈$28): Private Spring Room + Breakfast, Hotpot and Unlimited Springs](https://yumfam.com/resorts/qingyuan-fogang-qiaochun-hot-spring-resort/) — 2026-12-03
+
+- [Qingyuan Fogang Qiaochun Hot Spring Resort](https://yumfam.com/go/qingyuan-fogang-qiaochun-hot-spring-resort/) — 2026-12-03
+
+- [Huzhou Luchun Yueliu Hotel from ¥499 (≈$70): Banyan Tree's Ancient-Village Retreat with Fireside Tea and a Photo Shoot](https://yumfam.com/resorts/huzhou-luchun-yueliu-hotel/) — 2026-12-03
+
+- [Huzhou Luchun Yueliu Hotel](https://yumfam.com/go/huzhou-luchun-yueliu-hotel/) — 2026-12-03
+
+- [Dongguan Qiaotou San Zheng Banshan Hotel from ¥369 (≈$52): Garden Room + Breakfast & Dinner Buffets, Jungle Swim Lane and Eco-Park Rafting](https://yumfam.com/resorts/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
+
+- [Dongguan Qiaotou San Zheng Banshan Hotel](https://yumfam.com/go/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
+
+- [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
+
+- [Beijing Fragrant Hill Hotel](https://yumfam.com/go/beijing-fragrant-hill-hotel/) — 2026-12-03
+
 - [Zhangzhou Lingbo Nanjing Hotel from ¥398 (≈$56): New Tulou-Country Stay by Yunshuiyao & Tianluokeng](https://yumfam.com/resorts/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
 
 - [Zhangzhou Lingbo Nanjing Hotel — booking page](https://yumfam.com/go/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
 
 - [Shanghai Jingle Bells Christmas Concert](https://yumfam.com/go/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
-
-- [Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs](https://yumfam.com/resorts/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
-
-- [Zhangzhou Jintangwan Seaside Hot Spring — booking page](https://yumfam.com/go/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
-
-- [Xiamen Shangri-La Dim-Sum Buffet from ¥128 (≈$18): 9th-Anniversary Deal with an 8-Visit Pass & Peking Duck](https://yumfam.com/buffets/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
-
-- [Xiamen Shangri-La Dim-Sum Buffet — booking page](https://yumfam.com/go/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
-
-- [Tonglu Daye Jinglan Resort Stay from ¥399 (≈$55): New Forest Hotel in Hangzhou's Tonglu County — 1–3 Nights with Breakfast, Afternoon Tea & Craft Class](https://yumfam.com/resorts/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
-
-- [Tonglu Daye Jinglan Resort Stay — booking page](https://yumfam.com/go/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
-
-- [Qingdao Sunac Ali Adventure Park from ¥49.9 (≈$7): 1 Adult + 1 Child, 5 Play Zones All Day](https://yumfam.com/family-packages/qingdao-sunac-ali-adventure-park/) — 2026-11-30
-
-- [Qingdao Sunac Ali Adventure Park — booking page](https://yumfam.com/go/qingdao-sunac-ali-adventure-park/) — 2026-11-30
-
-- [Qiandao Lake Rezen Hotel from ¥208 (≈$29): Mountain-View Room with Breakfast, Lunch and Dinner Included — up to 4 Nights](https://yumfam.com/resorts/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
-
-- [Qiandao Lake Rezen Hotel 4-Night Stay — booking page](https://yumfam.com/go/qiandao-lake-rezen-hotel-4-night-stay/) — 2026-11-30
 

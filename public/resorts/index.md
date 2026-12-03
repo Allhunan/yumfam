@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
+
+- [Dongguan Qiaotou San Zheng Banshan Hotel from ¥369 (≈$52): Garden Room + Breakfast & Dinner Buffets, Jungle Swim Lane and Eco-Park Rafting](https://yumfam.com/resorts/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
+
+- [Huzhou Luchun Yueliu Hotel from ¥499 (≈$70): Banyan Tree's Ancient-Village Retreat with Fireside Tea and a Photo Shoot](https://yumfam.com/resorts/huzhou-luchun-yueliu-hotel/) — 2026-12-03
+
+- [Qingyuan Fogang Qiaochun Hot Spring Resort from ¥199 (≈$28): Private Spring Room + Breakfast, Hotpot and Unlimited Springs](https://yumfam.com/resorts/qingyuan-fogang-qiaochun-hot-spring-resort/) — 2026-12-03
+
 - [Heyuan Kexia Hot Spring Resort from ¥299 (≈$42): Buy 1 Night Get 1 Free + Unlimited Crystal Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/heyuan-kexia-hot-spring-resort/) — 2026-12-02
 
 - [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day from ¥1,188 (≈$167): Huizhou Garden Resort by Lingshan Mountain](https://yumfam.com/resorts/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
@@ -72,8 +80,6 @@
 - [Conghua Tianrenshanshui Valley Camp — Hot-Spring Pool Room from ¥699 (≈$97)](https://yumfam.com/resorts/guangzhou-tianrenshanshui-valley-camp-pool-room/) — 2026-11-20
 
 - [Dehua Lusheng Ceramic Hotel — 1 Night from ¥499 (≈$69)](https://yumfam.com/resorts/dehua-lusheng-ceramic-hotel/) — 2026-11-20
-
-- [Guangzhou Hehui Hot Spring Hotel — Pool Room for 2 Adults + 2 Kids from ¥699 (≈$97)](https://yumfam.com/resorts/guangzhou-hehui-hot-spring-hotel/) — 2026-11-20
 
 - [Nanping Bestway Hotel + Wuyi Dream Huacheng Tickets — Garden-View Room from ¥439 (≈$61)](https://yumfam.com/resorts/nanping-bestway-hotel-wuyi-dream-huacheng/) — 2026-11-20
 

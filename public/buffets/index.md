@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Sheraton Buffet — 1 Adult + 1 Child ¥138 (≈$19): Weekend Lunch or Dinner at the Wave Pan-Asian Restaurant](https://yumfam.com/buffets/xiamen-sheraton-wave-buffet/) — 2026-12-03
+
 - [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
 
 - [Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free](https://yumfam.com/buffets/xiamen-baixiang-airport-buffet/) — 2026-12-01
@@ -36,8 +38,6 @@
 - [Xiamen Shangri-La — Buffet for 1 Adult + 1 Kid from ¥129 (≈$18) + 4 Hours at the Kids' Club](https://yumfam.com/buffets/xiamen-shangri-la-buffet-kids-club/) — 2026-11-21
 
 - [Xiamen Yuehua Hotel Buffet Lunch for 1 Adult + 1 Child from ¥169 (≈$23): Seafood, Desserts & a Garden Treasure Hunt](https://yumfam.com/buffets/xiamen-yuehua-hotel-buffet-lunch/) — 2026-11-19
-
-- [Pan Pacific Haitianlou All-You-Can-Eat Dim Sum, Xiamen — ¥128 (≈$18) for 1 Adult + 1 Child, was ¥188](https://yumfam.com/buffets/pan-pacific-haitianlou-dim-sum-buffet/) — 2026-11-18
 
 - [Xiamen Pan Pacific Hotel Buffet — 1 Adult + 1 Child from ¥128 (≈$18), was ¥240](https://yumfam.com/buffets/xiamen-pan-pacific-buffet/) — 2026-11-13
 
