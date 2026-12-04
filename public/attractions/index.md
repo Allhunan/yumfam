@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
+
 - [Suzhou Alice in Bubble Wonderland — Family Fantasy Show from ¥40 (≈$6): Dec 6 Only, Two Performances](https://yumfam.com/attractions/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
 
 - [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01

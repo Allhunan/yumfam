@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Beijing Junhe Howard Johnson Hot Spring + Ski from ¥619 (≈$87): Castle Hotel on the Chaobai River with 3,000㎡ Hot Springs](https://yumfam.com/resorts/beijing-junhe-howard-johnson-hot-spring-ski/) — 2026-12-04
+
+- [Moganshan Kaiyuan Senbo Resort from ¥799 (≈$113): Garden Room + Fantasy Island Tickets for 2 Adults + 1 Kid](https://yumfam.com/resorts/moganshan-kaiyuan-senbo-resort/) — 2026-12-04
+
 - [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
 
 - [Dongguan Qiaotou San Zheng Banshan Hotel from ¥369 (≈$52): Garden Room + Breakfast & Dinner Buffets, Jungle Swim Lane and Eco-Park Rafting](https://yumfam.com/resorts/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03

@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Langham Afternoon Tea Buffet from ¥128 (≈$18): 1 Adult + 1 Kid, Lunch or Dinner at Ming Court](https://yumfam.com/buffets/xiamen-langham-afternoon-tea-buffet/) — 2026-12-04
+
+- [Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid](https://yumfam.com/buffets/xiamen-le-meridien-buffet/) — 2026-12-04
+
 - [Xiamen Sheraton Buffet — 1 Adult + 1 Child ¥138 (≈$19): Weekend Lunch or Dinner at the Wave Pan-Asian Restaurant](https://yumfam.com/buffets/xiamen-sheraton-wave-buffet/) — 2026-12-03
 
 - [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
