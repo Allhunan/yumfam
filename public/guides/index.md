@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/guides/
 
 
+- [6 Winter Hot-Spring Stays in China Compared: ¥199–¥619, All Verified on Sale](https://yumfam.com/guides/winter-hot-spring-stays-under-620-compared/) — 2026-12-05
+
 - [China Hotel Buffets with Kids: What to Expect (and What to Pay)](https://yumfam.com/guides/china-hotel-buffets-with-kids-guide/) — 2026-11-27
 
 - [China Hot Springs with Kids: Where to Soak This Winter](https://yumfam.com/guides/china-hot-springs-with-kids-winter-guide/) — 2026-11-26

@@ -15,17 +15,23 @@ Timing matters more here than at almost any other attraction in China, because t
 
 For the 2026–27 season, the park is **expected to open in late December 2026**, with its opening ceremony **expected on January 5, 2027**. Those dates are expected, not confirmed — the opening depends on the ice freezing solid, so check the official channel before you book flights or hotels, and give it a few days past the expected opening so the park is fully built.
 
+Ticket presale is confirmed: **presale opens at 9:00 a.m. on December 6, 2026**, for entry from **December 24** onward. Before the official opening there is usually a trial-opening period — online reports point to **December 17**, but the park has **not officially confirmed** that date, so treat it as a rumor and watch the official account for ticket releases. Trial-period tickets are usually a little cheaper than the standard price (last season's trial ticket was ¥298, ≈$42).
+
 The season runs into February, and the busiest stretch is Spring Festival week (February 5–13, 2027), when the whole country travels at once. If you can choose, go in January, after the opening rush and before the holiday crowds. One more timing note: prices across the ice season typically rise from December 21, so booking earlier in the season usually costs less.
 
 ## What it actually is
 
 The Ice and Snow World is not a single building. It is an outdoor park of ice architecture on the north bank of the Songhua River: palaces, bridges, and towers made from river ice, plus snow sculptures, ice slides you can ride down, and shows in the evening. At night the lights inside the ice switch on, and that is when it looks best.
 
-Outside the park, Harbin itself is part of the trip. St Sophia Cathedral, the Russian-era church in the city center, is the city's most photographed building, and Central Street — the old pedestrian street nearby — is where everyone goes for an evening walk. For the 2026–27 season, the park is also adding a Frozen-themed zone; we have no confirmed details of what is inside it, so treat it as a new area to discover rather than something to plan your visit around.
+Outside the park, Harbin itself is part of the trip. St Sophia Cathedral, the Russian-era church in the city center, is the city's most photographed building, and Central Street — the old pedestrian street nearby — is where everyone goes for an evening walk.
+
+For the 2026–27 season, the park is the biggest it has ever been, with several new areas confirmed. The Disney *Frozen*-themed zone covers about 20,000 square meters. The main tower is the "Dream Tree," and another headline piece is the "City on Strings" — a giant violin. There are also ice replicas of famous buildings from other provinces: Jiangxi's Tengwang Pavilion and the Qinzheng Hall of the Shenyang Imperial Palace in Liaoning. The west area adds seven new ice slides, each 400 meters long, and the RV campsite adds an open-air hot spring, with a sauna and steam room.
 
 ## Tickets: what we know, and what we don't
 
-We have not verified a ticket price for the Ice and Snow World itself this season, and the booking platform we check has no park ticket on sale at the moment. Do not trust any price quoted second-hand — check the official ticketing channel before you go.
+*Updated Dec 5, 2026: ticket prices and presale dates confirmed (see source note at the bottom).*
+
+Ticket prices for the 2026–27 season are confirmed and unchanged from last season: **adult ¥328 (≈$46), concession ¥240 (≈$34)**. Presale opens at **9:00 a.m. on December 6, 2026**, for entry from **December 24** onward. Buy through the official mini-program, or through Douyin, Meituan, Ctrip, Tongcheng, Damai, Maoyan, or the Alipay official store.
 
 What we can tell you is how other travelers handle it. The closest bookable way into Harbin's ice season we have verified is a guided tour that spends two nights in Harbin, with free time set aside for the Ice and Snow World — but the park ticket is not included in the tour price, and you buy it separately. That is normal for Harbin: the park is a standalone ticket, not part of a hotel or tour package. If a tour or hotel claims to include it, ask to see the ticket terms in writing before you pay.
 
@@ -36,6 +42,8 @@ Harbin is a full day's travel from most of China — the standard move is to fly
 Two nights in Harbin is about right for a first visit. That gives you one evening at the Ice and Snow World and a day for the cathedral, Central Street, and a buffer in case the weather turns. The guided tour we verified stays about 15 minutes from the park, which is a reasonable distance to aim for — close enough for an evening visit, without being stuck out by the river with nowhere to eat.
 
 Harbin is also the starting point for the classic northern routes — Snow Town, the ski resorts of Jilin, the snow forests of Yichun. Our winter picks page has the verified family tours, with departures, prices, and inclusions: [Winter Family Picks 2026–27](https://yumfam.com/winter-family-picks/).
+
+**Flight fares (snapshot from December 4, 2026 — prices move fast, so check the live fare when you book):** Hong Kong–Harbin, Cathay Pacific nonstop, winter break: ¥1,700 (≈$239). Guangzhou/Shenzhen–Harbin, connecting, tax included, New Year period: ¥1,400 (≈$197). Beijing–Harbin nonstop: ¥676 (≈$95). Shanghai–Harbin nonstop: ¥1,400 (≈$197). Hangzhou–Harbin nonstop: ¥997 (≈$140). Nanjing–Harbin nonstop: ¥1,000 (≈$141). Zhengzhou–Harbin nonstop: ¥1,100 (≈$155). Fares into Harbin tend to climb once the park starts selling tickets, so if you see a price that works, book it rather than waiting.
 
 ## What to wear and bring
 
@@ -59,4 +67,6 @@ Harbin in winter is one of the coldest major cities in China, and you will be ou
 Harbin Ice and Snow World is worth the cold and the journey — and the 2026–27 season adds a new Frozen-themed zone. Treat the dates as expected, book two nights in the city, buy the park ticket through the official channel, and dress like you mean it.
 
 For the Harbin-based tour we verified on sale — two nights in the city, with free time for the park and the cathedral — see the full details here: [Harbin & Yichun Winter Family Tour, 6 Days / 5 Nights](https://yumfam.com/family-packages/harbin-yichun-winter-family-tour/). And for the wider winter season, including ski tours and hot-spring escapes, see our [Winter Family Picks 2026–27](https://yumfam.com/winter-family-picks/).
+
+*Source note: ticket prices, presale dates, new zones, and flight fares in this guide are from a ji9.org article published December 4, 2026: https://www.ji9.org/2026/12/12691k600.html. Dollar figures are approximate, at about ¥7.1 per $1.*
 

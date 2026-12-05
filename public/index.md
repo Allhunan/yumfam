@@ -25,6 +25,8 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 
 - [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
 
+- [6 Winter Hot-Spring Stays in China Compared: ¥199–¥619, All Verified on Sale](https://yumfam.com/guides/winter-hot-spring-stays-under-620-compared/) — 2026-12-05
+
 - [Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid](https://yumfam.com/buffets/xiamen-le-meridien-buffet/) — 2026-12-04
 
 - [Xiamen Le Méridien Weekend Buffet](https://yumfam.com/go/xiamen-le-meridien-buffet/) — 2026-12-04
@@ -62,6 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Dongguan Qiaotou San Zheng Banshan Hotel](https://yumfam.com/go/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
 
 - [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
-
-- [Beijing Fragrant Hill Hotel](https://yumfam.com/go/beijing-fragrant-hill-hotel/) — 2026-12-03
 
