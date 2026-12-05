@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Zhangzhou Southeast Flower City Hot Spring Winter](https://yumfam.com/go/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
+
+- [Zhangzhou Southeast Flower City Hot Spring Hotel from ¥599 (≈$84): 1 Night for 2 Adults + 1 Kid with Hot Springs, Flower Expo & Snail Village](https://yumfam.com/resorts/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
+
+- [Xiamen Hotel Weekend Buffet from ¥118 (≈$17): Lunch or Dinner for 1 Adult + 1 Kid in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-weekend-buffet/) — 2026-12-05
+
+- [Xiamen Hotel Weekend Buffet](https://yumfam.com/go/xiamen-hotel-weekend-buffet/) — 2026-12-05
+
+- [Xiamen Baixiang Portman Seven Star Bay from ¥999 (≈$141): Double 12 Sea-View Stay with Buffet Dinner & Kids' Club](https://yumfam.com/resorts/xiamen-baixiang-portman-double12/) — 2026-12-05
+
+- [Xiamen Baixiang Portman Double 12](https://yumfam.com/go/xiamen-baixiang-portman-double12/) — 2026-12-05
+
+- [Taicang Club Med Double 12 Ski](https://yumfam.com/go/taicang-club-med-double12-ski/) — 2026-12-05
+
+- [Guangzhou Nansha Lingnan Oriental Hotel from ¥599 (≈$84): Buy 1 Night Get 1 Free with Kids' Park & Infinity Pool](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
+
+- [Guangzhou Nansha Lingnan Oriental Hotel](https://yumfam.com/go/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
+
+- [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
+
 - [Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid](https://yumfam.com/buffets/xiamen-le-meridien-buffet/) — 2026-12-04
 
 - [Xiamen Le Méridien Weekend Buffet](https://yumfam.com/go/xiamen-le-meridien-buffet/) — 2026-12-04
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
 
 - [Beijing Fragrant Hill Hotel](https://yumfam.com/go/beijing-fragrant-hill-hotel/) — 2026-12-03
-
-- [Zhangzhou Lingbo Nanjing Hotel from ¥398 (≈$56): New Tulou-Country Stay by Yunshuiyao & Tianluokeng](https://yumfam.com/resorts/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
-
-- [Zhangzhou Lingbo Nanjing Hotel — booking page](https://yumfam.com/go/zhangzhou-lingbo-nanjing-hotel/) — 2026-12-02
-
-- [Suzhou Alice in Bubble Wonderland — Family Fantasy Show from ¥40 (≈$6): Dec 6 Only, Two Performances](https://yumfam.com/attractions/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
-
-- [Suzhou Alice in Bubble Wonderland — Family Fantasy Show — booking page](https://yumfam.com/go/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
-
-- [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day from ¥1,188 (≈$167): Huizhou Garden Resort by Lingshan Mountain](https://yumfam.com/resorts/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
-
-- [Shangrao Yuexi Kaiyuan Guantang — 3 Nights + 2 Meals a Day — booking page](https://yumfam.com/go/shangrao-yuexi-kaiyuan-guantang-3-night/) — 2026-12-02
-
-- [Heyuan Kexia Hot Spring Resort from ¥299 (≈$42): Buy 1 Night Get 1 Free + Unlimited Crystal Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/heyuan-kexia-hot-spring-resort/) — 2026-12-02
-
-- [Heyuan Kexia Hot Spring Resort — booking page](https://yumfam.com/go/heyuan-kexia-hot-spring-resort/) — 2026-12-02
-
-- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
-
-- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet — booking page](https://yumfam.com/go/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
 

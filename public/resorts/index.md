@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
+
+- [Guangzhou Nansha Lingnan Oriental Hotel from ¥599 (≈$84): Buy 1 Night Get 1 Free with Kids' Park & Infinity Pool](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
+
+- [Xiamen Baixiang Portman Seven Star Bay from ¥999 (≈$141): Double 12 Sea-View Stay with Buffet Dinner & Kids' Club](https://yumfam.com/resorts/xiamen-baixiang-portman-double12/) — 2026-12-05
+
+- [Zhangzhou Southeast Flower City Hot Spring Hotel from ¥599 (≈$84): 1 Night for 2 Adults + 1 Kid with Hot Springs, Flower Expo & Snail Village](https://yumfam.com/resorts/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
+
 - [Beijing Junhe Howard Johnson Hot Spring + Ski from ¥619 (≈$87): Castle Hotel on the Chaobai River with 3,000㎡ Hot Springs](https://yumfam.com/resorts/beijing-junhe-howard-johnson-hot-spring-ski/) — 2026-12-04
 
 - [Moganshan Kaiyuan Senbo Resort from ¥799 (≈$113): Garden Room + Fantasy Island Tickets for 2 Adults + 1 Kid](https://yumfam.com/resorts/moganshan-kaiyuan-senbo-resort/) — 2026-12-04
