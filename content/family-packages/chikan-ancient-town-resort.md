@@ -9,8 +9,8 @@ coupon: "Xialv Money-Saver Card — ¥30 off this product + ¥50 welcome bonus o
 valid_until: "2026-12-30"
 description: "Chikan Ancient Town Resort in Kaiping: 1 night in an official town hotel + 2 days of unlimited entry to the overseas-Chinese old town for 2 adults & 2 kids, breakfasts, a tram ride or roast-goose lunch, plus free 'Grandmaster' theatre tickets — from ¥728 (was ¥1,588). Refundable before you reserve."
 cover:
-  image: "https://img.xialv.com/uploads/2026/10/26/item_pic179298284588562.jpeg?imageView2/1/w/1050/h/588"
-  alt: "Chikan Ancient Town Resort — arcade-lined old town streets"
+  image: "https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588"
+  alt: "Chikan Ancient Town Resort — Santas and a Christmas tree in the snow"
 ---
 
 **Deal price: 1 night + 2 days unlimited park entry for 2 adults & 2 kids — from ¥728 (≈$103)** (was ¥1,588, about 46% of list) · Bookable through Dec 30, 2026 · ⏰ valid through Dec 30, 2026
@@ -19,7 +19,7 @@ Chikan is one of Guangdong's most lovingly kept old towns: arcaded qilou streets
 
 Pick your hotel-and-perk combo: the interchangeable town-hotel package (Changsheng Inn or Qilouhui, the latter with a free costume-change experience) adds a tram ride plus a roast-goose lunch set; the Jinqu hotel package swaps those for two Starbucks coffees; the 3-person packages add a river cruise or a tram ride plus a Burger King family set.
 
-⚠️ **Booking & extras:** Reserve by **15:00 on the day of use**; refundable before you reserve. The theatre tickets and tram rides are limited and first-come-first-served — book early on arrival.
+⚠️ **Booking & extras:** Reserve by **15:00 on the day of use**; refundable before you reserve. The theatre tickets and tram rides are limited and first-come-first-served — book early on arrival. December top-ups: Sun–Thu +¥100, Fri +¥200, Sat +¥300 per room per night — so Dec 24 (Thu) is +¥100 and Dec 25 (Fri) is +¥200.
 
 **Packages**
 - 1 night town hotel (Changsheng Inn or Qilouhui, king/twin) + 2 adults & 2 kids breakfasts + 2 days unlimited park entry + roast-goose lunch sets × 2 + tram tickets + shuttle + 2 theatre tickets — **¥728** (≈$103, was ¥1,588)
@@ -44,7 +44,7 @@ Pick your hotel-and-perk combo: the interchangeable town-hotel package (Changshe
 ## 📸 Photos
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0;">
-<img src="https://img.xialv.com/uploads/2026/10/26/item_pic179298284588562.jpeg?imageView2/1/w/1050/h/588" alt="Photo 1" loading="lazy" style="width:100%;border-radius:12px;">
+<img src="https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588" alt="Photo 1" loading="lazy" style="width:100%;border-radius:12px;">
 <img src="https://img.xialv.com/uploads/2026/03/27/item_pic177460104646510.jpeg?imageView2/1/w/1050/h/588" alt="Photo 2" loading="lazy" style="width:100%;border-radius:12px;">
 <img src="https://img.xialv.com/uploads/2026/03/27/item_pic1774600896503319.jpeg?imageView2/1/w/1050/h/588" alt="Photo 3" loading="lazy" style="width:100%;border-radius:12px;">
 <img src="https://img.xialv.com/uploads/2026/01/19/item_pic1768806702734354.jpeg?imageView2/1/w/1050/h/588" alt="Photo 4" loading="lazy" style="width:100%;border-radius:12px;">

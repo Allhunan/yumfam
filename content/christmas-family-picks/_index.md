@@ -4,8 +4,8 @@ date: 2026-12-06
 draft: false
 description: "Twelve Christmas-week family deals verified on sale December 6, 2026 — a 51-day Christmas season, a Christmas concert, Christmas-departure tours, and the buffets and stays actually bookable on Dec 24–25, from ¥99."
 cover:
-  image: "https://img.xialv.com/uploads/2026/10/26/item_pic179298284588562.jpeg?imageView2/1/w/1050/h/588"
-  alt: "Chikan Ancient Town Resort — arcade-lined old town streets"
+  image: "https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588"
+  alt: "Chikan Ancient Town Resort — Santas and a Christmas tree in the snow"
 ---
 
 Christmas in China is not a public holiday — it is a commercial and dating occasion, and most hotel buffets simply black out December 24–25. We checked the booking pages behind every deal below against the live platform on December 6, 2026, and left out everything that excludes Christmas Eve or Christmas Day (including the Christmas Eve dinner that sold out and the hot-spring hotel whose Christmas no-surcharge deal is gone). What is left is genuinely bookable over Christmas: one real Christmas season, one Christmas concert, three tours with Christmas departures, and the buffets, stays and snow options whose own terms say December 24–25 works — with the exact lunch-only, dinner-only or top-up condition printed on each one. Christmas Eve (December 24) is a Thursday and Christmas Day (December 25) a Friday in 2026.
@@ -18,8 +18,8 @@ Here's the lineup:
 
 <div class="autumn-list">
 <div class="autumn-item">
-<a href="/go/chikan-ancient-town-resort/"><img src="https://img.xialv.com/uploads/2026/10/26/item_pic179298284588562.jpeg?imageView2/1/w/1050/h/588" alt="Chikan Ancient Town Resort — arcade-lined old town streets" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/go/chikan-ancient-town-resort/"><strong>Chikan Ancient Town Resort, Kaiping — 1 Night + 2 Days Unlimited Park Entry for 2 Adults &amp; 2 Kids from ¥728 (≈$103, was ¥1,588) — 54% off</strong></a><br>The platform's one real Christmas season: Chikan's Christmas fairy-tale season runs November 7 – December 27, 2026 (51 days), with 300+ Santas around town, a near-20-metre Christmas tree, snowfall, fireworks and a 700-drone show. 1 night in an official town hotel with breakfast for 2 adults + 2 kids, 2 days of unlimited re-entry to the old town, a roast-goose lunch set or Starbucks coffees, tram tickets and two theatre seats. No Christmas blackout in the live terms. Valid through Dec 30, 2026.</div>
+<a href="/go/chikan-ancient-town-resort/"><img src="https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588" alt="Chikan Ancient Town Resort — Santas and a Christmas tree in the snow" loading="lazy" referrerpolicy="no-referrer"></a>
+<div><a href="/go/chikan-ancient-town-resort/"><strong>Chikan Ancient Town Resort, Kaiping — 1 Night + 2 Days Unlimited Park Entry for 2 Adults &amp; 2 Kids from ¥728 (≈$103, was ¥1,588) — 54% off</strong></a><br>The platform's one real Christmas season: Chikan's Christmas fairy-tale season runs November 7 – December 27, 2026 (51 days), with 300+ Santas around town, a near-20-metre Christmas tree, snowfall, fireworks and a 700-drone show. 1 night in an official town hotel with breakfast for 2 adults + 2 kids, 2 days of unlimited re-entry to the old town, a roast-goose lunch set or Starbucks coffees, tram tickets and two theatre seats. No Christmas blackout in the live terms — but December top-ups apply: Dec 24 (Thu) +¥100 and Dec 25 (Fri) +¥200 per room per night. Valid through Dec 30, 2026.</div>
 </div>
 </div>
 
