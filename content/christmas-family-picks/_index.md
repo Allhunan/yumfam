@@ -8,6 +8,12 @@ cover:
   alt: "Chikan Ancient Town Resort — Santas and a Christmas tree in the snow"
 ---
 
+<div class="xmas-hero">
+<img src="https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588" alt="Santas and a Christmas tree in the snow at Chikan Ancient Town" referrerpolicy="no-referrer">
+<div class="xmas-hero-caption">Twelve Christmas-week family deals · Verified on sale December 6, 2026 · From ¥99</div>
+</div>
+<div class="xmas-rule" aria-hidden="true"></div>
+
 Christmas in China is not a public holiday — it is a commercial and dating occasion, and most hotel buffets simply black out December 24–25. We checked the booking pages behind every deal below against the live platform on December 6, 2026, and left out everything that excludes Christmas Eve or Christmas Day (including the Christmas Eve dinner that sold out and the hot-spring hotel whose Christmas no-surcharge deal is gone). What is left is genuinely bookable over Christmas: one real Christmas season, one Christmas concert, three tours with Christmas departures, and the buffets, stays and snow options whose own terms say December 24–25 works — with the exact lunch-only, dinner-only or top-up condition printed on each one. Christmas Eve (December 24) is a Thursday and Christmas Day (December 25) a Friday in 2026.
 
 Every deal links straight to its booking page. Prices are in CNY with an approximate USD equivalent. The booking pages are in Chinese; the prices and inclusions below are exactly as listed there, so you can match them line by line.
@@ -99,6 +105,13 @@ A note on timing: the deals above stay bookable through their own validity dates
 More current family deals are listed under Buffets, Resorts and Family Packages, and the wider winter selection is on our [Winter Family Picks](/winter-family-picks/) page.
 
 <style>
+.xmas-hero { position:relative; margin:4px 0 16px; border-radius:12px; overflow:hidden; }
+.xmas-hero img { display:block; width:100%; aspect-ratio:21/9; object-fit:cover; object-position:center 35%; }
+.xmas-hero-caption { position:absolute; left:0; right:0; bottom:0; padding:30px 18px 12px; font-size:15px; line-height:1.5; color:#fff; background:linear-gradient(to top, rgba(6,40,24,.85), rgba(6,40,24,0)); }
+.xmas-rule { height:4px; border-radius:2px; margin:0 0 10px; background:linear-gradient(to right, #166534, #d4a017 50%, #b91c1c); }
+.post-content h2 { color:#14532d; }
+html[data-theme="dark"] .post-content h2 { color:#86efac; }
+html[data-theme="dark"] .xmas-rule { opacity:.8; }
 .autumn-list { display:flex; flex-direction:column; gap:18px; margin:20px 0; }
 .autumn-item { display:flex; gap:16px; align-items:flex-start; }
 .autumn-item img { width:160px; height:100px; object-fit:cover; border-radius:10px; flex-shrink:0; }
