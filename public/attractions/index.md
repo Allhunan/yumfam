@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
+
+- [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
+
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
 
 - [Suzhou Alice in Bubble Wonderland — Family Fantasy Show from ¥40 (≈$6): Dec 6 Only, Two Performances](https://yumfam.com/attractions/suzhou-alice-bubble-wonderland-show/) — 2026-12-02

@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Mengshanshui Luxury Resort: 2 Nights from ¥599 (≈$84) — Mountain-View Room, Breakfast, Optional Jialeibi or Yunshang Grassland Tickets](https://yumfam.com/resorts/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
+
+- [Zhuji Fangcaodi Resort from ¥388 (≈$54): Mountain-View Room with Breakfast, Crafts & Petting Zoo](https://yumfam.com/resorts/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
+
 - [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
 
 - [Guangzhou Nansha Lingnan Oriental Hotel from ¥599 (≈$84): Buy 1 Night Get 1 Free with Kids' Park & Infinity Pool](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental/) — 2026-12-05

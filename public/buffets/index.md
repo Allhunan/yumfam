@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Hotel Breakfast Buffet from ¥48 (≈$7): 1 Adult + 1 Kid (Under 1.2 m) in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-breakfast-buffet/) — 2026-12-06
+
 - [Xiamen Hotel Weekend Buffet from ¥118 (≈$17): Lunch or Dinner for 1 Adult + 1 Kid in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-weekend-buffet/) — 2026-12-05
 
 - [Xiamen Langham Afternoon Tea Buffet from ¥128 (≈$18): 1 Adult + 1 Kid, Lunch or Dinner at Ming Court](https://yumfam.com/buffets/xiamen-langham-afternoon-tea-buffet/) — 2026-12-04

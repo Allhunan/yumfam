@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Zhuji Fangcaodi Resort from ¥388 (≈$54): Mountain-View Room with Breakfast, Crafts & Petting Zoo](https://yumfam.com/resorts/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
+
+- [Zhuji Fangcaodi Resort](https://yumfam.com/go/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
+
+- [Xiamen Hotel Breakfast Buffet from ¥48 (≈$7): 1 Adult + 1 Kid (Under 1.2 m) in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-breakfast-buffet/) — 2026-12-06
+
+- [Xiamen Hotel Breakfast Buffet](https://yumfam.com/go/xiamen-hotel-breakfast-buffet/) — 2026-12-06
+
+- [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
+
+- [Qingdao Silk Road Eternal Love Show](https://yumfam.com/go/qingdao-silk-road-show-tickets/) — 2026-12-06
+
+- [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
+
+- [Guangzhou Zhengjia Rainforest Botanical Garden](https://yumfam.com/go/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
+
+- [Anji Mengshanshui Luxury Resort: 2 Nights from ¥599 (≈$84) — Mountain-View Room, Breakfast, Optional Jialeibi or Yunshang Grassland Tickets](https://yumfam.com/resorts/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
+
+- [Anji Mengshanshui Luxury Resort](https://yumfam.com/go/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
+
 - [Zhangzhou Southeast Flower City Hot Spring Winter](https://yumfam.com/go/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
 
 - [Zhangzhou Southeast Flower City Hot Spring Hotel from ¥599 (≈$84): 1 Night for 2 Adults + 1 Kid with Hot Springs, Flower Expo & Snail Village](https://yumfam.com/resorts/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Beijing Junhe Howard Johnson Hot Spring + Ski](https://yumfam.com/go/beijing-junhe-howard-johnson-hot-spring-ski/) — 2026-12-04
 
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
-
-- [2027 Yangtze River Delta Annual Pass](https://yumfam.com/go/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
-
-- [Xiamen Sheraton Buffet — Wave Pan-Asian Restaurant](https://yumfam.com/go/xiamen-sheraton-wave-buffet/) — 2026-12-03
-
-- [Xiamen Sheraton Buffet — 1 Adult + 1 Child ¥138 (≈$19): Weekend Lunch or Dinner at the Wave Pan-Asian Restaurant](https://yumfam.com/buffets/xiamen-sheraton-wave-buffet/) — 2026-12-03
-
-- [Qingyuan Fogang Qiaochun Hot Spring Resort from ¥199 (≈$28): Private Spring Room + Breakfast, Hotpot and Unlimited Springs](https://yumfam.com/resorts/qingyuan-fogang-qiaochun-hot-spring-resort/) — 2026-12-03
-
-- [Qingyuan Fogang Qiaochun Hot Spring Resort](https://yumfam.com/go/qingyuan-fogang-qiaochun-hot-spring-resort/) — 2026-12-03
-
-- [Huzhou Luchun Yueliu Hotel from ¥499 (≈$70): Banyan Tree's Ancient-Village Retreat with Fireside Tea and a Photo Shoot](https://yumfam.com/resorts/huzhou-luchun-yueliu-hotel/) — 2026-12-03
-
-- [Huzhou Luchun Yueliu Hotel](https://yumfam.com/go/huzhou-luchun-yueliu-hotel/) — 2026-12-03
-
-- [Dongguan Qiaotou San Zheng Banshan Hotel from ¥369 (≈$52): Garden Room + Breakfast & Dinner Buffets, Jungle Swim Lane and Eco-Park Rafting](https://yumfam.com/resorts/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
-
-- [Dongguan Qiaotou San Zheng Banshan Hotel](https://yumfam.com/go/dongguan-qiaotou-sanzheng-banshan-hotel/) — 2026-12-03
-
-- [Beijing Fragrant Hill Hotel from ¥488 (≈$69): I.M. Pei's Garden Retreat Inside Xiangshan Park, Breakfast for 2+1 & Free Park Entry](https://yumfam.com/resorts/beijing-fragrant-hill-hotel/) — 2026-12-03
 
