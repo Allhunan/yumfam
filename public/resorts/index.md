@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
+
+- [Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle](https://yumfam.com/resorts/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
+
+- [Tonglu Shilily Mangata Daqishan Villa from ¥699 (≈$98): 2 Nights by the Fuchun River with Breakfast & Afternoon Tea](https://yumfam.com/resorts/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
+
 - [Anji Mengshanshui Luxury Resort: 2 Nights from ¥599 (≈$84) — Mountain-View Room, Breakfast, Optional Jialeibi or Yunshang Grassland Tickets](https://yumfam.com/resorts/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
 
 - [Zhuji Fangcaodi Resort from ¥388 (≈$54): Mountain-View Room with Breakfast, Crafts & Petting Zoo](https://yumfam.com/resorts/zhuji-fangcaodi-resort-2-night/) — 2026-12-06

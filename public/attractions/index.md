@@ -3,13 +3,13 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
+
 - [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
 
 - [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
 
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
-
-- [Suzhou Alice in Bubble Wonderland — Family Fantasy Show from ¥40 (≈$6): Dec 6 Only, Two Performances](https://yumfam.com/attractions/suzhou-alice-bubble-wonderland-show/) — 2026-12-02
 
 - [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
 

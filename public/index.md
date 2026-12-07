@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
+
+- [Xiamen Lingling International Circus](https://yumfam.com/go/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
+
+- [Xiamen Hotel Minnan Snacks Lunch Buffet from ¥58 (≈$8): 60+ Local Dishes, 1 Adult + 1 Kid ¥98](https://yumfam.com/buffets/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
+
+- [Xiamen Hotel Minnan Snacks Lunch Buffet](https://yumfam.com/go/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
+
+- [Tonglu Shilily Mangata Daqishan Villa from ¥699 (≈$98): 2 Nights by the Fuchun River with Breakfast & Afternoon Tea](https://yumfam.com/resorts/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
+
+- [Tonglu Shilily Mangata Daqishan Villa](https://yumfam.com/go/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
+
+- [Gulangyu Villa Hotel Shanyin Stay](https://yumfam.com/go/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
+
+- [Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle](https://yumfam.com/resorts/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
+
+- [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
+
+- [Guangzhou Meihua Aviation Hotel](https://yumfam.com/go/guangzhou-meihua-aviation-hotel/) — 2026-12-07
+
 - [Zhuji Fangcaodi Resort from ¥388 (≈$54): Mountain-View Room with Breakfast, Crafts & Petting Zoo](https://yumfam.com/resorts/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
 
 - [Zhuji Fangcaodi Resort](https://yumfam.com/go/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Guangzhou Nansha Lingnan Oriental Hotel](https://yumfam.com/go/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
 
 - [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
-
-- [6 Winter Hot-Spring Stays in China Compared: ¥199–¥619, All Verified on Sale](https://yumfam.com/guides/winter-hot-spring-stays-under-620-compared/) — 2026-12-05
-
-- [Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid](https://yumfam.com/buffets/xiamen-le-meridien-buffet/) — 2026-12-04
-
-- [Xiamen Le Méridien Weekend Buffet](https://yumfam.com/go/xiamen-le-meridien-buffet/) — 2026-12-04
-
-- [Xiamen Langham Afternoon Tea Buffet from ¥128 (≈$18): 1 Adult + 1 Kid, Lunch or Dinner at Ming Court](https://yumfam.com/buffets/xiamen-langham-afternoon-tea-buffet/) — 2026-12-04
-
-- [Xiamen Langham Afternoon Tea Buffet](https://yumfam.com/go/xiamen-langham-afternoon-tea-buffet/) — 2026-12-04
-
-- [Moganshan Kaiyuan Senbo Resort from ¥799 (≈$113): Garden Room + Fantasy Island Tickets for 2 Adults + 1 Kid](https://yumfam.com/resorts/moganshan-kaiyuan-senbo-resort/) — 2026-12-04
-
-- [Moganshan Kaiyuan Senbo Resort](https://yumfam.com/go/moganshan-kaiyuan-senbo-resort/) — 2026-12-04
-
-- [Beijing Junhe Howard Johnson Hot Spring + Ski from ¥619 (≈$87): Castle Hotel on the Chaobai River with 3,000㎡ Hot Springs](https://yumfam.com/resorts/beijing-junhe-howard-johnson-hot-spring-ski/) — 2026-12-04
-
-- [Beijing Junhe Howard Johnson Hot Spring + Ski](https://yumfam.com/go/beijing-junhe-howard-johnson-hot-spring-ski/) — 2026-12-04
-
-- [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
 

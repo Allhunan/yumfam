@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Hotel Minnan Snacks Lunch Buffet from ¥58 (≈$8): 60+ Local Dishes, 1 Adult + 1 Kid ¥98](https://yumfam.com/buffets/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
+
 - [Xiamen Hotel Breakfast Buffet from ¥48 (≈$7): 1 Adult + 1 Kid (Under 1.2 m) in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-breakfast-buffet/) — 2026-12-06
 
 - [Xiamen Hotel Weekend Buffet from ¥118 (≈$17): Lunch or Dinner for 1 Adult + 1 Kid in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-weekend-buffet/) — 2026-12-05
