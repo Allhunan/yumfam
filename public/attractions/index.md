@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel](https://yumfam.com/attractions/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
+
 - [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
 
 - [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06

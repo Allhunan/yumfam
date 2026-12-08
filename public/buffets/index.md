@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
+
+- [Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw](https://yumfam.com/buffets/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
+
 - [Xiamen Hotel Minnan Snacks Lunch Buffet from ¥58 (≈$8): 60+ Local Dishes, 1 Adult + 1 Kid ¥98](https://yumfam.com/buffets/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
 
 - [Xiamen Hotel Breakfast Buffet from ¥48 (≈$7): 1 Adult + 1 Kid (Under 1.2 m) in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-breakfast-buffet/) — 2026-12-06

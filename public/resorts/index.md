@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay from ¥1,299 (≈$182): Private Island & New 'Dead Sea' Hot Pools](https://yumfam.com/resorts/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
+
+- [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
+
 - [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
 
 - [Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle](https://yumfam.com/resorts/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07

@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
+
+- [Yongchun Tangcheng Yupin Hot Spring Hotel — Tangerine Picking Stay](https://yumfam.com/go/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
+
+- [Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw](https://yumfam.com/buffets/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
+
+- [Xiamen Le Méridien Christmas Eve Dinner](https://yumfam.com/go/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
+
+- [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay from ¥1,299 (≈$182): Private Island & New 'Dead Sea' Hot Pools](https://yumfam.com/resorts/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
+
+- [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay](https://yumfam.com/go/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
+
+- [Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel](https://yumfam.com/attractions/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
+
+- [Guangzhou Zhengjia Polar Ocean World](https://yumfam.com/go/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
+
+- [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
+
+- [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch](https://yumfam.com/go/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
+
 - [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
 
 - [Xiamen Lingling International Circus](https://yumfam.com/go/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Anji Mengshanshui Luxury Resort: 2 Nights from ¥599 (≈$84) — Mountain-View Room, Breakfast, Optional Jialeibi or Yunshang Grassland Tickets](https://yumfam.com/resorts/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
 
 - [Anji Mengshanshui Luxury Resort](https://yumfam.com/go/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
-
-- [Zhangzhou Southeast Flower City Hot Spring Winter](https://yumfam.com/go/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
-
-- [Zhangzhou Southeast Flower City Hot Spring Hotel from ¥599 (≈$84): 1 Night for 2 Adults + 1 Kid with Hot Springs, Flower Expo & Snail Village](https://yumfam.com/resorts/zhangzhou-southeast-flower-city-hot-spring-winter/) — 2026-12-05
-
-- [Xiamen Hotel Weekend Buffet from ¥118 (≈$17): Lunch or Dinner for 1 Adult + 1 Kid in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-weekend-buffet/) — 2026-12-05
-
-- [Xiamen Hotel Weekend Buffet](https://yumfam.com/go/xiamen-hotel-weekend-buffet/) — 2026-12-05
-
-- [Xiamen Baixiang Portman Seven Star Bay from ¥999 (≈$141): Double 12 Sea-View Stay with Buffet Dinner & Kids' Club](https://yumfam.com/resorts/xiamen-baixiang-portman-double12/) — 2026-12-05
-
-- [Xiamen Baixiang Portman Double 12](https://yumfam.com/go/xiamen-baixiang-portman-double12/) — 2026-12-05
-
-- [Taicang Club Med Double 12 Ski](https://yumfam.com/go/taicang-club-med-double12-ski/) — 2026-12-05
-
-- [Guangzhou Nansha Lingnan Oriental Hotel from ¥599 (≈$84): Buy 1 Night Get 1 Free with Kids' Park & Infinity Pool](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
-
-- [Guangzhou Nansha Lingnan Oriental Hotel](https://yumfam.com/go/guangzhou-nansha-lingnan-oriental/) — 2026-12-05
-
-- [Club Med Joyview Ark Taicang from ¥988 (≈$139): Ski Resort Stay with Snow Park & All-Inclusive Options](https://yumfam.com/resorts/taicang-club-med-double12-ski/) — 2026-12-05
 
