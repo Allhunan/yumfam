@@ -2,13 +2,13 @@
 title: "Double Twelve Deals 2026"
 date: 2026-12-03
 draft: false
-description: "Fourteen Double 12 family deals verified on sale December 3, 2026 — hotel buffets, hot-spring escapes, resort stays and indoor snow across China, from ¥106."
+description: "Fourteen Double 12 family deals verified on sale December 9, 2026 — hotel buffets, hot-spring escapes, resort stays and indoor snow across China, from ¥106."
 cover:
   image: "https://img.xialv.com/uploads/2024/09/21/video_cover_pic1726907626891570.jpeg?imageView2/2/w/1050/h/588/q/75"
   alt: "Dongguan Sanzheng Banshan Hot Spring Hotel — hot-spring pools and resort gardens"
 ---
 
-Double Twelve (December 12) is China's last big sale of the year — the winter counterpart to Singles' Day — and family hotels and restaurants drop their prices for it. We checked every deal below against the live booking page on December 3, 2026: each one is still on sale, with the starting price, validity and inclusions exactly as listed. Book before the sale window closes on December 12, because prices and availability may change after that — each deal's own booking validity is shown below.
+Double Twelve (December 12) is China's last big sale of the year — the winter counterpart to Singles' Day — and family hotels and restaurants drop their prices for it. We checked every deal below against the live booking page on December 9, 2026: each one is still on sale, with the starting price, validity and inclusions exactly as listed. Book before the sale window closes on December 12, because prices and availability may change after that — each deal's own booking validity is shown below.
 
 Every deal links straight to its booking page. Prices are in CNY with an approximate USD equivalent. The booking pages are in Chinese; the prices and inclusions below are exactly as listed there, so you can match them line by line.
 
