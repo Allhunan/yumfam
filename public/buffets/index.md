@@ -87,6 +87,8 @@
 
 - [Xiamen Marco Polo Buffet — ¥138 (≈$19)/Person: Steamed Seafood, Unlimited Sashimi & the Famous Napoleon Pastry](https://yumfam.com/buffets/xiamen-marco-polo-oriental-buffet/) — 2026-10-23
 
+- [Guangzhou Emerald Hilton “Ice BBQ & Beer Festival” Buffet from ¥218 (≈$30): Charcoal Oysters, Thick-Cut Salmon & Free-Flow Drinks](https://yumfam.com/buffets/guangzhou-emerald-hilton-bbq-beer-buffet/) — 2026-10-18
+
 - [Xiamen Haiyue Shanzhuang — 5-Visit Buffet Pass from ¥666 (≈$93): Lunch or Dinner, Weekends OK](https://yumfam.com/buffets/xiamen-haiyue-shanzhuang-buffet-pass/) — 2026-10-16
 
 - [Xiamen Millennium Harbourview Hotel — 1 Adult + 1 Kid Buffet ¥198 (≈$28), Weekends No Surcharge](https://yumfam.com/buffets/xiamen-millennium-harbourview-buffet/) — 2026-10-16

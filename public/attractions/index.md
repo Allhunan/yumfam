@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Haidian Park Ice & Snow Carnival: All-Day Ticket from ¥59.9 (≈$8)](https://yumfam.com/attractions/beijing-haidian-park-ice-snow-carnival/) — 2026-12-09
+
 - [Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel](https://yumfam.com/attractions/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
 
 - [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07

@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Yunshang Grassland Ski Stay from ¥1,399 (≈$194)](https://yumfam.com/resorts/anji-yunshang-grassland-ski-stay/) — 2026-12-09
+
+- [Crowne Plaza Zunhua Guquan Hot Spring Stay from ¥528 (≈$73)](https://yumfam.com/resorts/zunhua-guquan-crowne-plaza-hot-spring-stay/) — 2026-12-09
+
+- [Holiday Inn Kunshan Huaqiao Wetland Family Stay from ¥499 (≈$69)](https://yumfam.com/resorts/kunshan-huaqiao-holiday-inn-wetland-family-stay/) — 2026-12-09
+
+- [Maoshan Forest World Ice & Snow Carnival Stay from ¥469 (≈$65)](https://yumfam.com/resorts/maoshan-forest-world-ice-snow-carnival-stay/) — 2026-12-09
+
 - [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay from ¥1,299 (≈$182): Private Island & New 'Dead Sea' Hot Pools](https://yumfam.com/resorts/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
 
 - [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08

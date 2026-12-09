@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Maoshan Forest World Ice & Snow Carnival Stay from ¥469 (≈$65)](https://yumfam.com/resorts/maoshan-forest-world-ice-snow-carnival-stay/) — 2026-12-09
+
+- [Maoshan Forest World Ice & Snow Carnival Stay](https://yumfam.com/go/maoshan-forest-world-ice-snow-carnival-stay/) — 2026-12-09
+
+- [Holiday Inn Kunshan Huaqiao Wetland Family Stay from ¥499 (≈$69)](https://yumfam.com/resorts/kunshan-huaqiao-holiday-inn-wetland-family-stay/) — 2026-12-09
+
+- [Holiday Inn Kunshan Huaqiao Wetland Family Stay](https://yumfam.com/go/kunshan-huaqiao-holiday-inn-wetland-family-stay/) — 2026-12-09
+
+- [Crowne Plaza Zunhua Guquan Hot Spring Stay from ¥528 (≈$73)](https://yumfam.com/resorts/zunhua-guquan-crowne-plaza-hot-spring-stay/) — 2026-12-09
+
+- [Crowne Plaza Zunhua Guquan Hot Spring Stay](https://yumfam.com/go/zunhua-guquan-crowne-plaza-hot-spring-stay/) — 2026-12-09
+
+- [Beijing Haidian Park Ice & Snow Carnival: All-Day Ticket from ¥59.9 (≈$8)](https://yumfam.com/attractions/beijing-haidian-park-ice-snow-carnival/) — 2026-12-09
+
+- [Beijing Haidian Park Ice & Snow Carnival](https://yumfam.com/go/beijing-haidian-park-ice-snow-carnival/) — 2026-12-09
+
+- [Anji Yunshang Grassland Ski Stay from ¥1,399 (≈$194)](https://yumfam.com/resorts/anji-yunshang-grassland-ski-stay/) — 2026-12-09
+
+- [Anji Yunshang Grassland Ski Stay](https://yumfam.com/go/anji-yunshang-grassland-ski-stay/) — 2026-12-09
+
 - [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
 
 - [Yongchun Tangcheng Yupin Hot Spring Hotel — Tangerine Picking Stay](https://yumfam.com/go/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
 
 - [Guangzhou Meihua Aviation Hotel](https://yumfam.com/go/guangzhou-meihua-aviation-hotel/) — 2026-12-07
-
-- [Zhuji Fangcaodi Resort from ¥388 (≈$54): Mountain-View Room with Breakfast, Crafts & Petting Zoo](https://yumfam.com/resorts/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
-
-- [Zhuji Fangcaodi Resort](https://yumfam.com/go/zhuji-fangcaodi-resort-2-night/) — 2026-12-06
-
-- [Xiamen Hotel Breakfast Buffet from ¥48 (≈$7): 1 Adult + 1 Kid (Under 1.2 m) in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-breakfast-buffet/) — 2026-12-06
-
-- [Xiamen Hotel Breakfast Buffet](https://yumfam.com/go/xiamen-hotel-breakfast-buffet/) — 2026-12-06
-
-- [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
-
-- [Qingdao Silk Road Eternal Love Show](https://yumfam.com/go/qingdao-silk-road-show-tickets/) — 2026-12-06
-
-- [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
-
-- [Guangzhou Zhengjia Rainforest Botanical Garden](https://yumfam.com/go/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
-
-- [Anji Mengshanshui Luxury Resort: 2 Nights from ¥599 (≈$84) — Mountain-View Room, Breakfast, Optional Jialeibi or Yunshang Grassland Tickets](https://yumfam.com/resorts/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
-
-- [Anji Mengshanshui Luxury Resort](https://yumfam.com/go/anji-mengshanshui-luxury-resort-2-night/) — 2026-12-06
 
