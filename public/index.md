@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10
+
+- [Xiamen Baixiang Wutong Buffet](https://yumfam.com/go/xiamen-baixiang-wutong-buffet/) — 2026-12-10
+
+- [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
+
+- [Xiamen Baixiang Portman Candlelight Dinner](https://yumfam.com/go/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
+
+- [Sanya Swissôtel Yalong Bay: 2 Nights in a Family Room from ¥1,299 (≈$180) — Breakfast, Dinner & Kids' Space Park](https://yumfam.com/resorts/sanya-swissotel-yalong-bay-winter-stay/) — 2026-12-10
+
+- [Sanya Swissôtel Yalong Bay Winter Stay](https://yumfam.com/go/sanya-swissotel-yalong-bay-winter-stay/) — 2026-12-10
+
+- [Huizhou Yingfuxing Hotel: Buy 1 Get 1 — 2 Nights in a Balcony Room from ¥499 (≈$69), Weekends & Spring Festival at No Surcharge](https://yumfam.com/resorts/huizhou-yingfuxing-balcony-room-2-night-stay/) — 2026-12-10
+
+- [Huizhou Yingfuxing Hotel Balcony Room 2-Night Stay](https://yumfam.com/go/huizhou-yingfuxing-balcony-room-2-night-stay/) — 2026-12-10
+
+- [Beijing Wukuang Junlan Super Wings Family Stay](https://yumfam.com/go/beijing-wukuang-junlan-super-wings-family-stay/) — 2026-12-10
+
+- [Beijing Minmetals Junlan Hotel: Super Wings Family Stay from ¥659 (≈$92) — Strawberry Picking, Kids' Club & Indoor Pool](https://yumfam.com/resorts/beijing-wukuang-junlan-super-wings-family-stay/) — 2026-12-10
+
 - [Maoshan Forest World Ice & Snow Carnival Stay from ¥469 (≈$65)](https://yumfam.com/resorts/maoshan-forest-world-ice-snow-carnival-stay/) — 2026-12-09
 
 - [Maoshan Forest World Ice & Snow Carnival Stay](https://yumfam.com/go/maoshan-forest-world-ice-snow-carnival-stay/) — 2026-12-09
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
 
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch](https://yumfam.com/go/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
-
-- [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
-
-- [Xiamen Lingling International Circus](https://yumfam.com/go/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
-
-- [Xiamen Hotel Minnan Snacks Lunch Buffet from ¥58 (≈$8): 60+ Local Dishes, 1 Adult + 1 Kid ¥98](https://yumfam.com/buffets/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
-
-- [Xiamen Hotel Minnan Snacks Lunch Buffet](https://yumfam.com/go/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
-
-- [Tonglu Shilily Mangata Daqishan Villa from ¥699 (≈$98): 2 Nights by the Fuchun River with Breakfast & Afternoon Tea](https://yumfam.com/resorts/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
-
-- [Tonglu Shilily Mangata Daqishan Villa](https://yumfam.com/go/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
-
-- [Gulangyu Villa Hotel Shanyin Stay](https://yumfam.com/go/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
-
-- [Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle](https://yumfam.com/resorts/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
-
-- [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
-
-- [Guangzhou Meihua Aviation Hotel](https://yumfam.com/go/guangzhou-meihua-aviation-hotel/) — 2026-12-07
 

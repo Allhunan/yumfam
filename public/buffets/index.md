@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
+
+- [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10
+
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
 
 - [Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw](https://yumfam.com/buffets/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08

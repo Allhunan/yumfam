@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Beijing Minmetals Junlan Hotel: Super Wings Family Stay from ¥659 (≈$92) — Strawberry Picking, Kids' Club & Indoor Pool](https://yumfam.com/resorts/beijing-wukuang-junlan-super-wings-family-stay/) — 2026-12-10
+
+- [Huizhou Yingfuxing Hotel: Buy 1 Get 1 — 2 Nights in a Balcony Room from ¥499 (≈$69), Weekends & Spring Festival at No Surcharge](https://yumfam.com/resorts/huizhou-yingfuxing-balcony-room-2-night-stay/) — 2026-12-10
+
+- [Sanya Swissôtel Yalong Bay: 2 Nights in a Family Room from ¥1,299 (≈$180) — Breakfast, Dinner & Kids' Space Park](https://yumfam.com/resorts/sanya-swissotel-yalong-bay-winter-stay/) — 2026-12-10
+
 - [Anji Yunshang Grassland Ski Stay from ¥1,399 (≈$194)](https://yumfam.com/resorts/anji-yunshang-grassland-ski-stay/) — 2026-12-09
 
 - [Crowne Plaza Zunhua Guquan Hot Spring Stay from ¥528 (≈$73)](https://yumfam.com/resorts/zunhua-guquan-crowne-plaza-hot-spring-stay/) — 2026-12-09
