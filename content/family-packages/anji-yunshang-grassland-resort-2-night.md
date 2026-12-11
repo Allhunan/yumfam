@@ -1,7 +1,7 @@
 ---
 title: "Anji Cloud Grassland Resort 2 Nights ¥699 (≈$99): Kids' Activities, Free Dress-Up Photos & Egg Collecting"
 date: 2026-10-17
-draft: false
+draft: true
 location: "Anji, Huzhou, Zhejiang"
 price: "¥699 (≈$99)"
 was_price: "¥988"

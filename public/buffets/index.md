@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
+
 - [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
 
 - [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10

@@ -79,8 +79,6 @@
 
 - [“Golden Soup Passport” Hot-Spring Card ¥168 (≈$23): One Soak Each at 28 Hot Springs Across 9 Provinces](https://yumfam.com/family-packages/golden-soup-passport-hot-spring-card/) — 2026-10-18
 
-- [Anji Cloud Grassland Resort 2 Nights ¥699 (≈$99): Kids' Activities, Free Dress-Up Photos & Egg Collecting](https://yumfam.com/family-packages/anji-yunshang-grassland-resort-2-night/) — 2026-10-17
-
 - [Yangzhou Xiaoqinhuai Hotel 2-Night Stay + Heyuan Garden Tickets ¥898 (≈$126)](https://yumfam.com/family-packages/yangzhou-xiaoqinhuai-hotel-heyuan-garden-stay/) — 2026-10-17
 
 - [Hangzhou Xianghu Kaiyuan Grand Hotel + Theme-Park Bundles from ¥499 (≈$70)](https://yumfam.com/family-packages/hangzhou-xianghu-kaiyuan-hotel-park-package/) — 2026-10-15

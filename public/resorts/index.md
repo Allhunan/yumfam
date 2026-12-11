@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Shanghai Haichang Ocean Park Hotel from ¥799 (≈$111): 1 Night + 2-Day Unlimited Park Tickets, Double 12 Flash Sale](https://yumfam.com/resorts/shanghai-haichang-double12-hotel-park-stay/) — 2026-12-11
+
+- [Taining ANAPANA 2-Night Danxia Valley Stay ¥1,212 (≈$168): Valley Room, Breakfast & Danxia Hike, was ¥2,436](https://yumfam.com/resorts/taining-anapana-2-night-danxia-stay/) — 2026-12-11
+
 - [Beijing Minmetals Junlan Hotel: Super Wings Family Stay from ¥659 (≈$92) — Strawberry Picking, Kids' Club & Indoor Pool](https://yumfam.com/resorts/beijing-wukuang-junlan-super-wings-family-stay/) — 2026-12-10
 
 - [Huizhou Yingfuxing Hotel: Buy 1 Get 1 — 2 Nights in a Balcony Room from ¥499 (≈$69), Weekends & Spring Festival at No Surcharge](https://yumfam.com/resorts/huizhou-yingfuxing-balcony-room-2-night-stay/) — 2026-12-10

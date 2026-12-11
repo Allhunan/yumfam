@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Riyuegu Hot Spring 4-Visit Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-12-11
+
+- [Xiamen Riyuegu Hot Spring 4-Visit Card](https://yumfam.com/go/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-12-11
+
+- [Xiamen Hyatt Wuyuan Bay Weekend Buffet Lunch](https://yumfam.com/go/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
+
+- [Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
+
+- [Taining ANAPANA 2-Night Danxia Valley Stay ¥1,212 (≈$168): Valley Room, Breakfast & Danxia Hike, was ¥2,436](https://yumfam.com/resorts/taining-anapana-2-night-danxia-stay/) — 2026-12-11
+
+- [Taining ANAPANA 2-Night Danxia Valley Stay](https://yumfam.com/go/taining-anapana-2-night-danxia-stay/) — 2026-12-11
+
+- [Shenzhen Nick Playtime Kids Ticket from ¥228 (≈$32): 1 Adult + 1 Child Weekday Pass with Kids' Meal](https://yumfam.com/attractions/shenzhen-nick-playtime-kids-ticket/) — 2026-12-11
+
+- [Shenzhen Nick Playtime Kids Ticket](https://yumfam.com/go/shenzhen-nick-playtime-kids-ticket/) — 2026-12-11
+
+- [Shanghai Haichang Ocean Park Hotel from ¥799 (≈$111): 1 Night + 2-Day Unlimited Park Tickets, Double 12 Flash Sale](https://yumfam.com/resorts/shanghai-haichang-double12-hotel-park-stay/) — 2026-12-11
+
+- [Shanghai Haichang Ocean Park Hotel Double 12 Flash Sale](https://yumfam.com/go/shanghai-haichang-double12-hotel-park-stay/) — 2026-12-11
+
 - [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10
 
 - [Xiamen Baixiang Wutong Buffet](https://yumfam.com/go/xiamen-baixiang-wutong-buffet/) — 2026-12-10
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Anji Yunshang Grassland Ski Stay from ¥1,399 (≈$194)](https://yumfam.com/resorts/anji-yunshang-grassland-ski-stay/) — 2026-12-09
 
 - [Anji Yunshang Grassland Ski Stay](https://yumfam.com/go/anji-yunshang-grassland-ski-stay/) — 2026-12-09
-
-- [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
-
-- [Yongchun Tangcheng Yupin Hot Spring Hotel — Tangerine Picking Stay](https://yumfam.com/go/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
-
-- [Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw](https://yumfam.com/buffets/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
-
-- [Xiamen Le Méridien Christmas Eve Dinner](https://yumfam.com/go/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
-
-- [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay from ¥1,299 (≈$182): Private Island & New 'Dead Sea' Hot Pools](https://yumfam.com/resorts/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
-
-- [Qiandao Lake Ziyou InterContinental Palace 2-Night Stay](https://yumfam.com/go/qiandao-lake-ziyou-intercontinental-2-night/) — 2026-12-08
-
-- [Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel](https://yumfam.com/attractions/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
-
-- [Guangzhou Zhengjia Polar Ocean World](https://yumfam.com/go/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
-
-- [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
-
-- [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch](https://yumfam.com/go/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
 
