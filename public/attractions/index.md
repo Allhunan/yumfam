@@ -5,7 +5,7 @@
 
 - [Shenzhen Nick Playtime Kids Ticket from ¥228 (≈$32): 1 Adult + 1 Child Weekday Pass with Kids' Meal](https://yumfam.com/attractions/shenzhen-nick-playtime-kids-ticket/) — 2026-12-11
 
-- [Xiamen Riyuegu Hot Spring 4-Visit Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-12-11
+- [Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-four-season-card/) — 2026-12-11
 
 - [Beijing Haidian Park Ice & Snow Carnival: All-Day Ticket from ¥59.9 (≈$8)](https://yumfam.com/attractions/beijing-haidian-park-ice-snow-carnival/) — 2026-12-09
 

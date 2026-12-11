@@ -1,16 +1,9 @@
----
-title: "Xiamen Riyuegu Hot Spring 4-Visit Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592"
-date: 2026-12-11
-draft: false
-location: "Riyuegu Hot Spring Resort, 1888–1889 Fulian Road, Haicang District, Xiamen"
-price: "¥199 (≈$28)"
-was_price: "¥592"
-valid_until: "2026-12-31"
-description: "Xiamen Riyuegu hot spring 4-visit card for ¥199 (≈$28, was ¥592): one weekday soak per quarter through December 2027, plus dining, fish-therapy and SPA vouchers, a singing-bowl meditation, treasure hunt and free shuttle to Dongfu metro station. Activate by December 31, 2026."
-cover:
-  image: "https://img.xialv.com/uploads/2025/02/26/item_pic1740572994798146.jpeg?imageView2/1/w/1050/h/588"
-  alt: "Riyuegu Hot Spring Resort in Xiamen — forest hot spring pools"
----
+# Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592
+
+- URL: https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-four-season-card/
+- Published: 2026-12-11
+- Updated: 2026-12-11
+
 
 **Deal price: 4 hot-spring visits for ¥199** (≈$28, was ¥592) · Activate by Dec 31, 2026 · One visit per quarter, usable through Dec 31, 2027 · Weekday visits; weekends +¥40 per visit
 
@@ -54,4 +47,5 @@ Each visit also comes with the resort's slow-living extras: a **singing-bowl med
 <img src="https://img.xialv.com/uploads/2026/09/14/item_pic178936524621619.jpeg?imageView2/1/w/1050/h/588" alt="Photo 8" loading="lazy" style="width:100%;border-radius:12px;">
 </div>
 
-[👉 Get this deal](/go/xiamen-riyuegu-hot-spring-4-visit-card/)
+[👉 Get this deal](/go/xiamen-riyuegu-hot-spring-four-season-card/)
+

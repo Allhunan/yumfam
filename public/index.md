@@ -5,9 +5,9 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
-- [Xiamen Riyuegu Hot Spring 4-Visit Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-12-11
+- [Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-four-season-card/) — 2026-12-11
 
-- [Xiamen Riyuegu Hot Spring 4-Visit Card](https://yumfam.com/go/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-12-11
+- [Xiamen Riyuegu Four-Season Hot Spring Card](https://yumfam.com/go/xiamen-riyuegu-hot-spring-four-season-card/) — 2026-12-11
 
 - [Xiamen Hyatt Wuyuan Bay Weekend Buffet Lunch](https://yumfam.com/go/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
 
