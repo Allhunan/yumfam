@@ -24,7 +24,9 @@
     .top .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
     .logo { font-size:24px; font-weight:800; color:var(--accent-dark); }
     .logo span { color:var(--ink); }
-    nav.main a { margin-left:22px; font-weight:600; color:var(--ink); }
+    nav.main { display:flex; flex-wrap:wrap; justify-content:flex-end; }
+    nav.main a { margin-left:22px; font-weight:600; color:var(--ink); white-space:nowrap; }
+    @media (max-width:760px){ .top .wrap { height:auto; min-height:64px; padding-top:8px; padding-bottom:8px; } nav.main a { margin-left:14px; font-size:14px; } }
     .hero { background:linear-gradient(to right,rgba(255,250,242,.94) 0%,rgba(255,250,242,.62) 46%,rgba(255,250,242,0) 72%),url('/images/hero-banner.jpg') center/cover no-repeat; }
     .hero .wrap { padding:72px 20px 64px; }
     .hero-inner { max-width:600px; }
@@ -33,6 +35,13 @@
     .hero .promo { background:rgba(255,255,255,.93); border:1px solid #f5c97b; border-radius:16px; padding:20px 24px; margin-bottom:24px; }
     .hero .promo .t { font-weight:800; font-size:18px; margin-bottom:6px; }
     .hero .promo .d { color:var(--muted); font-size:15px; margin-bottom:12px; }
+    .hero .xmas { background:rgba(255,255,255,.96); border:1px solid #b7d8c2; border-radius:16px; overflow:hidden; margin-bottom:24px; box-shadow:0 6px 20px rgba(20,83,45,.12); }
+    .hero .xmas img { display:block; width:100%; aspect-ratio:21/9; object-fit:cover; object-position:center 35%; }
+    .hero .xmas .body { padding:18px 24px 20px; }
+    .hero .xmas .t { font-weight:800; font-size:20px; color:#14532d; margin-bottom:6px; }
+    .hero .xmas .d { color:var(--muted); font-size:15px; margin-bottom:14px; }
+    .hero .xmas .btn { background:#166534; }
+    .hero .xmas .btn:hover { background:#14532d; }
     .btn { display:inline-block; background:var(--accent); color:#fff; font-weight:700; padding:12px 28px; border-radius:999px; }
     .btn:hover { background:var(--accent-dark); text-decoration:none; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; padding:12px 0 48px; }
@@ -58,6 +67,7 @@
     <a class="logo" href="/">Yum<span>Fam</span></a>
     <nav class="main">
       <a href="/winter-family-picks/" style="color:var(--accent-dark)">❄️ Winter Picks</a>
+      <a href="/christmas-family-picks/" style="color:#166534">🎄 Christmas Picks</a>
       <a href="/china-visa-free-december-2026/">Visa Guide</a>
       <a href="/buffets/">Buffets</a>
       <a href="/resorts/">Resorts</a>
@@ -72,6 +82,14 @@
     <div class="hero-inner">
       <h1>Eat Well, Stay Happy in China 🍜</h1>
       <p class="lead">Hand-picked hotel buffets, family resort escapes and kid-approved packages across China — curated in English for expats and travelers.</p>
+      <div class="xmas">
+        <a href="/christmas-family-picks/"><img src="https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588" alt="Santas and a Christmas tree in the snow at Chikan Ancient Town" referrerpolicy="no-referrer"></a>
+        <div class="body">
+          <div class="t">🎄 Christmas Family Picks 2026</div>
+          <div class="d">Two real Christmas Eve buffet dinners in Xiamen, a 51-day Christmas season, a Christmas concert and the stays &amp; buffets actually bookable on Dec 24–25 — 12 deals verified on sale December 12, from ¥99.</div>
+          <a class="btn" href="/christmas-family-picks/">See Christmas picks</a>
+        </div>
+      </div>
       <div class="promo">
         <div class="t">❄️ Winter Family Picks are live</div>
         <div class="d">Harbin ice and snow, hot-spring escapes & indoor snow parks for Dec–Feb — verified on sale November 8.</div>
