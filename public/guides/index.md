@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/guides/
 
 
+- [Qiandao Lake in Winter on a Budget: Lake-View Rooms from ¥187 a Night, Meals Included](https://yumfam.com/guides/qiandao-lake-winter-budget-stay-guide/) — 2026-12-12
+
 - [6 Winter Hot-Spring Stays in China Compared: ¥199–¥619, All Verified on Sale](https://yumfam.com/guides/winter-hot-spring-stays-under-620-compared/) — 2026-12-05
 
 - [China Hotel Buffets with Kids: What to Expect (and What to Pay)](https://yumfam.com/guides/china-hotel-buffets-with-kids-guide/) — 2026-11-27

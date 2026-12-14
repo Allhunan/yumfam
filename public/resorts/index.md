@@ -3,6 +3,20 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Holiday Inn Express Suzhou New District ¥338 (≈$48, was ¥598): 1 Night + Breakfast for 2, or 2 Nights for ¥499](https://yumfam.com/resorts/suzhou-new-district-holiday-inn-express/) — 2026-12-14
+
+- [Jiande Aviation Town Junlan Resort ¥299 (≈$42, was ¥1,599): 1 Night + Breakfast for 3 + Dinosaur Ark Tickets](https://yumfam.com/resorts/jiande-aviation-town-junlan-resort/) — 2026-12-14
+
+- [Liyang Quchanli Autograph Collection ¥899 (≈$127, was ¥1,199): 65 m² Family Room + Hot Springs by Nanshan Bamboo Sea](https://yumfam.com/resorts/liyang-quchanli-autograph-collection-hot-spring/) — 2026-12-13
+
+- [Shunde Changlu Resort ¥438 (≈$62, was ¥1,000): 1 Night + Oceanarium, Zoo, Water World & ¥200 Play Credit for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-changlu-resort-stay-play-package/) — 2026-12-13
+
+- [Swissôtel Guangzhou ¥899 (≈$127, was ¥2,188): Buy One Night Get One Free + Breakfast, or Stay with Seafood Buffet Dinner](https://yumfam.com/resorts/guangzhou-swissotel-buy-one-get-one-stay/) — 2026-12-13
+
+- [Jiangmen Enping Quanlin Villa Stay ¥399 (≈$56, was ¥788): Private Hot-Spring Pool + Breakfast & Dinner](https://yumfam.com/resorts/jiangmen-enping-quanlin-villa-private-hot-spring-pool/) — 2026-12-12
+
+- [Wuyi Jingyuan Hot Spring Hotel ¥899 (≈$127, was ¥1,699): In-Room Private Onsen + Heritage Village Entry](https://yumfam.com/resorts/wuyi-jingyuan-dielai-wangjing-hot-spring-hotel/) — 2026-12-12
+
 - [Shanghai Haichang Ocean Park Hotel from ¥799 (≈$111): 1 Night + 2-Day Unlimited Park Tickets, Double 12 Flash Sale](https://yumfam.com/resorts/shanghai-haichang-double12-hotel-park-stay/) — 2026-12-11
 
 - [Taining ANAPANA 2-Night Danxia Valley Stay ¥1,212 (≈$168): Valley Room, Breakfast & Danxia Hike, was ¥2,436](https://yumfam.com/resorts/taining-anapana-2-night-danxia-stay/) — 2026-12-11

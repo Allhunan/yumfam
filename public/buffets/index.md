@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner](https://yumfam.com/buffets/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14
+
+- [Xiamen Portman Seven Star Bay Minnan Set Meal for Two ¥298 (≈$42, was ¥498): Heritage Fujian Dishes, No Weekend Surcharge](https://yumfam.com/buffets/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
+
+- [W Xiamen Christmas Eve Buffet Dinner ¥588 (≈$83, was ¥888): One Night Only, Dec 24](https://yumfam.com/buffets/xiamen-w-hotel-christmas-eve-buffet-dinner/) — 2026-12-12
+
+- [Xiamen Portman Seven Star Bay Buffet ¥199 (≈$28, was ¥298): 1 Adult + 1 Kid, Valid to Mar 2027](https://yumfam.com/buffets/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
+
 - [Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
 
 - [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10

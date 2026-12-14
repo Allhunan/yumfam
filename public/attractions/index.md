@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Tiantian Strawberry Garden, Hangzhou ¥9.9 (≈$1.40, was ¥66): Strawberry Picking + Jiuqu Hongmei Plums to Take Home](https://yumfam.com/attractions/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
+
+- [Nanjing Ice Family Skating Rink from ¥39.9 (≈$6, was ¥69): Opening Early-Bird Tickets](https://yumfam.com/attractions/nanjing-ice-family-skating-rink-hongyang/) — 2026-12-12
+
 - [Shenzhen Nick Playtime Kids Ticket from ¥228 (≈$32): 1 Adult + 1 Child Weekday Pass with Kids' Meal](https://yumfam.com/attractions/shenzhen-nick-playtime-kids-ticket/) — 2026-12-11
 
 - [Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-four-season-card/) — 2026-12-11

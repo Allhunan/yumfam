@@ -1,7 +1,7 @@
 ---
 title: "Qingdao Sports Town Fun World — Unlimited Rides All Day, ¥49 (≈$7)"
 date: 2026-10-28
-draft: false
+draft: true
 location: "Qingdao, Shandong"
 price: "from ¥49 (≈$7)"
 was_price: "¥199"

@@ -1,7 +1,7 @@
 ---
 title: "Suzhou Jingzhi Farm Harvest Half-Day Camp ¥98 (≈$14) for 1 Adult + 1 Child: Rice Cutting, Scarecrows & Farm Games"
 date: 2026-11-07
-draft: false
+draft: true
 location: "Linhu, Wuzhong, Suzhou, Jiangsu"
 price: "¥98 (≈$14)"
 was_price: "¥128"

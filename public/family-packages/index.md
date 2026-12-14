@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Maoshan Oriental Salt Lake City ¥599 (≈$85, was ¥988): 2 Nights + 3 Days of Unlimited Park Entry for 2 Adults + 1 Child](https://yumfam.com/family-packages/maoshan-oriental-salt-lake-city-family-stay/) — 2026-12-14
+
+- [Hengdian Film City 3 Days / 2 Nights from ¥598 (≈$84, was ¥2,088): Hotel + 5-Day Unlimited Entry to 9 Attractions](https://yumfam.com/family-packages/hengdian-3-day-2-night-9-attractions/) — 2026-12-13
+
 - [Qingdao Sunac Ali Adventure Park from ¥49.9 (≈$7): 1 Adult + 1 Child, 5 Play Zones All Day](https://yumfam.com/family-packages/qingdao-sunac-ali-adventure-park/) — 2026-11-30
 
 - [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29
@@ -37,8 +41,6 @@
 
 - [Inner Mongolia Keshiketeng Snow Family Tour from ¥3,080 (≈$428): 6 Days / 5 Nights, Chongli Ski Lessons, Winter Fishing & Reindeer Tribe](https://yumfam.com/family-packages/inner-mongolia-keshiketeng-snow-family-tour/) — 2026-11-08
 
-- [Suzhou Jingzhi Farm Harvest Half-Day Camp ¥98 (≈$14) for 1 Adult + 1 Child: Rice Cutting, Scarecrows & Farm Games](https://yumfam.com/family-packages/suzhou-jingzhi-farm-half-day-camp/) — 2026-11-07
-
 - [Guangzhou Cave Adventure Park from ¥228 (≈$32): 1 Adult + 1 Child, 2.5 Hours Across 10 Cave Routes](https://yumfam.com/family-packages/guangzhou-cave-exploration-six-elements/) — 2026-11-05
 
 - [Jiaxing Senbo Water Park Tickets from ¥99 (≈$14): Indoor Heated Water Park + Fantasy Island, Valid to June 2027](https://yumfam.com/family-packages/jiaxing-senbo-water-park-tickets/) — 2026-11-04
@@ -54,8 +56,6 @@
 - [Qingdao Sunac Land — 10 Rides Unlimited for 2 Days, from ¥99 (≈$14)](https://yumfam.com/family-packages/qingdao-sunac-land-2day-pass/) — 2026-10-29
 
 - [Qiyun Mountain Ziyoujia Treehouse World — Sleep in a Treehouse + Full Scenic Ticket Pack, from ¥699 (≈$98)](https://yumfam.com/family-packages/qiyunshan-ziyoujia-treehouse/) — 2026-10-29
-
-- [Qingdao Sports Town Fun World — Unlimited Rides All Day, ¥49 (≈$7)](https://yumfam.com/family-packages/qingdao-sports-town-fun-world/) — 2026-10-28
 
 - [Moganshan Senbo Resort: Mountain Family Stay from ¥759 (≈$105) — Oct–Mar No Surcharge](https://yumfam.com/family-packages/moganshan-senbo-resort/) — 2026-10-26
 
