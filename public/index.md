@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Suzhou Paradise Forest World New Year Night Ticket ¥59 (≈$8, was ¥99): Fireworks Night, Dec 31 – Jan 3](https://yumfam.com/attractions/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
+
+- [Suzhou Paradise Forest World](https://yumfam.com/go/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
+
+- [Hangzhou Fengzhigu Ski Super Ticket ¥148 (≈$21, was ¥388): Unlimited Skiing + Snow Play + Grassland Rides](https://yumfam.com/attractions/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
+
+- [Hangzhou Fengzhigu ski area](https://yumfam.com/go/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
+
+- [Hangzhou Fengzhigu Resort Ski Stay ¥528 (≈$74, was ¥888): 1 Night + Breakfast + Ski Super Tickets for 2](https://yumfam.com/resorts/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
+
+- [Hangzhou Fengzhigu Resort Hotel](https://yumfam.com/go/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
+
+- [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
+
+- [Beijing Longtan West Lake ice rink](https://yumfam.com/go/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
+
+- [Anji Zhongnan Baicaoyuan resort](https://yumfam.com/go/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
+
+- [Anji Zhongnan Baicaoyuan Hotel Stay ¥499 (≈$70, was ¥1,380): 1 Night + 2 Park Tickets + Breakfast](https://yumfam.com/family-packages/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
+
 - [Tiantian Strawberry Garden, Hangzhou ¥9.9 (≈$1.40, was ¥66): Strawberry Picking + Jiuqu Hongmei Plums to Take Home](https://yumfam.com/attractions/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
 
 - [Tiantian Strawberry Garden, Hangzhou](https://yumfam.com/go/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Changlu Resort, Shunde](https://yumfam.com/go/shunde-changlu-resort-stay-play-package/) — 2026-12-13
 
 - [Baixiang Portman Seven Star Bay, Xiamen](https://yumfam.com/go/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
-
-- [Xiamen W Hotel Christmas Eve Buffet Dinner](https://yumfam.com/go/xiamen-w-hotel-christmas-eve-buffet-dinner/) — 2026-12-12
-
-- [Xiamen Portman Seven Star Bay Buffet 2027](https://yumfam.com/go/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
-
-- [Xiamen Portman Seven Star Bay Buffet ¥199 (≈$28, was ¥298): 1 Adult + 1 Kid, Valid to Mar 2027](https://yumfam.com/buffets/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
-
-- [Wuyi Jingyuan Hot Spring Hotel ¥899 (≈$127, was ¥1,699): In-Room Private Onsen + Heritage Village Entry](https://yumfam.com/resorts/wuyi-jingyuan-dielai-wangjing-hot-spring-hotel/) — 2026-12-12
-
-- [Wuyi Jingyuan Dielai Wangjing Hot Spring Hotel](https://yumfam.com/go/wuyi-jingyuan-dielai-wangjing-hot-spring-hotel/) — 2026-12-12
-
-- [W Xiamen Christmas Eve Buffet Dinner ¥588 (≈$83, was ¥888): One Night Only, Dec 24](https://yumfam.com/buffets/xiamen-w-hotel-christmas-eve-buffet-dinner/) — 2026-12-12
-
-- [Qiandao Lake in Winter on a Budget: Lake-View Rooms from ¥187 a Night, Meals Included](https://yumfam.com/guides/qiandao-lake-winter-budget-stay-guide/) — 2026-12-12
-
-- [Nanjing Ice Family Skating Rink Hongyang](https://yumfam.com/go/nanjing-ice-family-skating-rink-hongyang/) — 2026-12-12
-
-- [Nanjing Ice Family Skating Rink from ¥39.9 (≈$6, was ¥69): Opening Early-Bird Tickets](https://yumfam.com/attractions/nanjing-ice-family-skating-rink-hongyang/) — 2026-12-12
-
-- [Jiangmen Enping Quanlin Villa Stay ¥399 (≈$56, was ¥788): Private Hot-Spring Pool + Breakfast & Dinner](https://yumfam.com/resorts/jiangmen-enping-quanlin-villa-private-hot-spring-pool/) — 2026-12-12
 

@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Anji Zhongnan Baicaoyuan Hotel Stay ¥499 (≈$70, was ¥1,380): 1 Night + 2 Park Tickets + Breakfast](https://yumfam.com/family-packages/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
+
 - [Maoshan Oriental Salt Lake City ¥599 (≈$85, was ¥988): 2 Nights + 3 Days of Unlimited Park Entry for 2 Adults + 1 Child](https://yumfam.com/family-packages/maoshan-oriental-salt-lake-city-family-stay/) — 2026-12-14
 
 - [Hengdian Film City 3 Days / 2 Nights from ¥598 (≈$84, was ¥2,088): Hotel + 5-Day Unlimited Entry to 9 Attractions](https://yumfam.com/family-packages/hengdian-3-day-2-night-9-attractions/) — 2026-12-13

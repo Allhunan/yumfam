@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Hangzhou Fengzhigu Resort Ski Stay ¥528 (≈$74, was ¥888): 1 Night + Breakfast + Ski Super Tickets for 2](https://yumfam.com/resorts/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
+
 - [Holiday Inn Express Suzhou New District ¥338 (≈$48, was ¥598): 1 Night + Breakfast for 2, or 2 Nights for ¥499](https://yumfam.com/resorts/suzhou-new-district-holiday-inn-express/) — 2026-12-14
 
 - [Jiande Aviation Town Junlan Resort ¥299 (≈$42, was ¥1,599): 1 Night + Breakfast for 3 + Dinosaur Ark Tickets](https://yumfam.com/resorts/jiande-aviation-town-junlan-resort/) — 2026-12-14

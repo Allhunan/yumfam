@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
+
+- [Hangzhou Fengzhigu Ski Super Ticket ¥148 (≈$21, was ¥388): Unlimited Skiing + Snow Play + Grassland Rides](https://yumfam.com/attractions/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
+
+- [Suzhou Paradise Forest World New Year Night Ticket ¥59 (≈$8, was ¥99): Fireworks Night, Dec 31 – Jan 3](https://yumfam.com/attractions/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
+
 - [Tiantian Strawberry Garden, Hangzhou ¥9.9 (≈$1.40, was ¥66): Strawberry Picking + Jiuqu Hongmei Plums to Take Home](https://yumfam.com/attractions/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
 
 - [Nanjing Ice Family Skating Rink from ¥39.9 (≈$6, was ¥69): Opening Early-Bird Tickets](https://yumfam.com/attractions/nanjing-ice-family-skating-rink-hongyang/) — 2026-12-12
