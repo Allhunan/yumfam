@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Qingdao Seaview Garden Hotel from ¥519 (≈$73): Kids' Castle, Cinema, Seawater Pool & Buffet Options](https://yumfam.com/resorts/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
+
+- [Suzhou Taihu Golden Waterfront Hotel from ¥399 (≈$56): Garden Room, Kids' Club, Cinema & DIY Baking](https://yumfam.com/resorts/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16
+
 - [Hangzhou Fengzhigu Resort Ski Stay ¥528 (≈$74, was ¥888): 1 Night + Breakfast + Ski Super Tickets for 2](https://yumfam.com/resorts/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
 
 - [Holiday Inn Express Suzhou New District ¥338 (≈$48, was ¥598): 1 Night + Breakfast for 2, or 2 Nights for ¥499](https://yumfam.com/resorts/suzhou-new-district-holiday-inn-express/) — 2026-12-14

@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [xiamen pan pacific christmas eve buffet 2026](https://yumfam.com/go/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
+
+- [tonglu yn live homestay omg park](https://yumfam.com/go/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
+
+- [Tonglu Y&N Live Homestay by OMG Heartbeat Park from ¥199 (≈$28): Family Room, PS5, KTV & Breakfast](https://yumfam.com/family-packages/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
+
+- [suzhou taihu golden waterfront hotel stay](https://yumfam.com/go/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16
+
+- [Suzhou Taihu Golden Waterfront Hotel from ¥399 (≈$56): Garden Room, Kids' Club, Cinema & DIY Baking](https://yumfam.com/resorts/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16
+
+- [shanghai fisherman and goldfish childrens play](https://yumfam.com/go/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
+
+- [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
+
+- [qingdao seaview garden hotel stay](https://yumfam.com/go/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
+
+- [Qingdao Seaview Garden Hotel from ¥519 (≈$73): Kids' Castle, Cinema, Seawater Pool & Buffet Options](https://yumfam.com/resorts/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
+
+- [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
+
 - [Suzhou Paradise Forest World New Year Night Ticket ¥59 (≈$8, was ¥99): Fireworks Night, Dec 31 – Jan 3](https://yumfam.com/attractions/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
 
 - [Suzhou Paradise Forest World](https://yumfam.com/go/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Holiday Inn Express Suzhou New District ¥338 (≈$48, was ¥598): 1 Night + Breakfast for 2, or 2 Nights for ¥499](https://yumfam.com/resorts/suzhou-new-district-holiday-inn-express/) — 2026-12-14
 
 - [Holiday Inn Express Suzhou New District](https://yumfam.com/go/suzhou-new-district-holiday-inn-express/) — 2026-12-14
-
-- [Xiamen Portman Seven Star Bay Minnan Set Meal for Two ¥298 (≈$42, was ¥498): Heritage Fujian Dishes, No Weekend Surcharge](https://yumfam.com/buffets/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
-
-- [Swissôtel Guangzhou ¥899 (≈$127, was ¥2,188): Buy One Night Get One Free + Breakfast, or Stay with Seafood Buffet Dinner](https://yumfam.com/resorts/guangzhou-swissotel-buy-one-get-one-stay/) — 2026-12-13
-
-- [Swissôtel Guangzhou](https://yumfam.com/go/guangzhou-swissotel-buy-one-get-one-stay/) — 2026-12-13
-
-- [Shunde Changlu Resort ¥438 (≈$62, was ¥1,000): 1 Night + Oceanarium, Zoo, Water World & ¥200 Play Credit for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-changlu-resort-stay-play-package/) — 2026-12-13
-
-- [Liyang Quchanli, Autograph Collection](https://yumfam.com/go/liyang-quchanli-autograph-collection-hot-spring/) — 2026-12-13
-
-- [Liyang Quchanli Autograph Collection ¥899 (≈$127, was ¥1,199): 65 m² Family Room + Hot Springs by Nanshan Bamboo Sea](https://yumfam.com/resorts/liyang-quchanli-autograph-collection-hot-spring/) — 2026-12-13
-
-- [Hengdian Film City 3 Days / 2 Nights from ¥598 (≈$84, was ¥2,088): Hotel + 5-Day Unlimited Entry to 9 Attractions](https://yumfam.com/family-packages/hengdian-3-day-2-night-9-attractions/) — 2026-12-13
-
-- [Hengdian Film City](https://yumfam.com/go/hengdian-3-day-2-night-9-attractions/) — 2026-12-13
-
-- [Changlu Resort, Shunde](https://yumfam.com/go/shunde-changlu-resort-stay-play-package/) — 2026-12-13
-
-- [Baixiang Portman Seven Star Bay, Xiamen](https://yumfam.com/go/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
 

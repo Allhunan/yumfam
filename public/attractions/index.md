@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
+
 - [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
 
 - [Hangzhou Fengzhigu Ski Super Ticket ¥148 (≈$21, was ¥388): Unlimited Skiing + Snow Play + Grassland Rides](https://yumfam.com/attractions/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
