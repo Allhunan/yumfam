@@ -84,7 +84,7 @@ Read the date line on each card before you plan around it. Two Guangzhou buffets
 - **Bring ID for everyone.** Hotels and dated attractions check identity documents, and child pricing is enforced by height or age at the door. The limits printed above (1.2 m / 1.3 m / 1.4 m / 1.5 m) are the ones in the live terms.
 - **Expect a short, busy peak.** January 1–3 is a three-day holiday, so roads and rail around the big cities are busy on December 31 evening and January 3. The stay-over options exist precisely so nobody has to cross a city at midnight on cross-year night.
 
-If you are reading this after January 3, check each deal page before booking — most of these prices run into February and March, but a tier may have sold out or a price may have moved. More winter options are on our [Winter Family Picks](/winter-family-picks/) page, and Christmas-week ideas are on [Christmas Family Picks](/christmas-family-picks/).
+If you are reading this after January 3, check each deal page before booking — most of these prices run into February and March, but a tier may have sold out or a price may have moved. More winter options are on our [Winter Family Picks](/winter-family-picks/) page, and Christmas-week ideas are on [Christmas Family Picks](/christmas-family-picks/). Still deciding how to spend December 24? See our [Christmas Eve 2026 guide](/christmas-eve-2026/) for family-bookable options in Beijing, Shanghai and Guangzhou.
 
 <style>
 .autumn-list { display:flex; flex-direction:column; gap:18px; margin:20px 0; }
