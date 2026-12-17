@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
+
 - [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
 
 - [Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner](https://yumfam.com/buffets/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14

@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Zhangzhou Beixi Tangjing Hot Spring Stay ¥358 (≈$50, was ¥668): Private-Spring Room + Outdoor Onsen for 2+2](https://yumfam.com/resorts/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
+
+- [zhangzhou beixi tangjing hot spring stay](https://yumfam.com/go/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
+
+- [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
+
+- [yesanpo rongyi fairytale ski family stay](https://yumfam.com/go/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17
+
+- [Yesanpo Rongyi Fairytale Hotel Ski Stay ¥409 (≈$58, was ¥1,435): Themed Room + 2 Ski Passes with Gear](https://yumfam.com/family-packages/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17
+
+- [xiamen yuzhou wyndham christmas eve buffet 2026](https://yumfam.com/go/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
+
+- [qingdao doubletree oriental movie metropolis new year stay](https://yumfam.com/go/qingdao-doubletree-oriental-movie-metropolis-new-year-stay/) — 2026-12-17
+
+- [DoubleTree Qingdao Oriental Movie Metropolis New Year Stay ¥299 (≈$42, was ¥699): Room + Countdown Party for Two](https://yumfam.com/resorts/qingdao-doubletree-oriental-movie-metropolis-new-year-stay/) — 2026-12-17
+
+- [beijing citic guquan new year family stay](https://yumfam.com/go/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
+
+- [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
+
 - [xiamen pan pacific christmas eve buffet 2026](https://yumfam.com/go/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
 
 - [tonglu yn live homestay omg park](https://yumfam.com/go/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Anji Zhongnan Baicaoyuan resort](https://yumfam.com/go/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
 
 - [Anji Zhongnan Baicaoyuan Hotel Stay ¥499 (≈$70, was ¥1,380): 1 Night + 2 Park Tickets + Breakfast](https://yumfam.com/family-packages/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
-
-- [Tiantian Strawberry Garden, Hangzhou ¥9.9 (≈$1.40, was ¥66): Strawberry Picking + Jiuqu Hongmei Plums to Take Home](https://yumfam.com/attractions/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
-
-- [Tiantian Strawberry Garden, Hangzhou](https://yumfam.com/go/hangzhou-tiantians-strawberry-garden/) — 2026-12-14
-
-- [Pan Pacific Xiamen Weekend Family Buffet](https://yumfam.com/go/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14
-
-- [Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner](https://yumfam.com/buffets/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14
-
-- [Maoshan Oriental Salt Lake City Family Stay](https://yumfam.com/go/maoshan-oriental-salt-lake-city-family-stay/) — 2026-12-14
-
-- [Maoshan Oriental Salt Lake City ¥599 (≈$85, was ¥988): 2 Nights + 3 Days of Unlimited Park Entry for 2 Adults + 1 Child](https://yumfam.com/family-packages/maoshan-oriental-salt-lake-city-family-stay/) — 2026-12-14
-
-- [Jiande Aviation Town Junlan Resort ¥299 (≈$42, was ¥1,599): 1 Night + Breakfast for 3 + Dinosaur Ark Tickets](https://yumfam.com/resorts/jiande-aviation-town-junlan-resort/) — 2026-12-14
-
-- [Jiande Aviation Town Junlan Resort](https://yumfam.com/go/jiande-aviation-town-junlan-resort/) — 2026-12-14
-
-- [Holiday Inn Express Suzhou New District ¥338 (≈$48, was ¥598): 1 Night + Breakfast for 2, or 2 Nights for ¥499](https://yumfam.com/resorts/suzhou-new-district-holiday-inn-express/) — 2026-12-14
-
-- [Holiday Inn Express Suzhou New District](https://yumfam.com/go/suzhou-new-district-holiday-inn-express/) — 2026-12-14
 

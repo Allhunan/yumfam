@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [DoubleTree Qingdao Oriental Movie Metropolis New Year Stay ¥299 (≈$42, was ¥699): Room + Countdown Party for Two](https://yumfam.com/resorts/qingdao-doubletree-oriental-movie-metropolis-new-year-stay/) — 2026-12-17
+
+- [Zhangzhou Beixi Tangjing Hot Spring Stay ¥358 (≈$50, was ¥668): Private-Spring Room + Outdoor Onsen for 2+2](https://yumfam.com/resorts/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
+
 - [Qingdao Seaview Garden Hotel from ¥519 (≈$73): Kids' Castle, Cinema, Seawater Pool & Buffet Options](https://yumfam.com/resorts/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
 
 - [Suzhou Taihu Golden Waterfront Hotel from ¥399 (≈$56): Garden Room, Kids' Club, Cinema & DIY Baking](https://yumfam.com/resorts/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16

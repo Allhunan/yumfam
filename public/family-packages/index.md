@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
+
+- [Yesanpo Rongyi Fairytale Hotel Ski Stay ¥409 (≈$58, was ¥1,435): Themed Room + 2 Ski Passes with Gear](https://yumfam.com/family-packages/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17
+
 - [Tonglu Y&N Live Homestay by OMG Heartbeat Park from ¥199 (≈$28): Family Room, PS5, KTV & Breakfast](https://yumfam.com/family-packages/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
 
 - [Anji Zhongnan Baicaoyuan Hotel Stay ¥499 (≈$70, was ¥1,380): 1 Night + 2 Park Tickets + Breakfast](https://yumfam.com/family-packages/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
