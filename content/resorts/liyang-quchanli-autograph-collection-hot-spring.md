@@ -10,6 +10,9 @@ description: "One night in a 65 m² family room at Liyang Quchanli Hotel, Autogr
 cover:
   image: "https://img.xialv.com/uploads/2026/09/17/item_pic178963566826561.jpeg?imageView2/1/w/1050/h/588"
   alt: "Quchanli Hotel, Autograph Collection, by the Nanshan Bamboo Sea, Liyang"
+hotel_rating: 4.7
+hotel_rating_count: 877
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 65 m² family room, 1 night + breakfast, hot springs & kids' parks for 2 adults + 1 child — ¥899** (≈$127, was ¥1,199) · Valid Dec 11, 2026 – Apr 30, 2027 · **No weekend surcharge**
@@ -29,7 +32,16 @@ Liyang, in southern Jiangsu about an hour from Nanjing and two from Shanghai, is
 
 ## What guests say
 
-This is a new listing on the booking platform and has **no merchant reviews yet**. We will update this section once guest reviews come in.
+**4.7/5 from 877 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121086259.html). This is a new listing on the booking platform and has no merchant reviews yet, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “Facilities: very complete. Cleanliness: spotless and tidy. Setting: elegant and atmospheric. Service: 100% on point. This trip [...]”
+>
+> — Ctrip guest M43210\*\*\*\*, 29 November 2026
+
+> “The 245th hotel we've checked in to with our kid. An Autograph Collection hidden beside the Nanshan Bamboo Sea, formerly a Shilili, with its round-and-square shapes [...]”
+>
+> — Ctrip guest “Chiya\*\*\*\*”, 21 November 2026
+
 ## 📸 Photos
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0;">

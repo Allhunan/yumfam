@@ -11,6 +11,9 @@ description: "Beijing Junhe Howard Johnson from ¥619 (≈$87, was ¥999): a cas
 cover:
   image: "https://img.xialv.com/uploads/2026/08/25/item_pic1787638199541877.jpeg?imageView2/1/w/1050/h/588"
   alt: "Beijing Junhe Howard Johnson Hotel — European castle-style hotel on the Chaobai River"
+hotel_rating: 4.7
+hotel_rating_count: 1343
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a deluxe room from ¥619** (≈$87, was ¥999) · Breakfast for 2 + hot-spring tickets for 2 (unlimited entry during your stay) + fruit-picking tickets for 2 · Valid Dec 1, 2026 – Apr 30, 2027 · Book by 23:00 the day before · Refundable if unbooked
@@ -31,7 +34,15 @@ An hour from downtown Beijing, on the banks of the Chaobai River — nicknamed "
 
 ## What guests say
 
-No merchant reviews on the booking platform yet for this listing.
+**4.7/5 from 1,343 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/3663441.html). There are no merchant reviews on the booking platform yet for this listing, so we checked Ctrip, China's largest travel site. Note the second excerpt below is sharply critical of a family suite — worth weighing against the overall score. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “Came to soak in the hot springs with my mother, and we were happy with everything, especially the service, from the front desk and housekeeping to the restaurant. The hotel's location is a bit [...]”
+>
+> — Ctrip guest 205366\*\*\*\*, 26 November 2026
+
+> “Supposedly Shunyi's highest-spec hotel — the ¥1,399-a-night family suite disgusted me the moment I walked in; everywhere there were things that would not wash [...]”
+>
+> — Ctrip guest 1390101\*\*\*\*, 25 October 2026
 
 ---
 

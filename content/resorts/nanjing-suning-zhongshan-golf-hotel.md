@@ -11,6 +11,9 @@ description: "Nanjing Suning Zhongshan Golf Hotel from ¥999 (≈$139, was ¥1,4
 cover:
   image: "https://img.xialv.com/uploads/2026/03/23/item_pic1774230641426158.jpeg?imageView2/1/w/1050/h/588"
   alt: "Nanjing Suning Zhongshan Golf Hotel — hotel exterior and grounds"
+hotel_rating: 4.8
+hotel_rating_count: 3307
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night, 52㎡ garden-view balcony room — ¥999** (≈$139, was ¥1,499) · Breakfast for 2 · Seasonal afternoon tea for 2 · First-round minibar free · 200㎡ castle-style indoor kids' park included · Valid October 21, 2026 – March 31, 2027 · ⏰ refundable if unreserved · Book by 20:00 the day before
@@ -29,7 +32,15 @@ Practical notes: there is no surcharge on weekends or holidays — the only surc
 
 ## What guests say
 
-No written guest reviews for this hotel listing on the booking platform yet — its merchant page shows only two default good ratings with no review text. The listing itself is a current sale, verified available on November 3, 2026.
+**4.8/5 from 3,307 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/378810.html). The booking platform shows no written guest reviews for this listing yet — only two default good ratings with no review text — so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “The butler, front desk and restaurant service were all good. The scenery is nice too, and it's fairly quiet.”
+>
+> — Anonymous Ctrip guest, 7 December 2026
+
+> “The room pairs black with orange — lively without losing a steady, elegant feel. The facilities are well maintained and very new.”
+>
+> — Ctrip guest “adv\*\*\*\*”, 5 December 2026
 
 ---
 

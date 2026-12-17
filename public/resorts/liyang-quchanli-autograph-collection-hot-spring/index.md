@@ -22,7 +22,16 @@ Liyang, in southern Jiangsu about an hour from Nanjing and two from Shanghai, is
 
 ## What guests say
 
-This is a new listing on the booking platform and has **no merchant reviews yet**. We will update this section once guest reviews come in.
+**4.7/5 from 877 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121086259.html). This is a new listing on the booking platform and has no merchant reviews yet, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “Facilities: very complete. Cleanliness: spotless and tidy. Setting: elegant and atmospheric. Service: 100% on point. This trip [...]”
+>
+> — Ctrip guest M43210\*\*\*\*, 29 November 2026
+
+> “The 245th hotel we've checked in to with our kid. An Autograph Collection hidden beside the Nanshan Bamboo Sea, formerly a Shilili, with its round-and-square shapes [...]”
+>
+> — Ctrip guest “Chiya\*\*\*\*”, 21 November 2026
+
 ## 📸 Photos
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0;">

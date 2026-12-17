@@ -10,6 +10,9 @@ description: "Sanya Swissôtel Yalong Bay from ¥1,299 (≈$180, was ¥2,688) fo
 cover:
   image: "https://img.xialv.com/uploads/2025/09/18/item_pic_origin1758188113124480.jpeg?imageView2/1/w/1050/h/588"
   alt: "Swissôtel Yalong Bay Sanya — family resort with ring-lagoon pool"
+hotel_rating: 4.6
+hotel_rating_count: 8219
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2 nights in a Swiss family room + daily breakfast for 2 adults + 2 kids + 1 buffet dinner for 2 — ¥1,299** (≈$180, was ¥2,688) · Valid December 1, 2026 – February 28, 2027 · Book by 23:59 the day before · Refundable if unbooked
@@ -31,7 +34,15 @@ A warm-winter escape in Yalong Bay: the Accor-run Swissôtel sits in a classical
 
 ## What guests say
 
-No guest reviews for this hotel on the booking platform yet — this is a newly listed deal.
+**4.6/5 from 8,219 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/124698526.html). There are no guest reviews for this hotel on the booking platform yet — this is a newly listed deal — so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “A friend recommended it. The grounds are lovely, flowers and greenery everywhere, and the pools are very convenient for swimming; the garden-style decor, the lobby [...]”
+>
+> — Anonymous Ctrip guest, 8 December 2026
+
+> “The hotel upgraded me to a huge room and even sent up a birthday cake — so thoughtful. Very happy with the service here; next time I will [...]”
+>
+> — Ctrip guest “Kc \*\*”, 13 December 2026
 
 ## 📸 Photos
 

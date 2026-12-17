@@ -21,6 +21,20 @@ Winter in Sanya is the point: while the north freezes, Sanya Bay stays warm enou
 
 ---
 
+## What guests say
+
+**4.8/5 from 2,211 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/133289743.html). This deal listing carries no guest reviews on the booking platform yet, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “A great stay at voco Sanya Bay! The staff were warm and attentive, quick to respond, and thorough with the details — the whole stay felt very [...]”
+>
+> — Ctrip guest “小阿\*\*”, 3 December 2026
+
+> “The hotel's facilities are complete, and the one-bedroom suite we booked was very comfortable. Carson at the front desk was very prompt in helping solve a problem [...]”
+>
+> — Ctrip guest “here-\*”, 15 December 2026
+
+---
+
 ## 📸 Photos
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0;">

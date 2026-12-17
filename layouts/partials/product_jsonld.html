@@ -1,13 +1,14 @@
 {{/* Product JSON-LD for deal pages. Renders only when .Params.price exists. */}}
 {{ if .Params.price }}
 {{ $p := .Params.price }}
-{{ $nums := findRE "[0-9,]+" $p }}
-{{ if gt (len $nums) 0 }}
-{{ $clean := replace (index $nums 0) "," "" }}
+{{/* Match ¥ amounts only, decimals included ("¥38.9", "¥1,299", "¥19.9–¥169.9"): a bare [0-9,]+ truncated ¥38.9 to 38 and also matched the ≈$ figure and night counts. RE2, so \\. in the template string. */}}
+{{ $amounts := findRE "¥[0-9,]+(?:\\.[0-9]+)?" $p }}
+{{ if gt (len $amounts) 0 }}
+{{ $clean := replace (replace (index $amounts 0) "¥" "") "," "" }}
 {{ $offer := dict "priceCurrency" "CNY" "availability" "https://schema.org/InStock" "url" .Permalink }}
-{{ if and (gt (len $nums) 1) (findRE "¥[0-9,]+\\s*[–—-]\\s*¥[0-9,]+" $p) }}
-  {{/* Price range -> AggregateOffer with lowPrice/highPrice (Google-accepted; minPrice/maxPrice are NOT valid on Offer) */}}
-  {{ $offer = merge $offer (dict "@type" "AggregateOffer" "lowPrice" $clean "highPrice" (replace (index $nums 1) "," "")) }}
+{{ if eq (len $amounts) 2 }}
+  {{/* Exactly two ¥ amounts = price range, written low–high -> AggregateOffer with lowPrice/highPrice (Google-accepted; minPrice/maxPrice are NOT valid on Offer). One amount, or an unexpected 3+, falls back to a plain Offer on the first amount rather than inventing a range. */}}
+  {{ $offer = merge $offer (dict "@type" "AggregateOffer" "lowPrice" $clean "highPrice" (replace (replace (index $amounts 1) "¥" "") "," "")) }}
 {{ else }}
   {{ $offer = merge $offer (dict "@type" "Offer" "price" $clean) }}
 {{ end }}
@@ -26,6 +27,14 @@
 {{ end }}
 {{ $data := dict "@context" "https://schema.org" "@type" "Product" "name" $name "description" (.Params.description | default .Summary) "offers" $offer }}
 {{ with .Params.cover.image }}{{ $data = merge $data (dict "image" .) }}{{ end }}
+{{/* aggregateRating only for lodging sections (resorts / family-packages) and only when the pipeline recorded both fields — a hotel's stay rating must never be attached to a buffet or attraction product. Pages carrying these fields show the same rating visibly in "What guests say" (pipeline rule), as Google requires. Values are cast to numbers (front matter may quote them or use thousands separators) and dropped if out of range for a 5-point scale, rather than emitting invalid markup. */}}
+{{ if and .Params.hotel_rating .Params.hotel_rating_count (in (slice "resorts" "family-packages") .Section) }}
+  {{ $rating := float (replace (printf "%v" .Params.hotel_rating) "," "") }}
+  {{ $count := int (replace (printf "%v" .Params.hotel_rating_count) "," "") }}
+  {{ if and (gt $rating 0.0) (le $rating 5.0) (gt $count 0) }}
+    {{ $data = merge $data (dict "aggregateRating" (dict "@type" "AggregateRating" "ratingValue" $rating "reviewCount" $count "bestRating" 5)) }}
+  {{ end }}
+{{ end }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{ end }}
 {{ end }}

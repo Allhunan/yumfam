@@ -23,7 +23,15 @@ An hour from downtown Beijing, on the banks of the Chaobai River — nicknamed "
 
 ## What guests say
 
-No merchant reviews on the booking platform yet for this listing.
+**4.7/5 from 1,343 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/3663441.html). There are no merchant reviews on the booking platform yet for this listing, so we checked Ctrip, China's largest travel site. Note the second excerpt below is sharply critical of a family suite — worth weighing against the overall score. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “Came to soak in the hot springs with my mother, and we were happy with everything, especially the service, from the front desk and housekeeping to the restaurant. The hotel's location is a bit [...]”
+>
+> — Ctrip guest 205366\*\*\*\*, 26 November 2026
+
+> “Supposedly Shunyi's highest-spec hotel — the ¥1,399-a-night family suite disgusted me the moment I walked in; everywhere there were things that would not wash [...]”
+>
+> — Ctrip guest 1390101\*\*\*\*, 25 October 2026
 
 ---
 

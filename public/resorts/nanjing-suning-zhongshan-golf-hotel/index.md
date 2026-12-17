@@ -21,7 +21,15 @@ Practical notes: there is no surcharge on weekends or holidays — the only surc
 
 ## What guests say
 
-No written guest reviews for this hotel listing on the booking platform yet — its merchant page shows only two default good ratings with no review text. The listing itself is a current sale, verified available on November 3, 2026.
+**4.8/5 from 3,307 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-17 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/378810.html). The booking platform shows no written guest reviews for this listing yet — only two default good ratings with no review text — so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> “The butler, front desk and restaurant service were all good. The scenery is nice too, and it's fairly quiet.”
+>
+> — Anonymous Ctrip guest, 7 December 2026
+
+> “The room pairs black with orange — lively without losing a steady, elegant feel. The facilities are well maintained and very new.”
+>
+> — Ctrip guest “adv\*\*\*\*”, 5 December 2026
 
 ---
 
