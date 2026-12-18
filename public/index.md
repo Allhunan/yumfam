@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Wanda Realm Sanya Haitang Bay 2 Nights from ¥1,212 (≈$170, was ¥1,599): Breakfast, Pizza & Qingbuliang, Winter to Mar 31](https://yumfam.com/resorts/sanya-wanda-realm-haitang-bay-winter-stay/) — 2026-12-18
+
+- [Shunde Country Garden New Year Stay ¥488 (≈$68, was ¥1,099): Room + Buffet Breakfast & Dinner for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-country-garden-new-year-stay/) — 2026-12-18
+
+- [shunde country garden new year stay](https://yumfam.com/go/shunde-country-garden-new-year-stay/) — 2026-12-18
+
+- [sanya wanda realm haitang bay winter stay](https://yumfam.com/go/sanya-wanda-realm-haitang-bay-winter-stay/) — 2026-12-18
+
+- [Qingdao Crowne Plaza Oriental Movie Metropolis New Year's Eve ¥399 (≈$56, was ¥999): Sea-View Terrace Room + Party for Two](https://yumfam.com/resorts/qingdao-crowne-plaza-oriental-movie-metropolis-new-year-stay/) — 2026-12-18
+
+- [qingdao crowne plaza oriental movie metropolis new year stay](https://yumfam.com/go/qingdao-crowne-plaza-oriental-movie-metropolis-new-year-stay/) — 2026-12-18
+
+- [hangzhou fuchun fangcaodi winter stay](https://yumfam.com/go/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
+
+- [Hangzhou Fuchun Fangcaodi Resort from ¥428 (≈$60, was ¥888): Garden Room, Breakfast, Kids' Park & Hobbit Village](https://yumfam.com/resorts/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
+
+- [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
+
+- [guangzhou senba treetop adventure christmas new year](https://yumfam.com/go/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
+
 - [Zhangzhou Beixi Tangjing Hot Spring Stay ¥358 (≈$50, was ¥668): Private-Spring Room + Outdoor Onsen for 2+2](https://yumfam.com/resorts/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
 
 - [zhangzhou beixi tangjing hot spring stay](https://yumfam.com/go/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Qingdao Seaview Garden Hotel from ¥519 (≈$73): Kids' Castle, Cinema, Seawater Pool & Buffet Options](https://yumfam.com/resorts/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
 
 - [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
-
-- [Suzhou Paradise Forest World New Year Night Ticket ¥59 (≈$8, was ¥99): Fireworks Night, Dec 31 – Jan 3](https://yumfam.com/attractions/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
-
-- [Suzhou Paradise Forest World](https://yumfam.com/go/suzhou-paradise-forest-world-new-year-night/) — 2026-12-15
-
-- [Hangzhou Fengzhigu Ski Super Ticket ¥148 (≈$21, was ¥388): Unlimited Skiing + Snow Play + Grassland Rides](https://yumfam.com/attractions/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
-
-- [Hangzhou Fengzhigu ski area](https://yumfam.com/go/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
-
-- [Hangzhou Fengzhigu Resort Ski Stay ¥528 (≈$74, was ¥888): 1 Night + Breakfast + Ski Super Tickets for 2](https://yumfam.com/resorts/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
-
-- [Hangzhou Fengzhigu Resort Hotel](https://yumfam.com/go/hangzhou-fengzhigu-resort-ski-stay/) — 2026-12-15
-
-- [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
-
-- [Beijing Longtan West Lake ice rink](https://yumfam.com/go/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
-
-- [Anji Zhongnan Baicaoyuan resort](https://yumfam.com/go/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
-
-- [Anji Zhongnan Baicaoyuan Hotel Stay ¥499 (≈$70, was ¥1,380): 1 Night + 2 Park Tickets + Breakfast](https://yumfam.com/family-packages/anji-zhongnan-baicaoyuan-hotel-stay/) — 2026-12-15
 

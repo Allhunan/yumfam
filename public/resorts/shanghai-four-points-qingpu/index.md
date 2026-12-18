@@ -26,7 +26,15 @@ The family hook is next door in the same complex: **Guji Planet kids' park** on 
 
 ## What guests say
 
-No guest reviews yet — the booking platform's review pool for this hotel is still empty, and the hotel itself only opened in September 2026. What's verifiable from the listing itself: all 149 rooms are brand-new with the Four Points Comfort Bed and 65-inch TVs, every bundle includes the first round of the mini-bar free, and the rates hold with no surcharge across weekends and every major holiday through February 2027. We'll update this section as real guest reviews come in.
+**4.5/5 from 149 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/135317869.html). No guest reviews yet on the booking platform — the hotel only opened in September 2026 — so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A very pleasant stay! The hotel's location is convenient, the environment clean and comfortable. Staff member Eva was professional and friendly, with fast service responses…"
+>
+> — Ctrip guest "Lv-zl", 9 December 2026
+
+> "Overall very satisfied — the front desk even upgraded our room type, on the 11th floor with two floor-to-ceiling windows and a great view, and breakfast…"
+>
+> — Ctrip guest "9X9", 17 December 2026
 
 ---
 

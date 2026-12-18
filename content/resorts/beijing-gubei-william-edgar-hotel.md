@@ -11,6 +11,9 @@ description: "Gubei's William Edgar Hotel from ¥899 (≈$125, was ¥1,210) — 
 cover:
   image: "https://img.xialv.com/uploads/2026/05/26/item_pic1779782268810386.jpeg?imageView2/1/w/1050/h/588"
   alt: "Gubei William Edgar Hotel — rooms overlooking Gubei Water Town"
+hotel_rating: 4.7
+hotel_rating_count: 494
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night + breakfast for 2 + town tickets ×2 + hot-spring tickets ×2 — ¥899** (≈$125, was ¥1,210) · Valid Nov 20, 2026 – Jul 15, 2027 · Book at least 2 days ahead · Unbooked vouchers are refundable
@@ -36,9 +39,15 @@ Like the other Gubei hotels, the stay includes multiple re-entries to the water 
 
 ## What guests say
 
-The hotel has only 3 reviews in the platform's merchant review pool, so treat this as a thinly reviewed find. Translated:
+**4.7/5 from 494 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/2586261.html). The booking platform's merchant pool holds only 3 reviews for this hotel, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
 
-> "Superb value." — guest review, Jun 2022
+> "The location is very convenient — right by the shuttle stop in the centre of the scenic area. The room is very large and warm, facilities complete, and breakfast…"
+>
+> — Ctrip guest, 17 November 2026
+
+> "Facilities: the windows are small, and as it was renovated early the room furnishings feel rather dated; the balcony is reached through the bathroom…"
+>
+> — Ctrip guest "M229670****", 6 October 2026
 
 ---
 

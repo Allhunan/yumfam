@@ -28,9 +28,15 @@ Like the other Gubei hotels, the stay includes multiple re-entries to the water 
 
 ## What guests say
 
-The hotel has only 3 reviews in the platform's merchant review pool, so treat this as a thinly reviewed find. Translated:
+**4.7/5 from 494 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/2586261.html). The booking platform's merchant pool holds only 3 reviews for this hotel, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
 
-> "Superb value." — guest review, Jun 2022
+> "The location is very convenient — right by the shuttle stop in the centre of the scenic area. The room is very large and warm, facilities complete, and breakfast…"
+>
+> — Ctrip guest, 17 November 2026
+
+> "Facilities: the windows are small, and as it was renovated early the room furnishings feel rather dated; the balcony is reached through the bathroom…"
+>
+> — Ctrip guest "M229670****", 6 October 2026
 
 ---
 

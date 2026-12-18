@@ -19,7 +19,15 @@ For a straightforward Suzhou base, this **Holiday Inn Express in the New Distric
 
 ## What guests say
 
-This listing has **no merchant reviews yet** on the booking platform. We will update this section once guest reviews come in.
+**4.5/5 from 2,149 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/14989760.html). This listing has no merchant reviews yet on the booking platform, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Very satisfied with this stay overall. Check-in went smoothly, the front desk was friendly and answered every question. The room was cleaned very well, and the bedding…"
+>
+> — Anonymous Ctrip guest, 9 December 2026
+
+> "First time at the Longfor Paradise Walk in Mudu — the mall is huge, easily half a day of eating and browsing. The Holiday Inn sits right above the mall…"
+>
+> — Ctrip guest "zzrzzrzzr", 3 December 2026
 
 ---
 ## 📸 Photos

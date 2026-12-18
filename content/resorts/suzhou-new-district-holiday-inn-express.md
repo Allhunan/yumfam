@@ -10,6 +10,9 @@ description: "A superior room at Holiday Inn Express Suzhou New District from ¥
 cover:
   image: "https://img.xialv.com/uploads/2026/11/17/item_pic_origin1794906264890955.jpeg?imageView2/1/w/1050/h/588"
   alt: "Holiday Inn Express Suzhou New District"
+hotel_rating: 4.5
+hotel_rating_count: 2149
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: superior king/twin, 1 night + buffet breakfast for 2 — ¥338** (≈$48, was ¥598) · Valid to Mar 31, 2027 · **No weekend surcharge**
@@ -26,7 +29,15 @@ For a straightforward Suzhou base, this **Holiday Inn Express in the New Distric
 
 ## What guests say
 
-This listing has **no merchant reviews yet** on the booking platform. We will update this section once guest reviews come in.
+**4.5/5 from 2,149 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/14989760.html). This listing has no merchant reviews yet on the booking platform, so we checked Ctrip, China's largest travel site. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Very satisfied with this stay overall. Check-in went smoothly, the front desk was friendly and answered every question. The room was cleaned very well, and the bedding…"
+>
+> — Anonymous Ctrip guest, 9 December 2026
+
+> "First time at the Longfor Paradise Walk in Mudu — the mall is huge, easily half a day of eating and browsing. The Holiday Inn sits right above the mall…"
+>
+> — Ctrip guest "zzrzzrzzr", 3 December 2026
 
 ---
 ## 📸 Photos

@@ -23,7 +23,15 @@ Qiandao Lake's Ziyou InterContinental Palace is the only hotel on Xianshan Penin
 
 ## What guests say
 
-No guest reviews for this stay have been posted on the booking platform yet — it only went on sale in late November — so we can't quote any here. We'll add guest feedback once the first guests have stayed.
+**4.8/5 from 9,303 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/346320.html). No guest reviews for this stay have been posted on the booking platform yet, so we checked Ctrip, China's largest travel site (the property is listed there as the Qiandao Lake Free InterContinental Palace, on Xianshan Peninsula). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This hotel is high quality, the hygiene and environment are good, details are done well, and the elders in our family were very satisfied. The buffet breakfast is rich, and the indoor…"
+>
+> — Ctrip guest "M526002****", 21 November 2026
+
+> "Brought our baby to Qiandao Lake for a holiday and stayed at the Free InterContinental Palace — the overall experience exceeded expectations! After arriving they upgraded our room type…"
+>
+> — Ctrip guest "M490108****", 3 December 2026
 
 ## 📸 Photos
 

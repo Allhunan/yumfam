@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
+
 - [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
 
 - [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15

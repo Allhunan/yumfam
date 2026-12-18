@@ -10,6 +10,9 @@ description: "Qiandao Lake Ziyou InterContinental Palace 2-night stay from ¥1,2
 cover:
   image: "https://img.xialv.com/uploads/2026/10/21/item_pic1792543929563254.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qiandao Lake Ziyou InterContinental Palace — lake-view rooms on a private peninsula"
+hotel_rating: 4.8
+hotel_rating_count: 9303
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2-night stay from ¥1,299** (≈$182, was ¥2,888) · Forest room + breakfast + shared perks · Valid Nov 20, 2026 – Mar 31, 2027 · Check-in 15:00, check-out 12:00 · Book by 17:00 the day before · Refundable if unbooked
@@ -30,7 +33,15 @@ Qiandao Lake's Ziyou InterContinental Palace is the only hotel on Xianshan Penin
 
 ## What guests say
 
-No guest reviews for this stay have been posted on the booking platform yet — it only went on sale in late November — so we can't quote any here. We'll add guest feedback once the first guests have stayed.
+**4.8/5 from 9,303 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/346320.html). No guest reviews for this stay have been posted on the booking platform yet, so we checked Ctrip, China's largest travel site (the property is listed there as the Qiandao Lake Free InterContinental Palace, on Xianshan Peninsula). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This hotel is high quality, the hygiene and environment are good, details are done well, and the elders in our family were very satisfied. The buffet breakfast is rich, and the indoor…"
+>
+> — Ctrip guest "M526002****", 21 November 2026
+
+> "Brought our baby to Qiandao Lake for a holiday and stayed at the Free InterContinental Palace — the overall experience exceeded expectations! After arriving they upgraded our room type…"
+>
+> — Ctrip guest "M490108****", 3 December 2026
 
 ## 📸 Photos
 

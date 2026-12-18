@@ -12,6 +12,9 @@ cover:
   image: "https://img.xialv.com/uploads/2026/10/21/item_pic1792543929563254.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qiandao Lake Free InterContinental"
 klook_link: "https://klook.tpx.lt/Nwcxyoqa"
+hotel_rating: 4.8
+hotel_rating_count: 9303
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: ¥1119** (≈$155, was ¥2888 — 61% off) for 2 nights · ⏰ Usable October 26, 2026 – June 30, 2027 · Book by 17:00 the day before · Refundable if unbooked
@@ -33,7 +36,15 @@ The rooms lean into the setting: nearly every room has **dual balconies** — wa
 
 ## What guests say
 
-No guest reviews on the booking platform yet for this Double 11 deal — it's a newly listed promotion, so the platform's review pool for it is still empty. The fuller picture sits on Trip.com, where the same property (listed as InterContinental One Thousand Island Lake Resort, on Xianshan Peninsula) carries a **4.7/5 rating from over 8,700 guest reviews**. Guests there praise the secluded lakeside setting and lake-view rooms (April 2026), a kids' club that suits children under 8 and rentable e-scooters — while noting limited dining nearby (February 2026) — and fast room changes when something goes wrong, plus stargazing balconies and a good breakfast dessert selection (May 2026). The balancing notes are worth knowing too: a few guests mention ageing facilities and weak midday air-conditioning in summer. These are Trip.com guest reviews, not the booking platform's own — quoted here so the hotel's track record isn't hidden behind an empty review pool. What's verifiable before you book: this is the peninsula's only hotel (genuinely one-island-one-hotel), the 2-night tier is refundable while unbooked, and the validity runs to June 30, 2027 — so a speculative booking for a spring lakeside weekend costs nothing if plans change.
+**4.8/5 from 9,303 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/346320.html). No guest reviews on the booking platform yet for this deal, so we checked Ctrip, China's largest travel site (the property is listed there as the Qiandao Lake Free InterContinental Palace, on Xianshan Peninsula). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This hotel is high quality, the hygiene and environment are good, details are done well, and the elders in our family were very satisfied. The buffet breakfast is rich, and the indoor…"
+>
+> — Ctrip guest "M526002****", 21 November 2026
+
+> "Brought our baby to Qiandao Lake for a holiday and stayed at the Free InterContinental Palace — the overall experience exceeded expectations! After arriving they upgraded our room type…"
+>
+> — Ctrip guest "M490108****", 3 December 2026
 
 ## 📸 Photos
 
