@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
+
 - [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
 
 - [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16

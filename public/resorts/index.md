@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Mengshanshui Ski Stay from ¥499 (≈$70): Jiangnan Tianchi Ski Passes for Two + Breakfast, No Weekend Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
+
+- [Deqing Xiazhu Lake 2-Night Family Stay from ¥399 (≈$56): Senbo Fantasy Island + Wetland Park, No New Year Surcharge](https://yumfam.com/resorts/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
+
+- [Huizhou Shuangyue Bay Sea Hot Spring Stay ¥399 (≈$56, was ¥899): Sea-View Room, Breakfast & Sea-Spring Bathing for Two](https://yumfam.com/resorts/huizhou-shuangyue-bay-xianghai-sea-hot-spring-stay/) — 2026-12-19
+
 - [Hangzhou Fuchun Fangcaodi Resort from ¥428 (≈$60, was ¥888): Garden Room, Breakfast, Kids' Park & Hobbit Village](https://yumfam.com/resorts/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
 
 - [Qingdao Crowne Plaza Oriental Movie Metropolis New Year's Eve ¥399 (≈$56, was ¥999): Sea-View Terrace Room + Party for Two](https://yumfam.com/resorts/qingdao-crowne-plaza-oriental-movie-metropolis-new-year-stay/) — 2026-12-18

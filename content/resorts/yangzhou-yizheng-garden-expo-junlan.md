@@ -11,6 +11,9 @@ description: "Yangzhou Yizheng Garden Expo Junlan Resort Double-11 deal from ¥5
 cover:
   image: "https://img.xialv.com/uploads/2026/07/21/item_pic1784603760992565.jpeg?imageView2/1/w/1050/h/588"
   alt: "Yangzhou Yizheng Garden Expo Junlan Resort"
+hotel_rating: 4.7
+hotel_rating_count: 538
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: ¥599** (≈$83, was ¥899 — 33% off) for 1 night · ⏰ Valid October 21, 2026 – January 31, 2027 · Weekends and New Year at no surcharge · Refundable if unbooked
@@ -29,7 +32,17 @@ A quiet garden-expo-side suite stay between Yangzhou and Nanjing: the **¥599** 
 
 ## What guests say
 
-No guest reviews on the booking platform yet — this is a new Double-11 listing for the resort. What's verifiable before you go: the hotel is a Junlan (Narada) resort property at the Yizheng Garden Expo site, the suite tier is genuinely a suite at a standard-room price, and every tier is refundable until you book it — so a speculative weekend purchase carries no sunk-cost risk if plans change.
+**4.7/5 from 538 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/73261800.html). No guest reviews on the booking platform yet for this listing, so we checked Ctrip. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room is lovely and big, but the twin beds can't easily be pushed together — book a king instead! Service is excellent; anything phoned to the front desk arrives within five minutes…"
+>
+> — Ctrip guest "欠一个cherish", 22 November 2026
+
+> "Here for a music festival — the hotel service was so warm! I fell and cut my hand; the front desk gave me plasters and iodine, and best of all some nougat!…"
+>
+> — Ctrip guest "M418702****", 29 November 2026
+
+---
 
 ## 📸 Photos
 

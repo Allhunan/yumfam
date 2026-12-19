@@ -11,6 +11,9 @@ description: "Shangrao Yuexi Kaiyuan Guantang from ¥1,188 (≈$167, was ¥2,814
 cover:
   image: "https://img.xialv.com/uploads/2026/08/19/item_pic178710421221857.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shangrao Yuexi Kaiyuan Guantang — Huizhou-style garden resort buildings and courtyards"
+hotel_rating: 4.8
+hotel_rating_count: 2265
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 3 nights + 2 meals a day — ¥1,188** (≈$167, was ¥2,814) · Valid Nov 20, 2026 – Feb 4, 2027 · Any day of the week, weekend no surcharge · Book by 23:59 the day before · Refundable if unbooked, auto-refund if expired
@@ -27,7 +30,15 @@ Shangrao is the quieter gateway to Jiangxi's mountains — and this is the slow-
 
 ## What guests say
 
-No guest reviews on the booking platform yet for this package — it went on sale in late November. The deal itself is straightforward: three nights with two meals a day at a heritage garden resort, priced at about 40% of the listed rate, with weekends at no extra charge.
+**4.8/5 from 2,265 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/58754873.html). No guest reviews on the booking platform yet for this package, so we checked Ctrip. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel grounds are lovely, clean and tidy, great for a family holiday; staff are warm and sort out any request promptly…"
+>
+> — Ctrip guest "wylb168", 21 November 2026
+
+> "Booked on the spot after Wangxian Valley — at five-hundred-something yuan I expected an ordinary hotel, but it was a pleasant surprise! The hotel is huge…"
+>
+> — Ctrip guest "Camelia92", 16 August 2026
 
 ---
 

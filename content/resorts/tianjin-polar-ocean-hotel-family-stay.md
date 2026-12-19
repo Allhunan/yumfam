@@ -11,6 +11,9 @@ description: "Tianjin Polar Ocean Hotel from ¥699 (≈$97, was ¥2,235) — a p
 cover:
   image: "https://img.xialv.com/uploads/2026/01/08/item_pic1767839580474773.jpeg?imageView2/1/w/1050/h/588"
   alt: "Tianjin Polar Ocean Hotel — polar-themed family room"
+hotel_rating: 4.5
+hotel_rating_count: 4999
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night from ¥699** (≈$97, was ¥2,235) · Valid Nov 25, 2026 – Feb 28, 2027 · Blackout Feb 5, 2027 · Book by 23:59 the day before · Refundable if unbooked
@@ -31,7 +34,15 @@ Sleep next to the penguins. The **Tianjin Polar Ocean Hotel** sits right beside 
 
 ## What guests say
 
-The booking platform's merchant pool holds 7 reviews for this hotel. Two recent guests wrote: "A very good choice — the kids had a great time and could join the little science class too, brilliant." (April 2025) and "Still good value to go now — fewer people, a better experience." (March 2025) The other five left default positive ratings.
+**4.5/5 from 4,999 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/102601598.html). The booking platform's merchant pool holds only 7 reviews for this hotel, so we checked Ctrip for a fuller picture. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room is very clean and large, with floor mats so little ones can run around barefoot… the kids loved the slide in the play area."
+>
+> — Ctrip guest "匿名用户", 26 November 2026
+
+> "A 5-minute walk from the ocean park, with surface and underground parking and charging points 100m away — very convenient…"
+>
+> — Ctrip guest "奥登瓦尔德县赫希斯特孟子", 3 December 2026
 
 ---
 

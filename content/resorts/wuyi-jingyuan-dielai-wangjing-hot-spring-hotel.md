@@ -10,6 +10,9 @@ description: "One night at Wuyi's Jingyuan Dielai Wangjing hot-spring hotel for 
 cover:
   image: "https://img.xialv.com/uploads/2026/12/08/item_pic1796717765438858.jpeg?imageView2/1/w/1050/h/588"
   alt: "Private in-room hot spring at Wuyi Jingyuan Dielai Wangjing Hotel"
+hotel_rating: 4.8
+hotel_rating_count: 727
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: hot-spring room, 1 night + private in-room soak + breakfast — ¥899** (≈$127, was ¥1,699) · Valid Dec 9, 2026 – Jan 31, 2027 · December stays include a free farmhouse dinner for two
@@ -29,7 +32,17 @@ Wuyi, in the hills south of Hangzhou, has been a hot-spring town since the Tang 
 
 ## What guests say
 
-This is a new listing on the booking platform and has **no merchant reviews yet**, so there are no guest reviews to quote. The package terms above are taken directly from the booking page; we will add reviews once guests have stayed.
+**4.8/5 from 727 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/25230971.html). No merchant reviews on the booking platform yet for this listing, so we checked Ctrip (listed there with "hot spring" in the name). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Large rooms, the hot-spring water is hot enough even in this season; buffet breakfast has plenty of variety and staff are friendly. Classical styling, prompt shuttle carts."
+>
+> — Ctrip guest "_WeChat220041****", 14 December 2026
+
+> "Dielai is a classic boutique landscape-style hotel; with in-room private hot springs and courtyard houses converted from old dwellings, it has real character…"
+>
+> — Ctrip guest "M398747****", 9 December 2026
+
+---
 
 ## 📸 Photos
 

@@ -22,7 +22,17 @@ Wuyi, in the hills south of Hangzhou, has been a hot-spring town since the Tang 
 
 ## What guests say
 
-This is a new listing on the booking platform and has **no merchant reviews yet**, so there are no guest reviews to quote. The package terms above are taken directly from the booking page; we will add reviews once guests have stayed.
+**4.8/5 from 727 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/25230971.html). No merchant reviews on the booking platform yet for this listing, so we checked Ctrip (listed there with "hot spring" in the name). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Large rooms, the hot-spring water is hot enough even in this season; buffet breakfast has plenty of variety and staff are friendly. Classical styling, prompt shuttle carts."
+>
+> — Ctrip guest "_WeChat220041****", 14 December 2026
+
+> "Dielai is a classic boutique landscape-style hotel; with in-room private hot springs and courtyard houses converted from old dwellings, it has real character…"
+>
+> — Ctrip guest "M398747****", 9 December 2026
+
+---
 
 ## 📸 Photos
 

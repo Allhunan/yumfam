@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
+
 - [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
 
 - [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16

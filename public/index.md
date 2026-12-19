@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [xiamen hyatt wuyuan bay christmas eve dinner 2026](https://yumfam.com/go/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
+
+- [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
+
+- [qingdao sunac land christmas new year 2 day ticket](https://yumfam.com/go/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
+
+- [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
+
+- [huizhou shuangyue bay xianghai sea hot spring stay](https://yumfam.com/go/huizhou-shuangyue-bay-xianghai-sea-hot-spring-stay/) — 2026-12-19
+
+- [Huizhou Shuangyue Bay Sea Hot Spring Stay ¥399 (≈$56, was ¥899): Sea-View Room, Breakfast & Sea-Spring Bathing for Two](https://yumfam.com/resorts/huizhou-shuangyue-bay-xianghai-sea-hot-spring-stay/) — 2026-12-19
+
+- [deqing xiazhu lake new year family stay](https://yumfam.com/go/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
+
+- [Deqing Xiazhu Lake 2-Night Family Stay from ¥399 (≈$56): Senbo Fantasy Island + Wetland Park, No New Year Surcharge](https://yumfam.com/resorts/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
+
+- [Anji Mengshanshui Ski Stay from ¥499 (≈$70): Jiangnan Tianchi Ski Passes for Two + Breakfast, No Weekend Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
+
+- [anji mengshanshui jiangnan tianchi ski stay](https://yumfam.com/go/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
+
 - [Wanda Realm Sanya Haitang Bay 2 Nights from ¥1,212 (≈$170, was ¥1,599): Breakfast, Pizza & Qingbuliang, Winter to Mar 31](https://yumfam.com/resorts/sanya-wanda-realm-haitang-bay-winter-stay/) — 2026-12-18
 
 - [Shunde Country Garden New Year Stay ¥488 (≈$68, was ¥1,099): Room + Buffet Breakfast & Dinner for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-country-garden-new-year-stay/) — 2026-12-18
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [beijing citic guquan new year family stay](https://yumfam.com/go/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
 
 - [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
-
-- [xiamen pan pacific christmas eve buffet 2026](https://yumfam.com/go/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
-
-- [tonglu yn live homestay omg park](https://yumfam.com/go/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
-
-- [Tonglu Y&N Live Homestay by OMG Heartbeat Park from ¥199 (≈$28): Family Room, PS5, KTV & Breakfast](https://yumfam.com/family-packages/tonglu-yn-live-homestay-omg-park/) — 2026-12-16
-
-- [suzhou taihu golden waterfront hotel stay](https://yumfam.com/go/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16
-
-- [Suzhou Taihu Golden Waterfront Hotel from ¥399 (≈$56): Garden Room, Kids' Club, Cinema & DIY Baking](https://yumfam.com/resorts/suzhou-taihu-golden-waterfront-hotel-stay/) — 2026-12-16
-
-- [shanghai fisherman and goldfish childrens play](https://yumfam.com/go/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
-
-- [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
-
-- [qingdao seaview garden hotel stay](https://yumfam.com/go/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
-
-- [Qingdao Seaview Garden Hotel from ¥519 (≈$73): Kids' Castle, Cinema, Seawater Pool & Buffet Options](https://yumfam.com/resorts/qingdao-seaview-garden-hotel-stay/) — 2026-12-16
-
-- [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
 

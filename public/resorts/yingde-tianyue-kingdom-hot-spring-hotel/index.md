@@ -23,7 +23,15 @@ Two upgrades are worth knowing: **¥999** (≈$141, was ¥2,388) buys the same p
 
 ## What guests say
 
-No guest reviews on the booking platform yet for this new Double 11 listing — the merchant review pool is still empty, so we will update this section once guests start posting.
+**4.1/5 from 1,015 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-19 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/67049083.html). No guest reviews on the booking platform yet for this listing, so we checked Ctrip (where the hotel is listed as Tianyue Kingdom Hotel, Chocolate Kingdom branch). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Very close to the park, warm service, spacious rooms; the hotel has hot springs with clean water and a big pool…"
+>
+> — Ctrip guest "M2yde43ac****", 10 December 2026
+
+> "The setting is fine, but the fittings are old; no air conditioning in the room, just a small heater — not warm enough in deep winter…"
+>
+> — Ctrip guest "M467639****", 17 December 2026
 
 ---
 
