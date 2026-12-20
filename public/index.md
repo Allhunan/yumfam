@@ -5,7 +5,29 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [xiamen kempinski christmas eve dinner 2026](https://yumfam.com/go/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
+
+- [qingdao sunac land new years eve night ticket 2026](https://yumfam.com/go/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
+
+- [Qingdao Sunac Land New Year's Eve Night Ticket ¥49.9 (≈$7): 10 Rides Unlimited, 16:00–24:00 on Dec 31](https://yumfam.com/attractions/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
+
+- [qiandao lake hilton winter 2 night stay](https://yumfam.com/go/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20
+
+- [Qiandao Lake Hilton from ¥599 (≈$84): 50㎡ Mountain-View Room + Breakfast for Two, 2 Nights ¥899](https://yumfam.com/resorts/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20
+
+- [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
+
+- [guangzhou phoenix city hotel new year stay](https://yumfam.com/go/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
+
+- [Guangzhou Phoenix City Hotel from ¥428 (≈$60): New Year & Spring Festival Stays with No Holiday Surcharge, Meals Included](https://yumfam.com/resorts/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
+
+- [beijing longtan ice snow brick kingdom 2026](https://yumfam.com/go/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
+
+- [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
+
 - [xiamen hyatt wuyuan bay christmas eve dinner 2026](https://yumfam.com/go/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
+
+- [Spring Festival on the Yangtze: 3 Three Gorges Cruises for Chinese New Year 2027, from ¥2,379](https://yumfam.com/guides/yangtze-three-gorges-spring-festival-cruise-guide/) — 2026-12-19
 
 - [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
 
@@ -42,26 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Hangzhou Fuchun Fangcaodi Resort from ¥428 (≈$60, was ¥888): Garden Room, Breakfast, Kids' Park & Hobbit Village](https://yumfam.com/resorts/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
 
 - [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
-
-- [guangzhou senba treetop adventure christmas new year](https://yumfam.com/go/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
-
-- [Zhangzhou Beixi Tangjing Hot Spring Stay ¥358 (≈$50, was ¥668): Private-Spring Room + Outdoor Onsen for 2+2](https://yumfam.com/resorts/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
-
-- [zhangzhou beixi tangjing hot spring stay](https://yumfam.com/go/zhangzhou-beixi-tangjing-hot-spring-stay/) — 2026-12-17
-
-- [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
-
-- [yesanpo rongyi fairytale ski family stay](https://yumfam.com/go/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17
-
-- [Yesanpo Rongyi Fairytale Hotel Ski Stay ¥409 (≈$58, was ¥1,435): Themed Room + 2 Ski Passes with Gear](https://yumfam.com/family-packages/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17
-
-- [xiamen yuzhou wyndham christmas eve buffet 2026](https://yumfam.com/go/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
-
-- [qingdao doubletree oriental movie metropolis new year stay](https://yumfam.com/go/qingdao-doubletree-oriental-movie-metropolis-new-year-stay/) — 2026-12-17
-
-- [DoubleTree Qingdao Oriental Movie Metropolis New Year Stay ¥299 (≈$42, was ¥699): Room + Countdown Party for Two](https://yumfam.com/resorts/qingdao-doubletree-oriental-movie-metropolis-new-year-stay/) — 2026-12-17
-
-- [beijing citic guquan new year family stay](https://yumfam.com/go/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
-
-- [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
 

@@ -28,6 +28,16 @@ A Double-11-priced return to the Senbo resort beside Jiaxing's Nanbei Lake: the 
 
 ## What guests say
 
+**4.7/5 from 8,385 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-20 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/117999095.html). We also checked Ctrip, China's largest travel site, for this same hotel at 1677 Ganpu Avenue, Ganpu Town, Haiyan. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Jiaxing Senbo is firmly on my must-stay list every autumn. Opened in 2024, the hardware is new and the family service thoughtful…"
+>
+> — Ctrip guest "小小绵宝er🍞", 29 November 2026
+
+> "Overall the service and setting were both good, the butler was great, breakfast had plenty of choice, orange-picking was fun, and dogs can play in the public areas…"
+>
+> — Ctrip guest "1865062****", 22 November 2026
+
 The platform's merchant review pool for this hotel holds 74 reviews. An August 2026 guest praised the service and a very responsible butler, and called the included photo shoot a highlight; a January 2026 guest praised the service, the breakfast, and a Chinese restaurant they called tasty and good value; another January 2026 guest described three comfortable days with rich kids' programs and a photo shoot the whole family enjoyed. (Reviews translated from Chinese.)
 
 ## 📸 Photos

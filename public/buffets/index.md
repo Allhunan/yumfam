@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
+
 - [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
 
 - [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17

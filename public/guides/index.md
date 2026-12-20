@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/guides/
 
 
+- [Spring Festival on the Yangtze: 3 Three Gorges Cruises for Chinese New Year 2027, from ¥2,379](https://yumfam.com/guides/yangtze-three-gorges-spring-festival-cruise-guide/) — 2026-12-19
+
 - [Qiandao Lake in Winter on a Budget: Lake-View Rooms from ¥187 a Night, Meals Included](https://yumfam.com/guides/qiandao-lake-winter-budget-stay-guide/) — 2026-12-12
 
 - [6 Winter Hot-Spring Stays in China Compared: ¥199–¥619, All Verified on Sale](https://yumfam.com/guides/winter-hot-spring-stays-under-620-compared/) — 2026-12-05

@@ -13,8 +13,6 @@
 
 - [Maoshan Oriental Salt Lake City ¥599 (≈$85, was ¥988): 2 Nights + 3 Days of Unlimited Park Entry for 2 Adults + 1 Child](https://yumfam.com/family-packages/maoshan-oriental-salt-lake-city-family-stay/) — 2026-12-14
 
-- [Hengdian Film City 3 Days / 2 Nights from ¥598 (≈$84, was ¥2,088): Hotel + 5-Day Unlimited Entry to 9 Attractions](https://yumfam.com/family-packages/hengdian-3-day-2-night-9-attractions/) — 2026-12-13
-
 - [Qingdao Sunac Ali Adventure Park from ¥49.9 (≈$7): 1 Adult + 1 Child, 5 Play Zones All Day](https://yumfam.com/family-packages/qingdao-sunac-ali-adventure-park/) — 2026-11-30
 
 - [Ningxia Desert Ice & Snow Family Tour — 5 Days / 4 Nights from ¥3,280 (≈$456)](https://yumfam.com/family-packages/ningxia-desert-ice-snow-family-tour/) — 2026-11-29

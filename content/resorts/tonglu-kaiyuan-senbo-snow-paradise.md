@@ -11,6 +11,9 @@ description: "Tonglu Kaiyuan Senbo Resort from ¥699 (≈$97, was ¥1298): 1 nig
 cover:
   image: "https://img.xialv.com/uploads/2026/06/23/item_pic1782197340601673.jpeg?imageView2/1/w/1050/h/588"
   alt: "Tonglu Kaiyuan Senbo Resort"
+hotel_rating: 4.7
+hotel_rating_count: 2434
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: from ¥699** (≈$97, was ¥1298 — 46% off) · ⏰ Valid October 9, 2026 – June 30, 2027 · No surcharge through March 31, 2027 (except holidays) · Refundable if unbooked
@@ -32,6 +35,16 @@ The base tier puts you in a **deluxe garden-view room (king or twin) for 1 night
 ---
 
 ## What guests say
+
+**4.7/5 from 2,434 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-20 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/130293745.html). The booking platform's review pool for this deal is empty, so we checked Ctrip, China's largest travel site, where the hotel is listed as the Tonglu Kaiyuan Senbo Waipojia Resort Hotel at 188 Dongzhou, Donglin Village, Yaolin Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Thank you to butler Xiaoqi for the thoughtful service — replies were prompt and there was even a souvenir. The hotel suits families with kids…"
+>
+> — Ctrip guest "气泡小苏打", 27 November 2026
+
+> "We stayed in a treehouse king room and it was good overall; butler Youyou added us on WeChat and explained things around the hotel…"
+>
+> — Ctrip guest "胖脸咪咪猫", 3 December 2026
 
 No guest reviews on the booking platform yet — the Tonglu Senbo resort hotel only opened in June 2026 and the snow world newer still, so the platform's review pool for this deal is empty. What's verifiable before you book: the resort is genuinely new (hotel June 2026, snow world autumn 2026), every tier is refundable while unbooked, and the no-surcharge window runs all the way to March 31, 2027 — so a speculative booking for a winter weekend costs nothing if plans change.
 

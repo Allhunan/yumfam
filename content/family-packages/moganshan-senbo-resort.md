@@ -11,6 +11,9 @@ description: "Moganshan Senbo Resort from ¥759 (≈$105, was ¥1598): 1 night i
 cover:
   image: "https://img.xialv.com/uploads/2026/06/17/item_pic1781673888063848.jpeg?imageView2/1/w/1050/h/588"
   alt: "Moganshan Senbo Resort Hotel"
+hotel_rating: 4.8
+hotel_rating_count: 19951
+hotel_rating_source: "Ctrip"
 klook_link: "https://klook.tpx.lt/jYyIlxdu"
 ---
 
@@ -32,6 +35,16 @@ Room upgrades stay in the same deal: the **¥819** (≈$114) Senbo cabin twin ad
 ---
 
 ## What guests say
+
+**4.8/5 from 19,951 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-20 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/43844242.html). We also checked Ctrip, China's largest travel site, for this same resort in Baotashan Village, Yuping Road, Xiazhuhu, Deqing. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Our baby is 11 months old and this was our first family hotel — very satisfied. We had a suite with a big balcony and great light…"
+>
+> — Ctrip guest "Kitty HONG ⁵⁷⁸⁶⁴⁰⁰", 5 December 2026
+
+> "We came in December, low season: the upside is no queues for any of the play facilities, the downside is the water park is closed…"
+>
+> — Ctrip guest "zhenli qian", 12 December 2026
 
 The platform's merchant review pool for this resort holds 108 reviews. An August 2026 guest rated the overall experience good but flagged the wave pool: the water had an odour and should be changed more often, and suggested adding activities suited to older visitors alongside the kids' focus. Another August 2026 guest came for the mountain air in the cooler months, calling the setting quiet and relaxing, praising the butler's reminders about the mountain temperature swings, and saying there were plenty of on-site activities for the kids.
 

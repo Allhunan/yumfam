@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
+
+- [Qingdao Sunac Land New Year's Eve Night Ticket ¥49.9 (≈$7): 10 Rides Unlimited, 16:00–24:00 on Dec 31](https://yumfam.com/attractions/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
+
 - [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
 
 - [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18

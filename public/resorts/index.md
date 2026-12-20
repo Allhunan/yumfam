@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Guangzhou Phoenix City Hotel from ¥428 (≈$60): New Year & Spring Festival Stays with No Holiday Surcharge, Meals Included](https://yumfam.com/resorts/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
+
+- [Qiandao Lake Hilton from ¥599 (≈$84): 50㎡ Mountain-View Room + Breakfast for Two, 2 Nights ¥899](https://yumfam.com/resorts/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20
+
 - [Anji Mengshanshui Ski Stay from ¥499 (≈$70): Jiangnan Tianchi Ski Passes for Two + Breakfast, No Weekend Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
 
 - [Deqing Xiazhu Lake 2-Night Family Stay from ¥399 (≈$56): Senbo Fantasy Island + Wetland Park, No New Year Surcharge](https://yumfam.com/resorts/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19

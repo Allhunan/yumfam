@@ -11,6 +11,9 @@ description: "Wen'an Hilton 3 nights from ¥1,299 (≈$180, was ¥1,899) — thr
 cover:
   image: "https://img.xialv.com/uploads/2026/11/20/item_pic179513773777732.jpeg?imageView2/1/w/1050/h/588"
   alt: "Wen'an Hilton — lake-view rooms in the Lüneng Eco Zone"
+hotel_rating: 4.6
+hotel_rating_count: 1300
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 3 nights from ¥1,299** (≈$180, was ¥1,899) · Valid Nov 20, 2026 – Apr 29, 2027 · No surcharge on weekends, New Year or Spring Festival · Book by 23:59 the day before · Refundable if unbooked
@@ -27,6 +30,16 @@ A Hilton base camp for a ski weekend — without the ski-resort price. The **Wen
 ---
 
 ## What guests say
+
+**4.6/5 from 1,300 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-20 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/8563016.html). The booking platform holds just 1 merchant review for this hotel, so we checked Ctrip, China's largest travel site, where it is listed as the Wen'an Lüfa Hilton inside the Luneng Eco Zone. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Great service — a butler contacted us in advance and coordinated whatever we needed. The room was clean and well equipped, and the heating was strong…"
+>
+> — Ctrip guest "M16596****", 30 November 2026
+
+> "The view from the balcony is beautiful, sunrise in the morning. Breakfast was plentiful and tasty, and Evelina's service was warm…"
+>
+> — Ctrip guest "想不出昵称111", 22 November 2026
 
 The booking platform's merchant pool holds 1 review for this hotel, and it is enthusiastic: "Staying at the Wen'an Hilton was a wonderful surprise! The hotel hides inside an eco zone — European castle design mixed with local lake culture, lakes all around, and a walk through the grounds is so healing. The rhythm field was great for badminton, pickleball and basketball. The indoor heated pool sits right by the lake, the water is clear and warm. There was a special fireworks show for New Year — the atmosphere was amazing, a superb holiday experience!" (January 2026)
 

@@ -1,7 +1,7 @@
 ---
 title: "Hengdian Film City"
 date: 2026-12-13
-draft: false
+draft: true
 layout: "go"
 target_url: "https://m.xialv.com/xianlu/153628?a=union/b8v537pf"
 description: "Deal redirect page."

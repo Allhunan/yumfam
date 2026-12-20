@@ -11,6 +11,9 @@ description: "Rizhao Senbo Resort from ¥599 (≈$83, was ¥1099): 1 night in a 
 cover:
   image: "https://img.xialv.com/uploads/2026/04/20/item_pic1776655326116319.jpeg?imageView2/1/w/1050/h/588"
   alt: "Rizhao Senbo Resort Hotel"
+hotel_rating: 4.7
+hotel_rating_count: 6737
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: ¥599** (≈$83, was ¥1099 — 45% off) for 1 night · ⏰ Valid October 22, 2026 – April 5, 2027 · Weekends & New Year at no surcharge · Refundable if unbooked
@@ -31,6 +34,16 @@ Step up for more: the **¥699** (≈$97) elegant room adds 20 arcade tokens and 
 ---
 
 ## What guests say
+
+**4.7/5 from 6,737 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-20 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/127906118.html). We also checked Ctrip, China's largest travel site, for this same hotel east of the Yintao Road / Haitian 2nd Road junction in Donggang District. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Our Rizhao Kaiyuan Senbo trip beat expectations! The room was comfortable and stylish, and sunset through the window onto the bathtub was so soothing…"
+>
+> — Ctrip guest "匿名用户 (Anonymous)", 23 November 2026
+
+> "It was low season and the experience was still this poor — apart from a kids' playground there is nothing worth recommending…"
+>
+> — Ctrip guest "_WeChato33Gsjtdv****", 19 November 2026
 
 The platform's merchant review pool for this resort holds 24 reviews. A June 2026 guest called the cabin rooms pretty and close to the sea; another June 2026 guest praised the included photo shoot, saying the photographer was great at engaging the kids and the results were excellent; and a May 2026 guest reported a good stay they would repeat, noting only that the room felt a bit small.
 

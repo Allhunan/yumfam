@@ -1,7 +1,7 @@
 ---
 title: "Hengdian Film City 3 Days / 2 Nights from ¥598 (≈$84, was ¥2,088): Hotel + 5-Day Unlimited Entry to 9 Attractions"
 date: 2026-12-13
-draft: false
+draft: true
 location: "Hengdian, Dongyang, Jinhua, Zhejiang — choice of film-themed or resort hotels"
 price: "from ¥598 (≈$84)"
 was_price: "¥2,088"
