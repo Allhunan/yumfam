@@ -1,12 +1,12 @@
 ---
 title: "Guangzhou DoubleTree by Hilton — Seafood Hotpot Buffet from ¥188"
 date: 2026-10-05
-draft: true
+draft: false
 location: "Guangzhou (Yuexiu)"
 price: "from ¥188 (≈$26)"
 was_price: "¥239"
 coupon: "Xialv Money-Saver Card — ¥30 off this product + ¥50 welcome bonus on signup"
-valid_until: "2026-11-30"
+valid_until: "2026-12-31"
 description: "DoubleTree by Hilton Guangzhou's seafood hotpot buffet: salmon, Häagen-Dazs, German beer, iced seafood and fresh sashimi — plus hotpot you can cook yourself. From ¥188 for 1 adult + 1 kid; the 2-adult-2-kid lunch at ¥338 undercuts group-buy sites by ¥176."
 cover:
   image: "https://img.xialv.com/uploads/2026/09/29/item_pic1790661783213334.jpeg?imageView2/1/w/1050/h/588"

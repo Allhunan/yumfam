@@ -137,6 +137,8 @@
 
 - [Xiamen Yuzhou Wyndham — Buffet + Adventure Island Play, 1 Adult + 1 Kid ¥198 (≈$28)](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-buffet-adventure-island/) — 2026-10-07
 
+- [Guangzhou DoubleTree by Hilton — Seafood Hotpot Buffet from ¥188](https://yumfam.com/buffets/guangzhou-doubletree-seafood-hotpot-buffet/) — 2026-10-05
+
 - [Xiamen Beihaiwan — 'Crayfish Festival' Buffet, 1 Adult + 1 Kid from ¥118 (+ Free Playground Ticket)](https://yumfam.com/buffets/beihaiwan-crayfish-buffet/) — 2026-10-03
 
 - [HNA Westin Guangzhou — 'Fish & Crab Feast' Buffet, 2 Adults + 2 Kids from ¥348](https://yumfam.com/buffets/hna-westin-guangzhou-buffet/) — 2026-10-02
