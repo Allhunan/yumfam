@@ -19,6 +19,18 @@ A hotel built around kids, on the shore of **Taihu Lake** in Suzhou's lake resor
 
 ## What guests say
 
+**4.6/5 from 1,179 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/707656.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel is grand and imposing, the lobby magnificent, the garden scenery lovely. The room is spacious, with a balcony for garden views nearby and Taihu Lake in the distance…"
+>
+> — Ctrip guest "M9661****", 26 November 2026
+
+> "The lake-view room has a great outlook and the setting is nice. Although the decor is a bit dated, the facilities are complete, there's a bathtub, and the room is large…"
+>
+> — Ctrip guest "M2sqejiok****", 29 November 2026
+
+The booking platform's own merchant reviews follow.
+
 The hotel has 21 merchant reviews on the booking platform. One family said you can "play a whole day without leaving the hotel — baking, pottery, pool, VR, swimming, playground, crafts and a children's cinema, everything is there"; another called it a hotel aimed squarely at school-age kids, with well-trained staff, adding their child refused to leave and asked to stay another night.
 
 ---

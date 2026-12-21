@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Mengshanshui Ski Stay: 2 Nights + Guanyintang Ski Tickets for Two ¥699 (≈$98), Weekends No Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
+
+- [Anji Star Orange Moroccan Resort Ski Stay from ¥599 (≈$84): 1 Night + Jiangnan Tianchi Ski Tickets for Two](https://yumfam.com/resorts/anji-xingcheng-moroccan-ski-stay/) — 2026-12-21
+
+- [Fuzhou Haiyingwan Baixiang Resort from ¥598 (≈$84): 1 Night + Breakfast for 2 Adults & 2 Kids + Buffet for Two, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/fuzhou-haiyingwan-baixiang-airport-resort-stay/) — 2026-12-21
+
+- [Huangshan Xiangyuan Yungu Hotel from ¥730 (≈$103): 1 Night by the Yungu Cableway + Mountain Hot-Spring Soak + Breakfast](https://yumfam.com/resorts/huangshan-xiangyuan-yungu-hot-spring-stay/) — 2026-12-21
+
 - [Guangzhou Phoenix City Hotel from ¥428 (≈$60): New Year & Spring Festival Stays with No Holiday Surcharge, Meals Included](https://yumfam.com/resorts/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
 
 - [Qiandao Lake Hilton from ¥599 (≈$84): 50㎡ Mountain-View Room + Breakfast for Two, 2 Nights ¥899](https://yumfam.com/resorts/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20

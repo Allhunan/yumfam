@@ -20,6 +20,18 @@ Qingdao's **Seaview Garden Hotel** is a long-running family favourite in Shinan 
 
 ## What guests say
 
+**4.8/5 from 5,608 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/467216.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel's location is great and the service even better; staying in a sea-view room feels especially comfortable and lifts your mood…"
+>
+> — Ctrip guest "young7777777", 29 November 2026
+
+> "The hotel is right by the sea — you can take the kids to play at the beach right outside the door! West to May Fourth Square and the Olympic Sailing Center is not far, east to Shilaoren and Xiaomai…"
+>
+> — Ctrip guest "会飞的大晴天", 1 December 2026
+
+The booking platform's own merchant reviews follow.
+
 The hotel has 91 merchant reviews on the booking platform. One guest praised everything "from the welcome and luggage to breakfast, dinner and the pool", called the buffet restaurant superb value, and said their child rated the hotel the No. 1 stop of the trip; a repeat visitor wrote that the children's facilities feel like a private little playground and the pool water is crystal clear.
 
 ---

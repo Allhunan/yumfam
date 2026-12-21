@@ -11,6 +11,9 @@ description: "Nanjing Banyan Tree Garden Expo from ¥3,188 (≈$443, was ¥3,999
 cover:
   image: "https://img.xialv.com/uploads/2025/06/20/item_pic1750385585343168.jpeg?imageView2/1/w/1050/h/588"
   alt: "Nanjing Banyan Tree Garden Expo — cliff-side rooms above the old quarry valley"
+hotel_rating: 4.8
+hotel_rating_count: 4071
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2 nights in a 60㎡ cliff room + breakfast for 2 + ¥100 dining voucher + hot springs + 2 scenic tickets — ¥3,188** (≈$443, was ¥3,999) · 3 nights in a cliff room + ¥200 voucher **¥3,999** (≈$555, was ¥4,999) · 2 nights in a 90㎡ cliff suite + ¥500 voucher **¥6,999** (≈$972, was ¥8,999) · Valid Oct 15, 2026 – Mar 31, 2027
@@ -36,6 +39,18 @@ Every tier includes a private hot spring in the room plus the indoor and outdoor
 ---
 
 ## What guests say
+
+**4.8/5 from 4,071 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/79565368.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A treasure resort hotel inside the Garden Expo Park — the cliff scenery photographs beautifully, the private in-room hot spring guarantees privacy, a comfortable stay…"
+>
+> — Ctrip guest "M688674****", 28 November 2026
+
+> "The hotel is at the highest point of the Garden Expo Park, very close to the Yichi Garden and the nature exploration park, the scenery is beautiful, and the duck-blood vermicelli soup at breakfast…"
+>
+> — Ctrip guest "M28517****", 20 December 2026
+
+The booking platform's own merchant reviews follow.
 
 **2 historical merchant reviews** on the booking platform — a very small pool, with one substantive review so far (translated from Chinese):
 

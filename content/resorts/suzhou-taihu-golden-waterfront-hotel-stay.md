@@ -10,6 +10,9 @@ description: "Family stay at Suzhou's Golden Waterfront Hotel on Taihu Lake from
 cover:
   image: "https://img.xialv.com/uploads/2024/09/20/item_pic_origin1726814633307584.jpeg?imageView2/1/w/1050/h/588"
   alt: "Suzhou Taihu Golden Waterfront Hotel"
+hotel_rating: 4.6
+hotel_rating_count: 1179
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: garden room 1 night + breakfast for 2 + Suzhou noodles & set dinner — ¥399** (≈$56, was ¥599) · Valid Dec 16, 2026 – Mar 31, 2027
@@ -25,6 +28,18 @@ A hotel built around kids, on the shore of **Taihu Lake** in Suzhou's lake resor
 **Good to know:** children under 1.4m eat breakfast free (¥88 above that). Lake-view/family room upgrade +¥200 per room-night, 3D sleep room +¥300, paid at the front desk. Book by 20:00 the day before; unreserved vouchers are refundable.
 
 ## What guests say
+
+**4.6/5 from 1,179 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/707656.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel is grand and imposing, the lobby magnificent, the garden scenery lovely. The room is spacious, with a balcony for garden views nearby and Taihu Lake in the distance…"
+>
+> — Ctrip guest "M9661****", 26 November 2026
+
+> "The lake-view room has a great outlook and the setting is nice. Although the decor is a bit dated, the facilities are complete, there's a bathtub, and the room is large…"
+>
+> — Ctrip guest "M2sqejiok****", 29 November 2026
+
+The booking platform's own merchant reviews follow.
 
 The hotel has 21 merchant reviews on the booking platform. One family said you can "play a whole day without leaving the hotel — baking, pottery, pool, VR, swimming, playground, crafts and a children's cinema, everything is there"; another called it a hotel aimed squarely at school-age kids, with well-trained staff, adding their child refused to leave and asked to stay another night.
 

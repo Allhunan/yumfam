@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Wind Valley Grassland Play Pass from ¥99 (≈$14): Trains, Rides & Slides on 3,000 Mu of Grassland"
 date: 2026-11-07
-draft: false
+draft: true
 location: "Lin'an, Hangzhou, Zhejiang"
 price: "from ¥99 (≈$14)"
 was_price: "¥228"

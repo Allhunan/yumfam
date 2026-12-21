@@ -15,6 +15,18 @@ A riverside family resort on the Fuchun River in Jiande, west of Hangzhou — th
 
 ## What guests say
 
+**4.6/5 from 5,378 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/14088313.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "After we checked in the hotel proactively upgraded us to a lake-view room; the house sits between mountains and water, the room is big and warm…"
+>
+> — Ctrip guest "M752654****", 29 November 2026
+
+> "This hotel was unexpectedly good — I bought a package on Ctrip. The two room-nights can be used as two rooms on the same day, or…"
+>
+> — Ctrip guest "_WeChat246919****", 6 December 2026
+
+The booking platform's own merchant reviews follow.
+
 The hotel has 75 merchant reviews on the booking platform. Recent guests call it clean and comfortable with plenty for children to play, praising an attentive butler and the photo session; a July 2025 family said the kids did not want to leave, the shuttle came on call, and the outdoor pool water was very clean. The balancing notes come from quieter-season stays: one guest found the location remote and taxis inconvenient, another noted thin room soundproofing — and several say summer, with the pools and stream play, is when it shines most.
 
 ---

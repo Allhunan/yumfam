@@ -10,6 +10,9 @@ description: "Double-11 stay-and-play deal at Shanghai Haichang Ocean Park Resor
 cover:
   image: "https://img.xialv.com/uploads/2026/10/16/item_pic1792121081226651.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shanghai Haichang Ocean Park Resort Hotel — ocean-themed resort hotel"
+hotel_rating: 4.7
+hotel_rating_count: 6259
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night, deluxe room + 2-day unlimited park tickets for 2 adults — ¥999** (≈$139, was ¥1,290, about 23% off) · Valid Oct 17, 2026 – Mar 31, 2027 · Double-11 deal · Refundable if unreserved
@@ -36,6 +39,18 @@ If you have an Ultraman fan in the family, there is a dedicated Ultraman-themed 
 ---
 
 ## What guests say
+
+**4.7/5 from 6,259 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/25265677.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Humans need theme parks, and theme parks need a hotel stay — very satisfied. The hotel has a direct passage into Haichang Park, beautiful and clean…"
+>
+> — Ctrip guest "M35427****", 1 December 2026
+
+> "A wonderful trip. The room was comfortable and tidy, with a bunk bed the child loved beyond words, and the sea outside the window…"
+>
+> — Ctrip guest "205265****", 17 December 2026
+
+The booking platform's own merchant reviews follow.
 
 205 merchant reviews for this hotel on the booking platform, and the pattern is consistent: families who stay two days use the unlimited re-entry to go back to the hotel for a nap and return for the evening shows.
 

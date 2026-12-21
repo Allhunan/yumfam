@@ -10,6 +10,9 @@ description: "Winter stay at Hangzhou Fuchun Fangcaodi Resort from ¥428 (≈$60
 cover:
   image: "https://img.xialv.com/uploads/2026/01/12/item_pic1768196378953450.jpeg?imageView2/1/w/1050/h/588"
   alt: "Hangzhou Fuchun Fangcaodi resort winter stay"
+hotel_rating: 4.6
+hotel_rating_count: 5378
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: garden-view twin room 1 night + breakfast for two — ¥428** (≈$60, was ¥888) · **Valid Dec 1, 2026–Mar 31, 2027, weekends included**
@@ -21,6 +24,18 @@ A riverside family resort on the Fuchun River in Jiande, west of Hangzhou — th
 **Good to know:** no weekend surcharge on the garden-room tiers; New Year Jan 1–2 adds ¥200 per room-night, Spring Festival Feb 6–10 adds ¥400–¥800 depending on tier and date. Child breakfast: free under 1.2m, ¥49 at 1.2–1.5m, ¥88 above. Book by 23:59 the day before; unreserved, unused vouchers are refundable. Check-in 15:00, check-out 12:00. The resort is rural — a car helps.
 
 ## What guests say
+
+**4.6/5 from 5,378 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/14088313.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "After we checked in the hotel proactively upgraded us to a lake-view room; the house sits between mountains and water, the room is big and warm…"
+>
+> — Ctrip guest "M752654****", 29 November 2026
+
+> "This hotel was unexpectedly good — I bought a package on Ctrip. The two room-nights can be used as two rooms on the same day, or…"
+>
+> — Ctrip guest "_WeChat246919****", 6 December 2026
+
+The booking platform's own merchant reviews follow.
 
 The hotel has 75 merchant reviews on the booking platform. Recent guests call it clean and comfortable with plenty for children to play, praising an attentive butler and the photo session; a July 2025 family said the kids did not want to leave, the shuttle came on call, and the outdoor pool water was very clean. The balancing notes come from quieter-season stays: one guest found the location remote and taxis inconvenient, another noted thin room soundproofing — and several say summer, with the pools and stream play, is when it shines most.
 

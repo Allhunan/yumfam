@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
+
 - [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
 
 - [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19

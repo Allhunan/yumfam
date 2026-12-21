@@ -29,6 +29,18 @@ Every tier includes a private hot spring in the room plus the indoor and outdoor
 
 ## What guests say
 
+**4.8/5 from 4,071 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/79565368.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A treasure resort hotel inside the Garden Expo Park — the cliff scenery photographs beautifully, the private in-room hot spring guarantees privacy, a comfortable stay…"
+>
+> — Ctrip guest "M688674****", 28 November 2026
+
+> "The hotel is at the highest point of the Garden Expo Park, very close to the Yichi Garden and the nature exploration park, the scenery is beautiful, and the duck-blood vermicelli soup at breakfast…"
+>
+> — Ctrip guest "M28517****", 20 December 2026
+
+The booking platform's own merchant reviews follow.
+
 **2 historical merchant reviews** on the booking platform — a very small pool, with one substantive review so far (translated from Chinese):
 
 > "Really loved it here. The hotel is inside the Garden Expo Park, the staff are very friendly and quick to help, you can soak in the hot springs at the hotel, there's a photo shoot, and they included tickets to the nature exploration park and Yangshan Stele — plenty to do, we'd come back, and the kids didn't want to leave."

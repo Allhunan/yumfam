@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
+
+- [xiamen wyndham grand yuzhou buffet](https://yumfam.com/go/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
+
+- [Huangshan Xiangyuan Yungu Hotel from ¥730 (≈$103): 1 Night by the Yungu Cableway + Mountain Hot-Spring Soak + Breakfast](https://yumfam.com/resorts/huangshan-xiangyuan-yungu-hot-spring-stay/) — 2026-12-21
+
+- [huangshan xiangyuan yungu hot spring stay](https://yumfam.com/go/huangshan-xiangyuan-yungu-hot-spring-stay/) — 2026-12-21
+
+- [Fuzhou Haiyingwan Baixiang Resort from ¥598 (≈$84): 1 Night + Breakfast for 2 Adults & 2 Kids + Buffet for Two, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/fuzhou-haiyingwan-baixiang-airport-resort-stay/) — 2026-12-21
+
+- [fuzhou haiyingwan baixiang airport resort stay](https://yumfam.com/go/fuzhou-haiyingwan-baixiang-airport-resort-stay/) — 2026-12-21
+
+- [anji xingcheng moroccan ski stay](https://yumfam.com/go/anji-xingcheng-moroccan-ski-stay/) — 2026-12-21
+
+- [Anji Star Orange Moroccan Resort Ski Stay from ¥599 (≈$84): 1 Night + Jiangnan Tianchi Ski Tickets for Two](https://yumfam.com/resorts/anji-xingcheng-moroccan-ski-stay/) — 2026-12-21
+
+- [Anji Mengshanshui Ski Stay: 2 Nights + Guanyintang Ski Tickets for Two ¥699 (≈$98), Weekends No Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
+
+- [anji mengshanshui ski 2 night stay](https://yumfam.com/go/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
+
 - [xiamen kempinski christmas eve dinner 2026](https://yumfam.com/go/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
 
 - [qingdao sunac land new years eve night ticket 2026](https://yumfam.com/go/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Deqing Xiazhu Lake 2-Night Family Stay from ¥399 (≈$56): Senbo Fantasy Island + Wetland Park, No New Year Surcharge](https://yumfam.com/resorts/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
 
 - [Anji Mengshanshui Ski Stay from ¥499 (≈$70): Jiangnan Tianchi Ski Passes for Two + Breakfast, No Weekend Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
-
-- [anji mengshanshui jiangnan tianchi ski stay](https://yumfam.com/go/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
-
-- [Wanda Realm Sanya Haitang Bay 2 Nights from ¥1,212 (≈$170, was ¥1,599): Breakfast, Pizza & Qingbuliang, Winter to Mar 31](https://yumfam.com/resorts/sanya-wanda-realm-haitang-bay-winter-stay/) — 2026-12-18
-
-- [Shunde Country Garden New Year Stay ¥488 (≈$68, was ¥1,099): Room + Buffet Breakfast & Dinner for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-country-garden-new-year-stay/) — 2026-12-18
-
-- [shunde country garden new year stay](https://yumfam.com/go/shunde-country-garden-new-year-stay/) — 2026-12-18
-
-- [sanya wanda realm haitang bay winter stay](https://yumfam.com/go/sanya-wanda-realm-haitang-bay-winter-stay/) — 2026-12-18
-
-- [Qingdao Crowne Plaza Oriental Movie Metropolis New Year's Eve ¥399 (≈$56, was ¥999): Sea-View Terrace Room + Party for Two](https://yumfam.com/resorts/qingdao-crowne-plaza-oriental-movie-metropolis-new-year-stay/) — 2026-12-18
-
-- [qingdao crowne plaza oriental movie metropolis new year stay](https://yumfam.com/go/qingdao-crowne-plaza-oriental-movie-metropolis-new-year-stay/) — 2026-12-18
-
-- [hangzhou fuchun fangcaodi winter stay](https://yumfam.com/go/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
-
-- [Hangzhou Fuchun Fangcaodi Resort from ¥428 (≈$60, was ¥888): Garden Room, Breakfast, Kids' Park & Hobbit Village](https://yumfam.com/resorts/hangzhou-fuchun-fangcaodi-winter-stay/) — 2026-12-18
-
-- [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
 

@@ -67,8 +67,6 @@
 
 - [Suzhou Paradise Forest World Annual Pass from ¥365 (≈$51): 30+ Rides, Family Pass ¥798, Valid to Dec 2027](https://yumfam.com/attractions/suzhou-paradise-forest-world-annual-pass/) — 2026-11-08
 
-- [Hangzhou Wind Valley Grassland Play Pass from ¥99 (≈$14): Trains, Rides & Slides on 3,000 Mu of Grassland](https://yumfam.com/attractions/hangzhou-wind-valley-grassland/) — 2026-11-07
-
 - [Beijing Bird Paradise Exploration Park from ¥59.9 (≈$8): Forest Bird Encounters in Wenyu River Park](https://yumfam.com/attractions/beijing-bird-paradise-exploration-park/) — 2026-11-06
 
 - [Hangzhou Koala Jungle Adventure from ¥99 (≈$14): Treetop Ropes Courses in the Forest at Senbo Resort](https://yumfam.com/attractions/hangzhou-koala-jungle-adventure/) — 2026-11-06

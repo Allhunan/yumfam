@@ -30,6 +30,18 @@ If you have an Ultraman fan in the family, there is a dedicated Ultraman-themed 
 
 ## What guests say
 
+**4.7/5 from 6,259 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-21 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/25265677.html). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Humans need theme parks, and theme parks need a hotel stay — very satisfied. The hotel has a direct passage into Haichang Park, beautiful and clean…"
+>
+> — Ctrip guest "M35427****", 1 December 2026
+
+> "A wonderful trip. The room was comfortable and tidy, with a bunk bed the child loved beyond words, and the sea outside the window…"
+>
+> — Ctrip guest "205265****", 17 December 2026
+
+The booking platform's own merchant reviews follow.
+
 205 merchant reviews for this hotel on the booking platform, and the pattern is consistent: families who stay two days use the unlimited re-entry to go back to the hotel for a nap and return for the evening shows.
 
 *"Brilliant — inside Haichang Ocean Park, so getting in is effortless, and we had a wonderful time. The room was great, with bunk beds the kids loved, sleeping in their own bed was such a thrill. We played for two days and watched the shows twice."* — December 2025
