@@ -11,6 +11,9 @@ description: "Tianjin Jingji Shengguang Hot Spring Resort from ¥499 (≈$69, wa
 cover:
   image: "https://img.xialv.com/uploads/2026/02/28/item_pic1772250833715984.jpeg?imageView2/1/w/1050/h/588"
   alt: "Tianjin Jingji Shengguang Hot Spring Resort — hotel and gardens"
+hotel_rating: 4.6
+hotel_rating_count: 2479
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1-night family hot-spring package — ¥499** (≈$69, was ¥899, about 44% off) · Valid Nov 5, 2026 – Dec 31, 2027 · No weekend surcharge · Refundable if unreserved
@@ -32,6 +35,18 @@ Each package lets you choose per night: hot-spring tickets for 2 adults + 1 chil
 ---
 
 ## What guests say
+
+**4.6/5 from 2,479 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/890610.html). We also checked Ctrip, China's largest travel site, for this same hotel at 6 Fenghuangshan Road, Jizhou District, Tianjin. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A very good stay — family had stayed before and recommended it. Parking is easy and free, the room big, tidy, bright and comfortable…"
+>
+> — Ctrip guest "ljf20031024", 10 December 2026
+
+> "The hotel navigation was accurate, the room quiet, bedding comfortable and spacious, windows bright — just the room temperature was a touch cool, and breakfast…"
+>
+> — Ctrip guest "虎妞", 19 December 2026
+
+The booking platform's own reviews follow.
 
 14 merchant reviews for this hotel on the booking platform. Guests rate the family rooms and the hot spring highly, and several mention the ski resort nearby and the big indoor playground as the reason kids stay happy.
 

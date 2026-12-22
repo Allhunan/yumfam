@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Taicang Alps Snow World Winter Tickets from ¥169 (≈$24): All-Day Snow Play, Parent-Child Ski & Night Ski, to Feb 4, 2027](https://yumfam.com/attractions/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
+
 - [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
 
 - [Qingdao Sunac Land New Year's Eve Night Ticket ¥49.9 (≈$7): 10 Rides Unlimited, 16:00–24:00 on Dec 31](https://yumfam.com/attractions/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20

@@ -11,6 +11,9 @@ description: "Xiamen's Haiyue Shanzhuang — a state-guesthouse-standard garden 
 cover:
   image: "https://img.xialv.com/uploads/2025/09/08/item_pic1757302363826149.jpeg?imageView2/1/w/1050/h/588"
   alt: "Xiamen Haiyue Shanzhuang resort gardens"
+hotel_rating: 4.7
+hotel_rating_count: 8875
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: Larva-themed family mountain-view twin room, 1 night — ¥899** (≈$126, was ¥1,488) · Valid Oct 15, 2026 – Apr 30, 2027 · Book by 23:59 the day before · ⏰ Unbooked vouchers refundable, auto-refund on expiry
@@ -31,6 +34,18 @@ The ¥899 headline room is a **Larva （爆笑虫子）-themed family mountain-v
 ---
 
 ## What guests say
+
+**4.7/5 from 8,875 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/425692.html). We also checked Ctrip, China's largest travel site, for this same hotel at 3999 Huandao South Road, Siming District, Xiamen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Five stars! The stay exceeded expectations — the front desk thoughtfully upgraded our room, the pool-access setting is beautiful, the room clean…"
+>
+> — Ctrip guest "颖落影上", 27 November 2026
+
+> "Back in Xiamen and chose Haiyue again. A dedicated staff member contacted us in advance to arrange check-in, and the driver brought us…"
+>
+> — Ctrip guest "ZZzzzzyyy-", 19 December 2026
+
+The booking platform's own reviews follow.
 
 **43 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

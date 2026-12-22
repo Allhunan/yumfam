@@ -11,6 +11,9 @@ description: "Shanghai Sun Island Resort Stay from ¥699 (≈$97, was ¥1,599): 
 cover:
   image: "https://img.xialv.com/uploads/2026/11/25/item_pic1795592485513255.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shanghai Sun Island Resort — island villas among the trees"
+hotel_rating: 4.7
+hotel_rating_count: 3596
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: island deluxe room for 1 night + breakfast for 2 adults + 1 child + forest hot spring or activity pass — ¥699** (≈$97, was ¥1,599) · Pre-sale: book now, stay Dec 4, 2026 – Mar 31, 2027 · Book by 16:59 on the day · Refundable if unbooked
@@ -37,6 +40,18 @@ The resort has 453 villa-style rooms scattered through the trees, a free island 
 ---
 
 ## What guests say
+
+**4.7/5 from 3,596 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1706857.html). We also checked Ctrip, China's largest travel site, for this same hotel at 2588 Shentai Road, Zhujiajiao, Qingpu District, Shanghai. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Service: Grandma and Grandpa brought the little one to Sun Island for the sixth time, three days and two nights this time, a great experience! Butler Xiao Shi…"
+>
+> — Ctrip guest "_WeChat248419****", 8 December 2026
+
+> "We stayed in a family villa. Environment: average. Hygiene: the floor was neither dry nor clean, and the kids' playthings were grey with dust (old, or…)"
+>
+> — Ctrip guest "M418529****", 20 December 2026
+
+The booking platform's own reviews follow.
 
 **91 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

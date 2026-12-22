@@ -10,6 +10,9 @@ description: "Guangzhou Nansha Lingnan Oriental Hotel from ¥599 (≈$84, was ¥
 cover:
   image: "https://img.xialv.com/uploads/2025/01/20/item_pic1737338091972769.jpeg?imageView2/1/w/1050/h/588"
   alt: "Guangzhou Nansha Lingnan Oriental Hotel — Kapok rooms with Adventure Island kids' park and infinity pool"
+hotel_rating: 4.8
+hotel_rating_count: 800
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a family theme room from ¥599** (≈$84, was ¥1,588) · Breakfast for 3 + Pearl Park family ticket (2 adults + 1 kid) + Adventure Island kids' park + indoor infinity pool · Buy-1-get-1-free 2-night stay ¥899 (≈$127) · Valid Dec 3, 2026 – Jun 30, 2027 · No top-ups on weekends, New Year or Spring Festival · Book by 15:00 on the day of use · Refundable if unbooked
@@ -29,6 +32,18 @@ All packages include Adventure Island, the indoor infinity pool, the gym, free W
 ---
 
 ## What guests say
+
+**4.8/5 from 800 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121048935.html). We also checked Ctrip, China's largest travel site, for this same hotel at 6 Ankang Road 2nd Street, Nansha District, Guangzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "For our wedding anniversary weekend we chose this place again. The service was as thoughtful as ever; the hotel contacted us in advance and, on learning…"
+>
+> — Ctrip guest "U446586_1581816****", 13 December 2026
+
+> "Just discovered this hotel on Hengli Island and stayed a night after work — overall very good, facilities and hygiene both solid…"
+>
+> — Ctrip guest "1360241****", 18 December 2026
+
+The booking platform's own reviews follow.
 
 **7 historical merchant reviews** on the booking platform — a thin review pool for this new hotel, so treat these as a small sample. Representative guest reviews (translated from Chinese):
 

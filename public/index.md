@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Taicang Alps Snow World Winter Tickets from ¥169 (≈$24): All-Day Snow Play, Parent-Child Ski & Night Ski, to Feb 4, 2027](https://yumfam.com/attractions/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
+
+- [taicang alps snow world winter tickets](https://yumfam.com/go/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
+
+- [quanzhou julong town new years eve stay](https://yumfam.com/go/quanzhou-julong-town-new-years-eve-stay/) — 2026-12-22
+
+- [Quanzhou Julong Town New Year's Eve Stay from ¥599 (≈$84): 1 Night + Hot Spring + Fireworks, BBQ & Countdown Party, Dec 31 Only](https://yumfam.com/resorts/quanzhou-julong-town-new-years-eve-stay/) — 2026-12-22
+
+- [Qingdao Steigenberger Seaview Stay from ¥398 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids, No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/qingdao-steigenberger-seaview-new-year-stay/) — 2026-12-22
+
+- [qingdao steigenberger seaview new year stay](https://yumfam.com/go/qingdao-steigenberger-seaview-new-year-stay/) — 2026-12-22
+
+- [Qingdao Secan Hotel, Curio Collection New Year's Eve Stay ¥399 (≈$56): 1 Night + Breakfast + Countdown Party, Dec 31 – Jan 3](https://yumfam.com/resorts/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22
+
+- [qingdao secan curio new years eve stay](https://yumfam.com/go/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22
+
+- [Jiaxing Senbo Winter Stay from ¥899 (≈$127): Private Hot-Spring Room + Breakfast + Fireside Tea, to Mar 31, 2027](https://yumfam.com/resorts/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
+
+- [jiaxing senbo winter private hot spring stay](https://yumfam.com/go/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
+
 - [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
 
 - [xiamen wyndham grand yuzhou buffet](https://yumfam.com/go/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [beijing longtan ice snow brick kingdom 2026](https://yumfam.com/go/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
 
 - [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
-
-- [xiamen hyatt wuyuan bay christmas eve dinner 2026](https://yumfam.com/go/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
-
-- [Spring Festival on the Yangtze: 3 Three Gorges Cruises for Chinese New Year 2027, from ¥2,379](https://yumfam.com/guides/yangtze-three-gorges-spring-festival-cruise-guide/) — 2026-12-19
-
-- [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
-
-- [qingdao sunac land christmas new year 2 day ticket](https://yumfam.com/go/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
-
-- [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
-
-- [huizhou shuangyue bay xianghai sea hot spring stay](https://yumfam.com/go/huizhou-shuangyue-bay-xianghai-sea-hot-spring-stay/) — 2026-12-19
-
-- [Huizhou Shuangyue Bay Sea Hot Spring Stay ¥399 (≈$56, was ¥899): Sea-View Room, Breakfast & Sea-Spring Bathing for Two](https://yumfam.com/resorts/huizhou-shuangyue-bay-xianghai-sea-hot-spring-stay/) — 2026-12-19
-
-- [deqing xiazhu lake new year family stay](https://yumfam.com/go/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
-
-- [Deqing Xiazhu Lake 2-Night Family Stay from ¥399 (≈$56): Senbo Fantasy Island + Wetland Park, No New Year Surcharge](https://yumfam.com/resorts/deqing-xiazhu-lake-new-year-family-stay/) — 2026-12-19
-
-- [Anji Mengshanshui Ski Stay from ¥499 (≈$70): Jiangnan Tianchi Ski Passes for Two + Breakfast, No Weekend Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-jiangnan-tianchi-ski-stay/) — 2026-12-19
 

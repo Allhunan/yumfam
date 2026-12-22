@@ -30,6 +30,18 @@ The resort has 453 villa-style rooms scattered through the trees, a free island 
 
 ## What guests say
 
+**4.7/5 from 3,596 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1706857.html). We also checked Ctrip, China's largest travel site, for this same hotel at 2588 Shentai Road, Zhujiajiao, Qingpu District, Shanghai. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Service: Grandma and Grandpa brought the little one to Sun Island for the sixth time, three days and two nights this time, a great experience! Butler Xiao Shi…"
+>
+> — Ctrip guest "_WeChat248419****", 8 December 2026
+
+> "We stayed in a family villa. Environment: average. Hygiene: the floor was neither dry nor clean, and the kids' playthings were grey with dust (old, or…)"
+>
+> — Ctrip guest "M418529****", 20 December 2026
+
+The booking platform's own reviews follow.
+
 **91 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "A really nice resort — we go every few months with friends, great for kids and relaxing. This time we tried a package with lots of activities for adults and kids alike. We didn't know how to use it at first, but Manager Xu at reception explained everything. We'll be back."

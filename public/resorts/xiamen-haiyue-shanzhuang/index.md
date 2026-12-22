@@ -24,6 +24,18 @@ The ¥899 headline room is a **Larva （爆笑虫子）-themed family mountain-v
 
 ## What guests say
 
+**4.7/5 from 8,875 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/425692.html). We also checked Ctrip, China's largest travel site, for this same hotel at 3999 Huandao South Road, Siming District, Xiamen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Five stars! The stay exceeded expectations — the front desk thoughtfully upgraded our room, the pool-access setting is beautiful, the room clean…"
+>
+> — Ctrip guest "颖落影上", 27 November 2026
+
+> "Back in Xiamen and chose Haiyue again. A dedicated staff member contacted us in advance to arrange check-in, and the driver brought us…"
+>
+> — Ctrip guest "ZZzzzzyyy-", 19 December 2026
+
+The booking platform's own reviews follow.
+
 **43 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "The ground-floor Hunter Bear family room was great — tub right by the balcony, wrapped in greenery, a private little space for soaking, sunbathing and spacing out. Kids' slippers and bathrobes, a kids' wash kit, and the outdoor pool and playground are both close, with unlimited play — easy parenting. Staff were lovely, breakfast was generous, and after eating we strolled the grounds doing the plant-hunt activity and taking photos. One tip: the included photo shoot needs booking a few days ahead — we tried booking for the next day on arrival and it was already full."

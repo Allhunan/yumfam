@@ -11,6 +11,9 @@ description: "Hangzhou Senbo Resort by Xianghu Lake: a forest wooden cabin for 1
 cover:
   image: "https://img.xialv.com/uploads/2026/04/16/item_pic1776324436127840.jpeg?imageView2/1/w/1050/h/588"
   alt: "Hangzhou Senbo Resort — forest wooden cabin"
+hotel_rating: 4.7
+hotel_rating_count: 11588
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: Senbo wooden cabin, 1 night + 2 breakfasts + kids' breakfast + Senyiji free entry + pet-friendly perks — ¥749 (≈$105)** (was ¥1,398) · Wooden cabin + dinner + park discount vouchers — ¥799 (≈$112, was ¥1,498) · Castle / starry-sky suite + family tickets — ¥999 (≈$140, was ¥1,988) · Wooden cabin family + park tickets + game coins — ¥999 (≈$140, was ¥1,988) · Treehouse / suite + breakfasts + tickets — ¥1,199 (≈$168, was ¥2,198) · Wooden cabin 2 nights (splittable) + family tickets — ¥1,458 (≈$204, was ¥2,985) · Family two-bedroom villa + park tickets — ¥1,699 (≈$238, was ¥3,098) · Bookable Oct 22, 2026 – Jun 30, 2027 · ⏰ valid through Jun 30, 2027
@@ -31,6 +34,18 @@ The base package covers a 38㎡ wooden cabin (king or twin), two buffet breakfas
 - Family two-bedroom villa + park tickets — **¥1,699** (≈$238, was ¥3,098)
 
 ## What guests say
+
+**4.7/5 from 11,588 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/28487297.html). We also checked Ctrip, China's largest travel site, for this same hotel at 1515 Xianghu Road, Xiaoshan District, Hangzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Three happy days and two nights at Hangzhou Senbo — the hotel is huge, facilities complete and well managed. Special thanks to…"
+>
+> — Ctrip guest "105168****", 27 November 2026
+
+> "The villa area is a bit far, but the shuttle responds quickly. Lunch can be ordered from Yanzhongxuan to the room, and the butler service…"
+>
+> — Ctrip guest "可爱无敌小宝贝儿", 7 December 2026
+
+The booking platform's own reviews follow.
 
 **29 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

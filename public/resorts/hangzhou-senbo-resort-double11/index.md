@@ -24,6 +24,18 @@ The base package covers a 38㎡ wooden cabin (king or twin), two buffet breakfas
 
 ## What guests say
 
+**4.7/5 from 11,588 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-22 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/28487297.html). We also checked Ctrip, China's largest travel site, for this same hotel at 1515 Xianghu Road, Xiaoshan District, Hangzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Three happy days and two nights at Hangzhou Senbo — the hotel is huge, facilities complete and well managed. Special thanks to…"
+>
+> — Ctrip guest "105168****", 27 November 2026
+
+> "The villa area is a bit far, but the shuttle responds quickly. Lunch can be ordered from Yanzhongxuan to the room, and the butler service…"
+>
+> — Ctrip guest "可爱无敌小宝贝儿", 7 December 2026
+
+The booking platform's own reviews follow.
+
 **29 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Super, super kid-friendly hotel — a huge indoor playground, a water park, and my favorite, the Rainforest Restaurant. They even included a photo shoot, perfect for a parent-child photo session with the baby. A really great family trip — will choose it again."

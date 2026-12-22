@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Jiaxing Senbo Winter Stay from ¥899 (≈$127): Private Hot-Spring Room + Breakfast + Fireside Tea, to Mar 31, 2027](https://yumfam.com/resorts/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
+
+- [Qingdao Secan Hotel, Curio Collection New Year's Eve Stay ¥399 (≈$56): 1 Night + Breakfast + Countdown Party, Dec 31 – Jan 3](https://yumfam.com/resorts/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22
+
+- [Qingdao Steigenberger Seaview Stay from ¥398 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids, No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/qingdao-steigenberger-seaview-new-year-stay/) — 2026-12-22
+
+- [Quanzhou Julong Town New Year's Eve Stay from ¥599 (≈$84): 1 Night + Hot Spring + Fireworks, BBQ & Countdown Party, Dec 31 Only](https://yumfam.com/resorts/quanzhou-julong-town-new-years-eve-stay/) — 2026-12-22
+
 - [Anji Mengshanshui Ski Stay: 2 Nights + Guanyintang Ski Tickets for Two ¥699 (≈$98), Weekends No Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
 
 - [Anji Star Orange Moroccan Resort Ski Stay from ¥599 (≈$84): 1 Night + Jiangnan Tianchi Ski Tickets for Two](https://yumfam.com/resorts/anji-xingcheng-moroccan-ski-stay/) — 2026-12-21
