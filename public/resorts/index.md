@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Jinle Radisson Ski & Hot-Spring Stay from ¥499 (≈$70): 1 Night + Breakfast for Two + Jiangnan Tianchi Ski Tickets, No Weekend or New Year Room Surcharge](https://yumfam.com/resorts/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
+
+- [Dongguan Tangxia Sanzheng Hot Spring Stay from ¥799 (≈$113): 2 Adults + 2 Kids, Unlimited Hot Springs & Water World, New Year Packages](https://yumfam.com/resorts/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23
+
+- [Qingdao Xinjiang Wyndham New Year Stay ¥399 (≈$56): City-View Room + Breakfast for Two + 2 Hot-Spring Passes, No New Year's Eve Surcharge](https://yumfam.com/resorts/qingdao-xinjiang-wyndham-new-year-stay/) — 2026-12-23
+
 - [Jiaxing Senbo Winter Stay from ¥899 (≈$127): Private Hot-Spring Room + Breakfast + Fireside Tea, to Mar 31, 2027](https://yumfam.com/resorts/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
 
 - [Qingdao Secan Hotel, Curio Collection New Year's Eve Stay ¥399 (≈$56): 1 Night + Breakfast + Countdown Party, Dec 31 – Jan 3](https://yumfam.com/resorts/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22

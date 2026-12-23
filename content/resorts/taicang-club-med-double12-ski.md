@@ -10,6 +10,9 @@ description: "Club Med Joyview Ark Taicang from ¥988 (≈$139, was ¥1,992): 1 
 cover:
   image: "https://img.xialv.com/uploads/2024/12/06/item_pic1733468727262860.jpeg?imageView2/1/w/1050/h/588"
   alt: "Club Med Joyview Ark Taicang — ski resort beside the Alps Snow World"
+hotel_rating: 4.7
+hotel_rating_count: 8444
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a superior room from ¥988** (≈$139, was ¥1,992) · Breakfast + dinner for 2 adults + 1 kid (aged 4–11) · Ski packages from ¥1,098 (≈$155) · Valid Dec 5, 2026 – Mar 31, 2027 · Book by 18:00 the day before use · Refundable if unbooked
@@ -29,6 +32,18 @@ Club Med's Joyview Ark resort sits inside the Alps International Resort in Taica
 ---
 
 ## What guests say
+
+**4.7/5 from 8,444 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/112954271.html). We checked Ctrip, China's largest travel site, for this same hotel at 8 Fuyoucheng Road, Taicang. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "First time at a Club Med and it was a good experience; service was great throughout and our butler Xiaoru was very patient…"
+>
+> — Ctrip guest "_M1376177****", 12 December 2026
+
+> "The hotel is good overall — a thousand-odd yuan including ski tickets. The sofa in the twin room pulls out into a sofa bed…"
+>
+> — Ctrip guest "匿名用户 (anonymous)", 20 December 2026
+
+On the booking platform itself:
 
 **6 historical merchant reviews** on the booking platform — a thin review pool for this resort, so treat these as a small sample. Representative guest reviews (translated from Chinese):
 

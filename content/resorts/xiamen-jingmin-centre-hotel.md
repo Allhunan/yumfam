@@ -10,6 +10,9 @@ description: "Xiamen Jingmin Centre Hotel from ¥569 (≈$80, was ¥1,299) — 1
 cover:
   image: "https://img.xialv.com/uploads/2026/11/09/item_pic1794189598321747.jpeg?imageView2/1/w/1050/h/588"
   alt: "Xiamen Jingmin Centre Hotel — deluxe room with family amenities"
+hotel_rating: 4.7
+hotel_rating_count: 2702
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a deluxe room — ¥569** (≈$80, was ¥1,299, about 56% off) · Valid Nov 11, 2026 – Mar 31, 2027 · No top-up on weekends or New Year's Day · Book by 23:59 the day before · Unbooked vouchers are refundable, and expired ones refund automatically
@@ -28,6 +31,18 @@ A second option suits a bigger group: **¥999** for a two-bedroom suite of about
 ---
 
 ## What guests say
+
+**4.7/5 from 2,702 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/375292.html). We checked Ctrip, China's largest travel site, for this same hotel at 158 Yuhou Nanli, Siming District. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The family room was a great experience — spacious, clean and tidy, comfortable bedding, a layout that suits a whole family…"
+>
+> — Ctrip guest "匿名用户 (anonymous)", 4 October 2026
+
+> "The lobby is spacious and bright, the setting comfortable, and they even serve wellness tea. The room was tidy, the bathroom fully equipped…"
+>
+> — Ctrip guest "M54892****", 20 October 2026
+
+On the booking platform itself:
 
 24 merchant reviews on the booking platform.
 

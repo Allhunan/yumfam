@@ -11,6 +11,9 @@ description: "Qiandao Lake Kaiyuan Resort from ¥398 (≈$55, was ¥899): 1 nigh
 cover:
   image: "https://img.xialv.com/uploads/2026/05/06/item_pic1778056678714281.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qiandao Lake Kaiyuan Resort — lakeside family resort on the Qiandao Lake peninsula"
+hotel_rating: 4.7
+hotel_rating_count: 10632
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a superior twin room + breakfast for 2 + afternoon tea for 2 — ¥398** (≈$55, was ¥899) · 1 night in a lake-view room + car town family ticket **¥598** (≈$83, was ¥899) · 2 nights in a superior twin room + car town family ticket **¥728** (≈$101, was ¥899) · 2 nights in a lake-view room + ¥388 fish-head dinner set + car town family ticket **¥1,188** (≈$165, was ¥1,899) · Valid Nov 25, 2026 – Mar 31, 2027
@@ -36,6 +39,18 @@ The car town ticket covers 1 adult + 1 child, and the top lake-view tier adds th
 ---
 
 ## What guests say
+
+**4.7/5 from 10,632 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/435398.html). We checked Ctrip, China's largest travel site, for this same hotel at 888 Yangguang Road, Qiandaohu Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A classic family hotel with its own big playground, beach, pet park and pool — you can happily stay inside and not go out…"
+>
+> — Ctrip guest "M399339****", 7 December 2026
+
+> "A near-five-star hotel; the facilities are a little dated, but it is very well managed, with real attention to detail…"
+>
+> — Ctrip guest "福娃儿", 1 November 2026
+
+On the booking platform itself:
 
 **181 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

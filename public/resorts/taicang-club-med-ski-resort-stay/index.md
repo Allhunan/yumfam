@@ -28,6 +28,18 @@ Both tiers cover two nights in a superior king or twin room with breakfast for 2
 
 ## What guests say
 
+**4.7/5 from 8,444 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/112954271.html). We checked Ctrip, China's largest travel site, for this same hotel at 8 Fuyoucheng Road, Taicang. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "First time at a Club Med and it was a good experience; service was great throughout and our butler Xiaoru was very patient…"
+>
+> — Ctrip guest "_M1376177****", 12 December 2026
+
+> "The hotel is good overall — a thousand-odd yuan including ski tickets. The sofa in the twin room pulls out into a sofa bed…"
+>
+> — Ctrip guest "匿名用户 (anonymous)", 20 December 2026
+
+On the booking platform itself:
+
 **6 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "We went on a Saturday and paid a top-up. The staff were really warm and the room was quite clean!"

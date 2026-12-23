@@ -27,6 +27,18 @@ The two parks justify the trip on their own. The **indoor water park** (10,000�
 
 ## What guests say
 
+**4.7/5 from 5,616 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/127821355.html). We checked Ctrip, China's largest travel site, for this same hotel at 1 Shengtaicheng Avenue, Caidian, on Houguan Lake. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Facilities: comprehensive and refined. Hygiene: very clean, with children's slippers, toothbrushes and toiletries — thoughtful…"
+>
+> — Ctrip guest "M30433****", 6 December 2026
+
+> "Beautiful setting, greenery all around and lovely lake views, a real resort atmosphere. Rich facilities; the bedding is soft and comfortable…"
+>
+> — Ctrip guest "念念极境", 14 November 2026
+
+On the booking platform itself:
+
 **6 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Superb scenery at the Wuhan Kaiyuan Senbo resort — the kids'-club staff (sister Kele) were conscientious and attentive, warm and patient. A proper one-stop resort complex, perfect for an easy family getaway. Strongly recommended."

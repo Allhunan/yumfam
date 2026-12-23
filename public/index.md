@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Qingdao Xinjiang Wyndham New Year Stay ¥399 (≈$56): City-View Room + Breakfast for Two + 2 Hot-Spring Passes, No New Year's Eve Surcharge](https://yumfam.com/resorts/qingdao-xinjiang-wyndham-new-year-stay/) — 2026-12-23
+
+- [qingdao xinjiang wyndham new year stay](https://yumfam.com/go/qingdao-xinjiang-wyndham-new-year-stay/) — 2026-12-23
+
+- [Guangzhou Huihua DoubleTree Buffet Dinner from ¥188 (≈$26): 1 Adult + 1 Child, Hotpot, Oysters & Free-Flow Wine — New Year and Spring Festival Included](https://yumfam.com/buffets/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
+
+- [guangzhou huihua doubletree buffet dinner](https://yumfam.com/go/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
+
+- [Dongguan Tangxia Sanzheng Hot Spring Stay from ¥799 (≈$113): 2 Adults + 2 Kids, Unlimited Hot Springs & Water World, New Year Packages](https://yumfam.com/resorts/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23
+
+- [dongguan tangxia sanzheng hot spring new year stay](https://yumfam.com/go/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23
+
+- [beijing tuanjiehu ice snow park tickets](https://yumfam.com/go/beijing-tuanjiehu-ice-snow-park-tickets/) — 2026-12-23
+
+- [Beijing Tuanjiehu Ice & Snow Park Tickets from ¥49.9 (≈$7): Snow Tubes, Ice Slides & Ferris Wheel in Chaoyang, Holidays Included](https://yumfam.com/attractions/beijing-tuanjiehu-ice-snow-park-tickets/) — 2026-12-23
+
+- [anji jinle radisson ski hot spring stay](https://yumfam.com/go/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
+
+- [Anji Jinle Radisson Ski & Hot-Spring Stay from ¥499 (≈$70): 1 Night + Breakfast for Two + Jiangnan Tianchi Ski Tickets, No Weekend or New Year Room Surcharge](https://yumfam.com/resorts/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
+
 - [Taicang Alps Snow World Winter Tickets from ¥169 (≈$24): All-Day Snow Play, Parent-Child Ski & Night Ski, to Feb 4, 2027](https://yumfam.com/attractions/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
 
 - [taicang alps snow world winter tickets](https://yumfam.com/go/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Anji Mengshanshui Ski Stay: 2 Nights + Guanyintang Ski Tickets for Two ¥699 (≈$98), Weekends No Hotel Surcharge](https://yumfam.com/resorts/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
 
 - [anji mengshanshui ski 2 night stay](https://yumfam.com/go/anji-mengshanshui-ski-2-night-stay/) — 2026-12-21
-
-- [xiamen kempinski christmas eve dinner 2026](https://yumfam.com/go/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
-
-- [qingdao sunac land new years eve night ticket 2026](https://yumfam.com/go/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
-
-- [Qingdao Sunac Land New Year's Eve Night Ticket ¥49.9 (≈$7): 10 Rides Unlimited, 16:00–24:00 on Dec 31](https://yumfam.com/attractions/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
-
-- [qiandao lake hilton winter 2 night stay](https://yumfam.com/go/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20
-
-- [Qiandao Lake Hilton from ¥599 (≈$84): 50㎡ Mountain-View Room + Breakfast for Two, 2 Nights ¥899](https://yumfam.com/resorts/qiandao-lake-hilton-winter-2-night-stay/) — 2026-12-20
-
-- [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
-
-- [guangzhou phoenix city hotel new year stay](https://yumfam.com/go/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
-
-- [Guangzhou Phoenix City Hotel from ¥428 (≈$60): New Year & Spring Festival Stays with No Holiday Surcharge, Meals Included](https://yumfam.com/resorts/guangzhou-phoenix-city-hotel-new-year-stay/) — 2026-12-20
-
-- [beijing longtan ice snow brick kingdom 2026](https://yumfam.com/go/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
-
-- [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
 

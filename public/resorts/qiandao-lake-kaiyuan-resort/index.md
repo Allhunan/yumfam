@@ -29,6 +29,18 @@ The car town ticket covers 1 adult + 1 child, and the top lake-view tier adds th
 
 ## What guests say
 
+**4.7/5 from 10,632 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/435398.html). We checked Ctrip, China's largest travel site, for this same hotel at 888 Yangguang Road, Qiandaohu Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A classic family hotel with its own big playground, beach, pet park and pool — you can happily stay inside and not go out…"
+>
+> — Ctrip guest "M399339****", 7 December 2026
+
+> "A near-five-star hotel; the facilities are a little dated, but it is very well managed, with real attention to detail…"
+>
+> — Ctrip guest "福娃儿", 1 November 2026
+
+On the booking platform itself:
+
 **181 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "The service is great and it's perfect for kids — we stayed inside the hotel for two days without leaving, the indoor and outdoor pools were never enough, and we went to the petting zoo two days running. Our little one loves horse riding, and when it was quiet a staff member took her around for several laps. She had a wonderful time."

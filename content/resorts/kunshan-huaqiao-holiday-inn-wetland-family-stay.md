@@ -10,6 +10,9 @@ description: "Holiday Inn Kunshan Huaqiao wetland family stay from ¥499 (≈$69
 cover:
   image: "https://img.xialv.com/uploads/2026/07/01/item_pic_origin1782891092615119.jpeg?imageView2/1/w/1050/h/588"
   alt: "Holiday Inn Kunshan Huaqiao — family hotel inside a wetland park"
+hotel_rating: 4.5
+hotel_rating_count: 1289
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a Superior Room + breakfast for 2 + rice-noodle set + wetland activities — ¥499** (≈$69, was ¥699) · Valid December 8, 2026 – March 31, 2027 (Wednesday) · Book by 20:00 the day before · Not valid January 1 or February 5–9, 2027 · Refundable if unbooked
@@ -32,6 +35,18 @@ It's an easy trip from Shanghai or Suzhou — Huaqiao is the first stop out of S
 ---
 
 ## What guests say
+
+**4.5/5 from 1,289 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-23 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/15057443.html). We checked Ctrip, China's largest travel site, for this same hotel at 2088-12 Yanhu Avenue, Huaqiao. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Great value for a holiday stay. The front desk was thoughtful and upgraded us free to a river-view room with a wide-open view…"
+>
+> — Ctrip guest "M36263****", 4 October 2026
+
+> "The hotel sits in a rather remote wetland — best with your own car; food delivery around here starts at ¥20, so bring supplies or eat in…"
+>
+> — Ctrip guest "秋之小清影", 19 October 2026
+
+On the booking platform itself:
 
 **8 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 

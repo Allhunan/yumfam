@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Guangzhou Huihua DoubleTree Buffet Dinner from ¥188 (≈$26): 1 Adult + 1 Child, Hotpot, Oysters & Free-Flow Wine — New Year and Spring Festival Included](https://yumfam.com/buffets/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
+
 - [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
 
 - [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
