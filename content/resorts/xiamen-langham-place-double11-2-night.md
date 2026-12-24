@@ -10,6 +10,9 @@ description: "Xiamen Langham Place (厦门朗豪酒店) in Huli, by the Wanda ma
 cover:
   image: "https://img.xialv.com/uploads/2025/12/05/item_pic1764917186934362.jpeg?imageView2/1/w/1050/h/588"
   alt: "Xiamen Langham Place hotel"
+hotel_rating: 4.6
+hotel_rating_count: 2096
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: superior room, 1 room × 2 nights or 2 rooms × 1 night, with daily breakfast for two — ¥899 (≈$126)** (was ¥1,796) · Family two-bedroom suite, 1 night + breakfast + executive privileges + ¥100 dining voucher — ¥999 (≈$140, was ¥1,468) · Executive room, 2 nights + breakfast + executive privileges — ¥1,499 (≈$210, was ¥2,298) · ⏰ valid through Mar 31, 2027 · Reserve by 23:59 the day before use · Unreserved vouchers refundable, auto-refund on expiry
@@ -24,6 +27,18 @@ Xiamen Langham Place (厦门朗豪酒店) is an art-styled hotel on Xianyue Road
 - Executive room, 1 room × 2 nights or 2 rooms × 1 night, daily breakfast for two + executive privileges — **¥1,499** (≈$210, was ¥2,298)
 
 ## What guests say
+
+**4.6/5 from 2,096 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/717916.html). We checked Ctrip, China's largest travel site, for this same hotel at 4668 Xianyue Road, Huli District, Xiamen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Strongly recommended — a superb stay! Jerry at the front desk checked us in quickly and patiently, warm and attentive. Our butler P…"
+>
+> — Ctrip guest "M484294****", 5 December 2026
+
+> "It really is showing its age, and some details reveal cost-cutting. But the hotel is genuinely trying to do better — even if it means…"
+>
+> — Ctrip guest "放假就该住酒店", 20 December 2026
+
+The booking platform's own reviews follow below.
 
 **39 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

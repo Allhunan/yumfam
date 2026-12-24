@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Happy Kangaroo Sports Park from ¥49 (≈$7): 3,500㎡ Indoor Adventure Park on Longtan Lake — 30+ Activities, All-Day Play](https://yumfam.com/attractions/beijing-happy-kangaroo-sports-park-tickets/) — 2026-12-24
+
+- [Shanghai Zhujiajiao Altay Snow Village Tickets from ¥29 (≈$4): Swan Lake Entry + Snow Slide, Snow Play & Photo Spots](https://yumfam.com/attractions/shanghai-zhujiajiao-altay-snow-village-tickets/) — 2026-12-24
+
 - [Beijing Tuanjiehu Ice & Snow Park Tickets from ¥49.9 (≈$7): Snow Tubes, Ice Slides & Ferris Wheel in Chaoyang, Holidays Included](https://yumfam.com/attractions/beijing-tuanjiehu-ice-snow-park-tickets/) — 2026-12-23
 
 - [Taicang Alps Snow World Winter Tickets from ¥169 (≈$24): All-Day Snow Play, Parent-Child Ski & Night Ski, to Feb 4, 2027](https://yumfam.com/attractions/taicang-alps-snow-world-winter-tickets/) — 2026-12-22

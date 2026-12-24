@@ -20,6 +20,18 @@ The location is the draw for families: **Tongli ancient town is about 1 km away*
 
 ## What guests say
 
+**4.5/5 from 69 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1633692.html). We checked Ctrip, China's largest travel site, for this same hotel at 88 Huanhu West Road, Tongli Town, Wujiang District, Suzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A very good stay — we were upgraded free to a Phase II twin room, and the first floor has plenty of children's play facilities…"
+>
+> — Ctrip guest "1356450****", 7 October 2026
+
+> "Came with the kids over National Day and was happy with the hotel on arrival; we had booked Phase I and the front desk moved us straight into…"
+>
+> — Ctrip guest "_CFT010000002131****", 5 October 2026
+
+The booking platform's own reviews follow below.
+
 **90 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Perfect for bringing kids — they had a wonderful time, the scenery is lovely, and at night you can hear the lake lapping at the shore. Only gripe: a few small insects in the room — fix that and it would be even better."

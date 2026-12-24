@@ -18,6 +18,18 @@ Xiamen Langham Place (厦门朗豪酒店) is an art-styled hotel on Xianyue Road
 
 ## What guests say
 
+**4.6/5 from 2,096 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/717916.html). We checked Ctrip, China's largest travel site, for this same hotel at 4668 Xianyue Road, Huli District, Xiamen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Strongly recommended — a superb stay! Jerry at the front desk checked us in quickly and patiently, warm and attentive. Our butler P…"
+>
+> — Ctrip guest "M484294****", 5 December 2026
+
+> "It really is showing its age, and some details reveal cost-cutting. But the hotel is genuinely trying to do better — even if it means…"
+>
+> — Ctrip guest "放假就该住酒店", 20 December 2026
+
+The booking platform's own reviews follow below.
+
 **39 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Great value — very satisfied! The package included breakfast for two and executive afternoon tea, and when my husband had to take our child to school early, they packed bread, milk and fruit for him. The hotel also ran a shuttle to the concert venue and provided free drinking water."

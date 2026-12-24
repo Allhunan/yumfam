@@ -22,6 +22,18 @@ Fangcaodi Resort (诸暨芳草地度假酒店) sits in the hills of Majian Town,
 
 ## What guests say
 
+**4.7/5 from 3,605 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/71396718.html). We checked Ctrip, China's largest travel site, for this same hotel at 888 Lijin Village, Majian Town, Zhuji, Shaoxing. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay exceeded expectations — the hotel feels calm and comfortable, the room was cleaned in detail with no odours, and the bedding is soft…"
+>
+> — Ctrip guest "1356790****", 29 November 2026
+
+> "Zhuji Fangcaodi Resort, the setting exceeded expectations! Backed by mountains and a stream, lovely air, the wooden-cabin rooms are distinctive and clean…"
+>
+> — Ctrip guest "黑马", 18 November 2026
+
+The booking platform's own reviews follow below.
+
 **3 reviews** on the booking platform for this product, plus **341 recent reviews on Trip.com** (108 consecutive positive). Representative guest reviews (translated from Chinese):
 
 > "Very distinctive — worth experiencing!"

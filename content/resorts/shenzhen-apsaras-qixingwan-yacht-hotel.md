@@ -11,6 +11,9 @@ description: "Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69, was ¥1
 cover:
   image: "https://img.xialv.com/uploads/2026/09/21/item_pic1789980866678597.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shenzhen Apsaras Qixingwan Yacht Hotel — sea-view room and marina"
+hotel_rating: 4.6
+hotel_rating_count: 335
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night, 45㎡ deluxe sea-view room (king or twin) — ¥499** (≈$69, was ¥1,299) · Breakfast for 2 · 1-hour kayaking for 2 at Qixingwan Yacht Club · Free in-room minibar · Valid Nov 13, 2026 – Mar 31, 2027 · ⏰ weekends at no extra charge, refundable if unreserved · Book by 15:30 the same day
@@ -27,6 +30,18 @@ Practical notes: check-in from 15:00, check-out by 12:00. Book by 15:30 the same
 - Buy 1 get 1: 2 nights consecutive or 1 night in 2 rooms, deluxe sea-view room + breakfast for 2 per night + set dinner for two per night + free minibar + marina perks — **¥899** (≈$125, was ¥1,699; valid to March 31, 2027)
 
 ## What guests say
+
+**4.6/5 from 335 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1574610.html). We checked Ctrip, China's largest travel site, for this same hotel at Qixingwan Yacht Club, Dadui Road, Dongshan Village, Nan'ao Town, Dapeng New District, Shenzhen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room is big, clean and tidy, the service thoughtful, heading out to sea is convenient, parking is free, and even coming back late there was takeout…"
+>
+> — Ctrip guest "6590****", 29 July 2026
+
+> "The hotel at Qixingwan Yacht Club is excellent. No direct transport, though — we took the metro to Yongxi station and then a taxi…"
+>
+> — Ctrip guest "森森lu", 10 October 2026
+
+The booking platform's own reviews follow below.
 
 The merchant page carries 2 guest reviews about this hotel. Both, translated:
 

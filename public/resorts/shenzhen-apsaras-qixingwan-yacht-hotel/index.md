@@ -20,6 +20,18 @@ Practical notes: check-in from 15:00, check-out by 12:00. Book by 15:30 the same
 
 ## What guests say
 
+**4.6/5 from 335 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1574610.html). We checked Ctrip, China's largest travel site, for this same hotel at Qixingwan Yacht Club, Dadui Road, Dongshan Village, Nan'ao Town, Dapeng New District, Shenzhen. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room is big, clean and tidy, the service thoughtful, heading out to sea is convenient, parking is free, and even coming back late there was takeout…"
+>
+> — Ctrip guest "6590****", 29 July 2026
+
+> "The hotel at Qixingwan Yacht Club is excellent. No direct transport, though — we took the metro to Yongxi station and then a taxi…"
+>
+> — Ctrip guest "森森lu", 10 October 2026
+
+The booking platform's own reviews follow below.
+
 The merchant page carries 2 guest reviews about this hotel. Both, translated:
 
 > "The hotel sits at the Qixingwan Yacht Club, facing the sea — you can watch the sunrise and the sunset. This price is fantastic value. In summer, lying in bed watching the sea and the clouds drift by is so relaxing, and in the evening a stroll along the yacht-club bend to watch the sunset is perfect family time. A really happy break."

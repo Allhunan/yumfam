@@ -10,6 +10,9 @@ description: "Zhuji Fangcaodi Resort from ¥388 (≈$54, was ¥899) for 1 night 
 cover:
   image: "https://img.xialv.com/uploads/2026/11/16/cover_pic1794810418552256.jpeg?imageView2/1/w/1050/h/588"
   alt: "Zhuji Fangcaodi Resort — mountain-view rooms in the hills near Wuxie"
+hotel_rating: 4.7
+hotel_rating_count: 3605
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a mountain-view room + breakfast for 2 from ¥388** (≈$54, was ¥899) · 2 nights with two set meals ¥666 (≈$93) · Valid Nov 18, 2026 – Mar 31, 2027 · No top-up on New Year's Day or Chinese New Year · Book by 17:59 the day before · Refundable if unbooked
@@ -28,6 +31,18 @@ Fangcaodi Resort (诸暨芳草地度假酒店) sits in the hills of Majian Town,
 ---
 
 ## What guests say
+
+**4.7/5 from 3,605 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/71396718.html). We checked Ctrip, China's largest travel site, for this same hotel at 888 Lijin Village, Majian Town, Zhuji, Shaoxing. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay exceeded expectations — the hotel feels calm and comfortable, the room was cleaned in detail with no odours, and the bedding is soft…"
+>
+> — Ctrip guest "1356790****", 29 November 2026
+
+> "Zhuji Fangcaodi Resort, the setting exceeded expectations! Backed by mountains and a stream, lovely air, the wooden-cabin rooms are distinctive and clean…"
+>
+> — Ctrip guest "黑马", 18 November 2026
+
+The booking platform's own reviews follow below.
 
 **3 reviews** on the booking platform for this product, plus **341 recent reviews on Trip.com** (108 consecutive positive). Representative guest reviews (translated from Chinese):
 

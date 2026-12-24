@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Beijing Grand Bay Hotel New Year's Eve ¥2,398 (≈$338): Deluxe Twin Room + Western Dinner for Two + Countdown Party + 12 Hot-Spring Pools](https://yumfam.com/resorts/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
+
+- [Hilton Guangzhou Science City New Year Stay ¥799 (≈$113): Balcony Room + Buffet Breakfast & BBQ-Seafood Dinner for 2 Adults + 2 Kids + Hot Springs](https://yumfam.com/resorts/guangzhou-emerald-hilton-new-year-stay/) — 2026-12-24
+
+- [Taicang Rose Manor Hotel from ¥508 (≈$72): Garden Room + Breakfast + Swan Castle Dinner for Two + Petting Zoo & Hape Castle](https://yumfam.com/resorts/taicang-rose-manor-hotel-stay/) — 2026-12-24
+
 - [Anji Jinle Radisson Ski & Hot-Spring Stay from ¥499 (≈$70): 1 Night + Breakfast for Two + Jiangnan Tianchi Ski Tickets, No Weekend or New Year Room Surcharge](https://yumfam.com/resorts/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
 
 - [Dongguan Tangxia Sanzheng Hot Spring Stay from ¥799 (≈$113): 2 Adults + 2 Kids, Unlimited Hot Springs & Water World, New Year Packages](https://yumfam.com/resorts/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23

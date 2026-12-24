@@ -23,6 +23,18 @@ South China's first Zen-culture hotel sits right beside Guoen Temple — the hom
 
 ## What guests say
 
+**4.8/5 from 1,440 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-24 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/4381988.html). We checked Ctrip, China's largest travel site, for this same hotel at Liuzu Hometown Tourism Resort, Liuzu Town, Xinxing County, Yunfu, Guangdong. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A superb experience at Chanquan Resort! Setting, cleanliness, service and facilities all excellent. The Tang-style architecture and water courtyards photograph beautifully…"
+>
+> — Ctrip guest "访客", 9 December 2026
+
+> "A Chinese-garden hotel near Guoen Temple, full of Zen atmosphere at every turn; the whole building's exterior and…"
+>
+> — Ctrip guest "旅行搭子family", 4 December 2026
+
+The booking platform's own reviews follow below.
+
 **9.6/10 from 1,471 verified reviews on Trip.com**, where the hotel is listed as Yunfu Xinxing Chanquan Resort Hotel. The booking platform itself has no reviews yet for this product, so these are real guest reviews of the same hotel from Trip.com (translated from Chinese):
 
 > "Definitely a 5 star experience. From the moment we arrived at the hotel entrance, we were greeted by smiling staff ready to take our luggage and opening our car doors. Our room was already set to a comfortable temperature and smelling of beautiful scent from the essential oils burning as we entered. There were also a variety of fresh fruit and cookies on the table with a hand written note welcoming us to the hotel."
