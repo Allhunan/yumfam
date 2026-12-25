@@ -24,6 +24,16 @@ Every tier is a mountain-view room with **breakfast, lunch and dinner all includ
 
 ## What guests say
 
+**4.7/5 from 1,568 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/5612203.html). We checked Ctrip, China's largest travel site, for this same hotel at 427-4 Nanjung Road, Qiandao Lake Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Right opposite Fish Street and close to the central pier, parking was especially convenient — you can park right outside the lobby. We were upgraded for free…"
+>
+> — Ctrip guest "遇不见426", 2 November 2026
+
+> "We stay somewhere different every year at Qiandao Lake; this time we came on impulse for the fish head and the Rezen Select turned out to be superb value…"
+>
+> — Ctrip guest "可以喝酒的男人", 2 October 2026
+
 The booking platform's merchant pool holds exactly 1 review for this hotel, and it is thin — one guest simply wrote "挺好的" ("pretty good") in November 2024. There is nothing more to quote, so take the rating at face value and judge the deal on the price and what's included.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey"
 date: 2026-12-16
-draft: false
+draft: true
 location: "Pan Pacific Xiamen, Hubin North Road, Siming, Xiamen"
 price: "¥378.1 per adult (≈$53)"
 was_price: "¥599"

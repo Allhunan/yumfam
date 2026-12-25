@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [nantong links hot spring resort stay](https://yumfam.com/go/nantong-links-hot-spring-resort-stay/) — 2026-12-25
+
+- [Nantong Links Hot Spring Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + 2 Days of Hot-Spring Bathing, No Weekend or New Year Surcharge](https://yumfam.com/resorts/nantong-links-hot-spring-resort-stay/) — 2026-12-25
+
+- [hefei shilili shannan fishing resort stay](https://yumfam.com/go/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
+
+- [Hefei Shilili Shannan Fishing Resort from ¥399 (≈$56): Wooden Cabin Villa + Breakfast for Two + Hot Spring + Sound-Bowl Concert, No New Year Surcharge](https://yumfam.com/resorts/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
+
+- [Hefei Juxing Liangyi 1953 Hot-Spring Stay from ¥499 (≈$70): Bamboo-Forest Room + Breakfast for Two + Hot Spring + Intangible-Heritage Craft, No Surcharge at All](https://yumfam.com/resorts/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
+
+- [hefei juxing liangyi 1953 hot spring stay](https://yumfam.com/go/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
+
+- [Hangzhou Senbo Water Park Tickets: Kids ¥12.26 (≈$2, was ¥138) and Adults ¥122.6 (≈$17) — 9,200㎡ Indoor Heated Water Park, Dec 26 – Jan 31](https://yumfam.com/attractions/hangzhou-senbo-water-park-tickets/) — 2026-12-25
+
+- [hangzhou senbo water park tickets](https://yumfam.com/go/hangzhou-senbo-water-park-tickets/) — 2026-12-25
+
+- [Guangzhou Caloca Space Forest Kids' Park: 1 Adult + 1 Child ¥39.9 (≈$6, was ¥98) — 3,000㎡ Space-Themed Indoor Playground, No Weekend or New Year Surcharge](https://yumfam.com/attractions/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
+
+- [guangzhou caloca space forest kids park tickets](https://yumfam.com/go/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
+
 - [taicang rose manor hotel stay](https://yumfam.com/go/taicang-rose-manor-hotel-stay/) — 2026-12-24
 
 - [Taicang Rose Manor Hotel from ¥508 (≈$72): Garden Room + Breakfast + Swan Castle Dinner for Two + Petting Zoo & Hape Castle](https://yumfam.com/resorts/taicang-rose-manor-hotel-stay/) — 2026-12-24
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [anji jinle radisson ski hot spring stay](https://yumfam.com/go/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
 
 - [Anji Jinle Radisson Ski & Hot-Spring Stay from ¥499 (≈$70): 1 Night + Breakfast for Two + Jiangnan Tianchi Ski Tickets, No Weekend or New Year Room Surcharge](https://yumfam.com/resorts/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
-
-- [Taicang Alps Snow World Winter Tickets from ¥169 (≈$24): All-Day Snow Play, Parent-Child Ski & Night Ski, to Feb 4, 2027](https://yumfam.com/attractions/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
-
-- [taicang alps snow world winter tickets](https://yumfam.com/go/taicang-alps-snow-world-winter-tickets/) — 2026-12-22
-
-- [quanzhou julong town new years eve stay](https://yumfam.com/go/quanzhou-julong-town-new-years-eve-stay/) — 2026-12-22
-
-- [Quanzhou Julong Town New Year's Eve Stay from ¥599 (≈$84): 1 Night + Hot Spring + Fireworks, BBQ & Countdown Party, Dec 31 Only](https://yumfam.com/resorts/quanzhou-julong-town-new-years-eve-stay/) — 2026-12-22
-
-- [Qingdao Steigenberger Seaview Stay from ¥398 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids, No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/qingdao-steigenberger-seaview-new-year-stay/) — 2026-12-22
-
-- [qingdao steigenberger seaview new year stay](https://yumfam.com/go/qingdao-steigenberger-seaview-new-year-stay/) — 2026-12-22
-
-- [Qingdao Secan Hotel, Curio Collection New Year's Eve Stay ¥399 (≈$56): 1 Night + Breakfast + Countdown Party, Dec 31 – Jan 3](https://yumfam.com/resorts/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22
-
-- [qingdao secan curio new years eve stay](https://yumfam.com/go/qingdao-secan-curio-new-years-eve-stay/) — 2026-12-22
-
-- [Jiaxing Senbo Winter Stay from ¥899 (≈$127): Private Hot-Spring Room + Breakfast + Fireside Tea, to Mar 31, 2027](https://yumfam.com/resorts/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
-
-- [jiaxing senbo winter private hot spring stay](https://yumfam.com/go/jiaxing-senbo-winter-private-hot-spring-stay/) — 2026-12-22
 

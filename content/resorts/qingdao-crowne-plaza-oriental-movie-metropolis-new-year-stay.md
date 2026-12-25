@@ -10,6 +10,9 @@ description: "New Year's Eve at Crowne Plaza Qingdao Oriental Movie Metropolis f
 cover:
   image: "https://img.xialv.com/uploads/2024/03/25/item_pic1711353720899977.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qingdao Crowne Plaza Oriental Movie Metropolis New Year stay"
+hotel_rating: 4.7
+hotel_rating_count: 3416
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: New Year's Eve sea-view terrace room + party for two — ¥399** (≈$56, was ¥999) · **Dec 31, 2026 only for the party tier; other tiers valid to Mar 31, 2027**
@@ -21,6 +24,16 @@ Ring in 2027 by the sea in Qingdao's Oriental Movie Metropolis. The headline tie
 **Good to know:** book by 17:00 on the day of check-in; rooms are first-come, first-served. Unreserved, unused vouchers are refundable; once a reservation is confirmed the room is held all day and generally non-refundable. Check-in 14:00, check-out 12:00. The hotel sits in Huangdao (West Coast New Area) — handy for the Movie Metropolis, a longer drive from Qingdao's old town and Laoshan.
 
 ## What guests say
+
+**4.7/5 from 3,416 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/17371411.html). We checked Ctrip, China's largest travel site, for this same hotel at 818 Xinghaiwan Road, Huangdao. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A very good stay! The room was clean and comfortable, the hotel quiet, and the staff warm and attentive. Special thanks to the executive floor…"
+>
+> — Ctrip guest "郑州lusy", 19 December 2026
+
+> "Chose the Oriental Movie Metropolis Crowne Plaza again and felt a warmth like coming home, from the front desk to the restaurant…"
+>
+> — Ctrip guest "骏语爱", 20 December 2026
 
 The hotel has 24 merchant reviews on the booking platform. A June 2026 guest praised the clean room, comfortable bedding, warm front desk and a rich breakfast — Chinese pastries, hot congee, stir-fries, salads, fruit and drinks — with staff proactively introducing dishes and preparing warm milk for their child. The balancing notes: one April 2026 guest found the hot water inconsistent and the pool not yet open, and a 2025 guest called it good value with good service but far from the sights — three hours' drive to Laoshan in Qingdao traffic.
 

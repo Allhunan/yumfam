@@ -1,7 +1,7 @@
 ---
 title: "W Xiamen Christmas Eve Buffet Dinner ¥588 (≈$83, was ¥888): One Night Only, Dec 24"
 date: 2026-12-12
-draft: false
+draft: true
 location: "NINE restaurant, 5F W Xiamen, 1599 Lüling Road, Siming District, Xiamen"
 price: "¥588 (≈$83)"
 was_price: "¥888"

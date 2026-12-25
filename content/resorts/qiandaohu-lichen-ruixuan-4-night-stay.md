@@ -11,6 +11,9 @@ description: "Four nights by Qiandaohu for ¥698 with three meals a day: the Lic
 cover:
   image: "https://img.xialv.com/uploads/2026/08/27/item_pic1787814404841598.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qiandaohu Lichen Ruixuan Hotel — lakeside stay with all meals"
+hotel_rating: 4.7
+hotel_rating_count: 1568
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: mountain-view room, 4 nights with 3 meals/day — ¥698** (≈$98) · 3 nights ¥598 (≈$84) · 2 nights ¥498 (≈$70) · 1 night ¥249 (≈$35, was ¥399) · Valid Sep 1, 2026 – Mar 31, 2027 · Usable any day of the week, **no weekend surcharge**
@@ -34,6 +37,16 @@ Xialv Money-Saver Card holders save an extra ¥30.
 ---
 
 ## What guests say
+
+**4.7/5 from 1,568 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/5612203.html). We checked Ctrip, China's largest travel site, for this same hotel at 427-4 Nanjung Road, Qiandao Lake Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Right opposite Fish Street and close to the central pier, parking was especially convenient — you can park right outside the lobby. We were upgraded for free…"
+>
+> — Ctrip guest "遇不见426", 2 November 2026
+
+> "We stay somewhere different every year at Qiandao Lake; this time we came on impulse for the fish head and the Rezen Select turned out to be superb value…"
+>
+> — Ctrip guest "可以喝酒的男人", 2 October 2026
 
 The booking platform's own pool for this hotel is still tiny — **1 historical merchant review**, a brief five-star note:
 

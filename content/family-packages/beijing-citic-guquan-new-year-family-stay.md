@@ -10,6 +10,9 @@ description: "New Year family stay at Beijing CITIC Guquan Hotel in Pinggu from 
 cover:
   image: "https://img.xialv.com/uploads/2026/01/22/item_pic1769047534197138.jpeg?imageView2/1/w/1050/h/588"
   alt: "Beijing CITIC Guquan Hotel New Year family stay"
+hotel_rating: 4.6
+hotel_rating_count: 1446
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: scenic room 1 night + breakfast for 2 adults & 2 kids — ¥699** (≈$98, was ¥1,099) · **New Year tier usable Dec 31, 2026–Jan 3, 2027; other tiers to Mar 31, 2027**
@@ -21,6 +24,16 @@ For a Beijing New Year away from the city crowds, **CITIC Guquan Hotel** in Ping
 **Good to know:** reserve by 23:59 the day before check-in. Unused, unreserved vouchers are refundable. Check-in from 15:00, checkout by 11:00.
 
 ## What guests say
+
+**4.6/5 from 1,446 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/469193.html). We checked Ctrip, China's largest travel site, for this same hotel at Jia 1 Xiyu, Dahuashan Town, Pinggu. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The free room upgrade was lovely — a grand hotel, comfortable rooms, and all kinds of parent-child play facilities; the indoor pool connects directly to the water…"
+>
+> — Ctrip guest "M8991****", 13 December 2026
+
+> "Dad booked the CITIC hotel to photograph sea eagles. The setting is beautiful, right by the reservoir, and the front-desk staff were all friendly…"
+>
+> — Ctrip guest "小萨", 19 December 2026
 
 The hotel has 65 merchant reviews on the booking platform. One family got a free upgrade to a main-building room with a tub their child loved, and called the constant-temperature pool, easy dining, botanical garden and snow area enough for a full day with kids; another thanked the front desk for a free upgrade — "another healing day."
 

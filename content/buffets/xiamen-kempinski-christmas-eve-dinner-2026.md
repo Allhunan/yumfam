@@ -1,7 +1,7 @@
 ---
 title: "Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw"
 date: 2026-12-20
-draft: false
+draft: true
 location: "Kempinski Hotel Xiamen, 98 Hubin Middle Road, Siming District, Xiamen, Fujian (2F coffee shop restaurant)"
 price: "¥688 (≈$97)"
 was_price: "¥832"

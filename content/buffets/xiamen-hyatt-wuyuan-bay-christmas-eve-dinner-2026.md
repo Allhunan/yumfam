@@ -1,7 +1,7 @@
 ---
 title: "Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw"
 date: 2026-12-19
-draft: false
+draft: true
 location: "Hyatt Regency Xiamen Wuyuan Bay, 5 Riyuan Erli, Huli, Xiamen"
 price: "¥788 per adult (≈$111)"
 was_price: "¥988"

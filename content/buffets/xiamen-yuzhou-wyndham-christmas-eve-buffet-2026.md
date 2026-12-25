@@ -1,7 +1,7 @@
 ---
 title: "Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market"
 date: 2026-12-17
-draft: false
+draft: true
 location: "Yuzhou Wyndham Grand Plaza Royale, Wuyuan Bay, Huli, Xiamen"
 price: "¥498 per adult (≈$70)"
 was_price: "¥798"

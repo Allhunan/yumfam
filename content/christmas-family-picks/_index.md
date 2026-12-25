@@ -2,7 +2,7 @@
 title: "Christmas Family Picks 2026"
 date: 2026-12-12
 draft: false
-description: "Twelve Christmas-week family deals verified on sale December 12, 2026 — two real Christmas Eve buffet dinners in Xiamen, a 51-day Christmas season, a Christmas concert, Christmas-departure tours, and the buffets and stays actually bookable on Dec 24–25, from ¥99."
+description: "Ten Christmas-week family deals verified on sale December 12, 2026 — a 51-day Christmas season, a Christmas concert, Christmas-departure tours, and the buffets and stays actually bookable on Dec 24–25, from ¥99."
 cover:
   image: "https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588"
   alt: "Chikan Ancient Town Resort — Santas and a Christmas tree in the snow"
@@ -10,11 +10,11 @@ cover:
 
 <div class="xmas-hero">
 <img src="https://img.xialv.com/uploads/2026/11/11/item_pic1794362387568536.jpeg?imageView2/1/w/1050/h/588" alt="Santas and a Christmas tree in the snow at Chikan Ancient Town" referrerpolicy="no-referrer">
-<div class="xmas-hero-caption">Twelve Christmas-week family deals · Verified on sale December 12, 2026 · From ¥99</div>
+<div class="xmas-hero-caption">Ten Christmas-week family deals · Verified on sale December 12, 2026 · From ¥99</div>
 </div>
 <div class="xmas-rule" aria-hidden="true"></div>
 
-Christmas in China is not a public holiday — it is a commercial and dating occasion, and most hotel buffets simply black out December 24–25. We checked the booking pages behind every deal below against the live platform on December 12, 2026, and left out everything that excludes Christmas Eve or Christmas Day. What is left is genuinely bookable over Christmas: two proper Christmas Eve buffet dinners in Xiamen (both one night only, December 24), one real Christmas season, one Christmas concert, three tours with Christmas departures, and the buffets, stays and snow options whose own terms say December 24–25 works — with the exact lunch-only, dinner-only or top-up condition printed on each one. Christmas Eve (December 24) is a Thursday and Christmas Day (December 25) a Friday in 2026. Planning the evening itself? Our [Christmas Eve 2026 guide](/christmas-eve-2026/) rounds up what families can actually book on December 24 in Beijing, Shanghai and Guangzhou.
+Christmas in China is not a public holiday — it is a commercial and dating occasion, and most hotel buffets simply black out December 24–25. We checked the booking pages behind every deal below against the live platform on December 12, 2026, and left out everything that excludes Christmas Eve or Christmas Day. What is left is genuinely bookable over Christmas: one real Christmas season, one Christmas concert, three tours with Christmas departures, and the buffets, stays and snow options whose own terms say December 24–25 works — with the exact lunch-only, dinner-only or top-up condition printed on each one. Christmas Eve (December 24) is a Thursday and Christmas Day (December 25) a Friday in 2026. Planning the evening itself? Our [Christmas Eve 2026 guide](/christmas-eve-2026/) rounds up what families can actually book on December 24 in Beijing, Shanghai and Guangzhou.
 
 Every deal links straight to its booking page. Prices are in CNY with an approximate USD equivalent. The booking pages are in Chinese; the prices and inclusions below are exactly as listed there, so you can match them line by line.
 
@@ -64,21 +64,6 @@ Here's the lineup:
 </div>
 </div>
 
-## Christmas Eve dinners — December 24 only
-
-The real thing: two Xiamen hotels running proper one-night Christmas Eve buffet dinners on Thursday, December 24, 2026, both with a lucky draw. Early-bird tiers are on sale now; book by the evening of December 23.
-
-<div class="autumn-list">
-<div class="autumn-item">
-<a href="/go/xiamen-w-hotel-christmas-eve-buffet-dinner/"><img src="https://img.xialv.com/uploads/2026/11/10/item_pic1794282924879552.jpeg?imageView2/1/w/1050/h/588" alt="Christmas Eve buffet dinner at W Xiamen NINE restaurant" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/go/xiamen-w-hotel-christmas-eve-buffet-dinner/"><strong>W Xiamen Christmas Eve Buffet Dinner — ¥588 per Adult (≈$83, was ¥888), One Child Under 1.2 m Free</strong></a><br>December 24 only, 17:30–21:00 at the NINE restaurant: seafood counter with oysters and scallops, sashimi and sushi, a live grill with steak and German sausages, festive desserts and a lucky draw with prizes up to a W room night and an Apple Watch. Each adult brings one child under 1.2 m free; kids 1.21–1.4 m ¥288 (≈$41). Book by 20:00 on Dec 23.</div>
-</div>
-<div class="autumn-item">
-<a href="/go/xiamen-le-meridien-christmas-eve-dinner/"><img src="https://img.xialv.com/uploads/2026/12/01/item_pic1796111042966831.jpeg?imageView2/1/w/1050/h/588" alt="Le Méridien Xiamen Christmas Eve dinner — roast turkey and holiday desserts" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/go/xiamen-le-meridien-christmas-eve-dinner/"><strong>Le Méridien Xiamen Christmas Eve Dinner — 1 Adult + 1 Kid from ¥288 (≈$40, was ¥498)</strong></a><br>December 24 only, 17:30–21:00: half a garlic-vermicelli steamed spiny lobster and fish-maw meatballs served to your table, roast turkey, honey-glazed ham and prime rib at the carving station, yule log and Santa cupcakes, mulled wine and wine free-flow, plus a lucky draw, clown and magic show. The ticket covers 1 adult + 1 kid under 1.4 m (early-bird ¥288, regular ¥298). Book by 19:00 on Dec 23.</div>
-</div>
-</div>
-
 ## Christmas Day buffets
 
 Most buffets on the platform black out dinner on December 24–25; the two below are the exceptions, each with its own condition — read the lunch/dinner line before you book.
@@ -107,7 +92,7 @@ Most buffets on the platform black out dinner on December 24–25; the two below
 </div>
 </div>
 
-A note on timing: the deals above stay bookable through their own validity dates, but Christmas-week availability is tight — the two Christmas Eve dinners are one night only with early-bird tiers, and the concert and tours have fixed dates. If you are reading this after December 25, check the deal page before booking — a price may have moved or a tier may be gone.
+A note on timing: the deals above stay bookable through their own validity dates, but Christmas-week availability is tight — the concert and tours have fixed dates. If you are reading this after December 25, check the deal page before booking — a price may have moved or a tier may be gone.
 
 More current family deals are listed under Buffets, Resorts and Family Packages, and the wider winter selection is on our [Winter Family Picks](/winter-family-picks/) page.
 

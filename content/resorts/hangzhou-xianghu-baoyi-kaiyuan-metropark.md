@@ -11,6 +11,9 @@ description: "Hangzhou Xianghu Baoyi Kaiyuan Metropark Double-11 deal from ¥499
 cover:
   image: "https://img.xialv.com/uploads/2024/10/29/item_pic1730194309914748.jpeg?imageView2/1/w/1050/h/588"
   alt: "Hangzhou Xianghu Baoyi Kaiyuan Metropark"
+hotel_rating: 4.8
+hotel_rating_count: 3345
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: ¥499** (≈$69, was ¥2188 — 77% off) for 1 night · ⏰ Valid September 25, 2026 – March 31, 2027 · New Year dates at no surcharge (limited) · Refundable if unbooked
@@ -29,6 +32,16 @@ A Double-11 lake-district stay on Hangzhou's Xianghu: the **¥499** tier buys a 
 ---
 
 ## What guests say
+
+**4.8/5 from 3,345 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/112806696.html). We checked Ctrip, China's largest travel site, for this same hotel at Building 18, Hufeng Yayuan, Xiaoshan District, Hangzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Xiaodai's service was thorough, warm and spot-on; the stay overall was good, and the room was upgraded to an executive type…"
+>
+> — Ctrip guest "118339****", 19 December 2026
+
+> "A family trip. Facilities complete and in good order, surroundings quiet. The front desk was warm-hearted and efficient, check-in was fast, and any request…"
+>
+> — Ctrip guest "xlq1021", 24 December 2026
 
 The platform's merchant review pool for this hotel holds 4 reviews (2 written, 2 default positives). An August 2024 guest called the whole stay very good value — room, restaurant, facilities, parking and the gifted tickets all satisfying — and singled out two staff members for especially thoughtful service; a June 2026 guest noted the hotel is not inside the scenic area itself, so the lake is a short trip rather than on the doorstep. (Reviews translated from Chinese.)
 

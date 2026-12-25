@@ -7,19 +7,9 @@
 
 - [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
 
-- [Kempinski Hotel Xiamen Christmas Eve Dinner ¥688 (≈$97) for 1 Adult + 1 Child: Seafood Feast, Roast Turkey & Lucky Draw](https://yumfam.com/buffets/xiamen-kempinski-christmas-eve-dinner-2026/) — 2026-12-20
-
-- [Hyatt Regency Xiamen Wuyuan Bay Christmas Eve Dinner ¥788 (≈$111, was ¥988): Mini Lobster, Tomahawk & Lucky Draw](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-christmas-eve-dinner-2026/) — 2026-12-19
-
-- [Yuzhou Wyndham Xiamen Christmas Eve Buffet ¥498 (≈$70, was ¥798): Lobster, Hairy Crab & Christmas Market](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-christmas-eve-buffet-2026/) — 2026-12-17
-
-- [Pan Pacific Xiamen Christmas Eve Buffet ¥378.1 (≈$53, was ¥599): Half Lobster, Roast Lamb & Turkey](https://yumfam.com/buffets/xiamen-pan-pacific-christmas-eve-buffet-2026/) — 2026-12-16
-
 - [Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner](https://yumfam.com/buffets/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14
 
 - [Xiamen Portman Seven Star Bay Minnan Set Meal for Two ¥298 (≈$42, was ¥498): Heritage Fujian Dishes, No Weekend Surcharge](https://yumfam.com/buffets/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
-
-- [W Xiamen Christmas Eve Buffet Dinner ¥588 (≈$83, was ¥888): One Night Only, Dec 24](https://yumfam.com/buffets/xiamen-w-hotel-christmas-eve-buffet-dinner/) — 2026-12-12
 
 - [Xiamen Portman Seven Star Bay Buffet ¥199 (≈$28, was ¥298): 1 Adult + 1 Kid, Valid to Mar 2027](https://yumfam.com/buffets/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
 
@@ -30,8 +20,6 @@
 - [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10
 
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
-
-- [Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw](https://yumfam.com/buffets/xiamen-le-meridien-christmas-eve-dinner/) — 2026-12-08
 
 - [Xiamen Hotel Minnan Snacks Lunch Buffet from ¥58 (≈$8): 60+ Local Dishes, 1 Adult + 1 Kid ¥98](https://yumfam.com/buffets/xiamen-hotel-minnan-snacks-lunch-buffet/) — 2026-12-07
 

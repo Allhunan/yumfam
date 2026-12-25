@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Hefei Juxing Liangyi 1953 Hot-Spring Stay from ¥499 (≈$70): Bamboo-Forest Room + Breakfast for Two + Hot Spring + Intangible-Heritage Craft, No Surcharge at All](https://yumfam.com/resorts/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
+
+- [Hefei Shilili Shannan Fishing Resort from ¥399 (≈$56): Wooden Cabin Villa + Breakfast for Two + Hot Spring + Sound-Bowl Concert, No New Year Surcharge](https://yumfam.com/resorts/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
+
+- [Nantong Links Hot Spring Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + 2 Days of Hot-Spring Bathing, No Weekend or New Year Surcharge](https://yumfam.com/resorts/nantong-links-hot-spring-resort-stay/) — 2026-12-25
+
 - [Beijing Grand Bay Hotel New Year's Eve ¥2,398 (≈$338): Deluxe Twin Room + Western Dinner for Two + Countdown Party + 12 Hot-Spring Pools](https://yumfam.com/resorts/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
 
 - [Hilton Guangzhou Science City New Year Stay ¥799 (≈$113): Balcony Room + Buffet Breakfast & BBQ-Seafood Dinner for 2 Adults + 2 Kids + Hot Springs](https://yumfam.com/resorts/guangzhou-emerald-hilton-new-year-stay/) — 2026-12-24

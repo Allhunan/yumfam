@@ -18,6 +18,16 @@ Jiande, on the Xin'an River west of Hangzhou, is best known for its aviation tow
 
 ## What guests say
 
+**4.7/5 from 764 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/113042187.html). We checked Ctrip, China's largest travel site, for this same hotel at 168 Xinan Road, Shouchang Town, Jiande. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel is up on the hill — lovely scenery, quiet and pleasant. We found wild chestnuts, pine cones and persimmons and the child was delighted! Halfway up…"
+>
+> — Ctrip guest "匿名用户" (anonymous), 29 November 2026
+
+> "Passing through Jiande to visit Daci Rock, we chose the Aviation Town Narada. A satisfying stay — good shower water, and the bed…"
+>
+> — Ctrip guest "110045****", 21 November 2026
+
 The merchant has 8 reviews on the booking platform. Recent guests called it "great value — spacious, bright rooms, complete facilities and especially good service," and another praised the hillside setting by a river full of fish: "beautiful scenery, comfortable bedding, good service — the nearby Daci Rock scenic area is lovely too. Would recommend to family and friends."
 
 ---

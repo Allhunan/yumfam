@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Guangzhou Caloca Space Forest Kids' Park: 1 Adult + 1 Child ¥39.9 (≈$6, was ¥98) — 3,000㎡ Space-Themed Indoor Playground, No Weekend or New Year Surcharge](https://yumfam.com/attractions/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
+
+- [Hangzhou Senbo Water Park Tickets: Kids ¥12.26 (≈$2, was ¥138) and Adults ¥122.6 (≈$17) — 9,200㎡ Indoor Heated Water Park, Dec 26 – Jan 31](https://yumfam.com/attractions/hangzhou-senbo-water-park-tickets/) — 2026-12-25
+
 - [Beijing Happy Kangaroo Sports Park from ¥49 (≈$7): 3,500㎡ Indoor Adventure Park on Longtan Lake — 30+ Activities, All-Day Play](https://yumfam.com/attractions/beijing-happy-kangaroo-sports-park-tickets/) — 2026-12-24
 
 - [Shanghai Zhujiajiao Altay Snow Village Tickets from ¥29 (≈$4): Swan Lake Entry + Snow Slide, Snow Play & Photo Spots](https://yumfam.com/attractions/shanghai-zhujiajiao-altay-snow-village-tickets/) — 2026-12-24

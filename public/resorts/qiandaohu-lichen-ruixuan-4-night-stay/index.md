@@ -27,6 +27,16 @@ Xialv Money-Saver Card holders save an extra ¥30.
 
 ## What guests say
 
+**4.7/5 from 1,568 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/5612203.html). We checked Ctrip, China's largest travel site, for this same hotel at 427-4 Nanjung Road, Qiandao Lake Town. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Right opposite Fish Street and close to the central pier, parking was especially convenient — you can park right outside the lobby. We were upgraded for free…"
+>
+> — Ctrip guest "遇不见426", 2 November 2026
+
+> "We stay somewhere different every year at Qiandao Lake; this time we came on impulse for the fish head and the Rezen Select turned out to be superb value…"
+>
+> — Ctrip guest "可以喝酒的男人", 2 October 2026
+
 The booking platform's own pool for this hotel is still tiny — **1 historical merchant review**, a brief five-star note:
 
 > "Pretty good."

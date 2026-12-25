@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Le Méridien Christmas Eve Dinner for 1 Adult + 1 Kid from ¥288 (≈$40): Roast Turkey, Lobster & a Lucky Draw"
 date: 2026-12-08
-draft: false
+draft: true
 location: "Le Méridien Xiamen, 6-13 Nanshan Guanjun Road, Huli, Xiamen"
 price: "from ¥288 (≈$40)"
 was_price: "¥498"

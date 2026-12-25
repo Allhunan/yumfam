@@ -22,6 +22,16 @@ A Double-11 lake-district stay on Hangzhou's Xianghu: the **¥499** tier buys a 
 
 ## What guests say
 
+**4.8/5 from 3,345 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-25 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/112806696.html). We checked Ctrip, China's largest travel site, for this same hotel at Building 18, Hufeng Yayuan, Xiaoshan District, Hangzhou. The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Xiaodai's service was thorough, warm and spot-on; the stay overall was good, and the room was upgraded to an executive type…"
+>
+> — Ctrip guest "118339****", 19 December 2026
+
+> "A family trip. Facilities complete and in good order, surroundings quiet. The front desk was warm-hearted and efficient, check-in was fast, and any request…"
+>
+> — Ctrip guest "xlq1021", 24 December 2026
+
 The platform's merchant review pool for this hotel holds 4 reviews (2 written, 2 default positives). An August 2024 guest called the whole stay very good value — room, restaurant, facilities, parking and the gifted tickets all satisfying — and singled out two staff members for especially thoughtful service; a June 2026 guest noted the hotel is not inside the scenic area itself, so the lake is a short trip rather than on the doorstep. (Reviews translated from Chinese.)
 
 ## 📸 Photos
