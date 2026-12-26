@@ -9,6 +9,8 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 
 - [Taizhou Huangting International Hotel from ¥399 (≈$56) per Person: 2 Nights + 2 Buffet Breakfasts + 4 Main Meals, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/taizhou-huangting-international-hotel-stay/) — 2026-12-26
 
+- [Rizhao's New Snow Park by the Sea: Senbo Family Stays from ¥374 a Night, Tickets Included](https://yumfam.com/guides/rizhao-senbo-snow-park-family-guide/) — 2026-12-26
+
 - [longyan guanzhai baixiang resort stay](https://yumfam.com/go/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
 
 - [Longyan Guanzhai Baixiang Resort from ¥399 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids at the Foot of 5A Guanzhai Mountain, 2 Nights ¥699](https://yumfam.com/resorts/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
@@ -62,6 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Beijing Happy Kangaroo Sports Park from ¥49 (≈$7): 3,500㎡ Indoor Adventure Park on Longtan Lake — 30+ Activities, All-Day Play](https://yumfam.com/attractions/beijing-happy-kangaroo-sports-park-tickets/) — 2026-12-24
 
 - [beijing grand bay hotel new years eve stay](https://yumfam.com/go/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
-
-- [Beijing Grand Bay Hotel New Year's Eve ¥2,398 (≈$338): Deluxe Twin Room + Western Dinner for Two + Countdown Party + 12 Hot-Spring Pools](https://yumfam.com/resorts/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
 
