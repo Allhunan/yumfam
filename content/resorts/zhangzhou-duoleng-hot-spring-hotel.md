@@ -11,6 +11,9 @@ description: "Zhangzhou Duoleng Hot Spring Hotel from ¥299 (≈$42, was ¥999):
 cover:
   image: "https://img.xialv.com/uploads/2025/12/22/item_pic1766380015658833.jpeg?imageView2/1/w/1050/h/588"
   alt: "Zhangzhou Duoleng Hot Spring Hotel — hot-spring park"
+hotel_rating: 4.4
+hotel_rating_count: 425
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: deluxe room for 1 night + breakfast for 2 + unlimited hot-spring park for 2 for the whole stay — ¥299** (≈$42, was ¥999, about 30% of list) · Valid Nov 19, 2026 – Jun 30, 2027, any day of the week · No top-up on weekdays or weekends
@@ -34,6 +37,18 @@ The trade-off is the setting: this is a small-town hot-spring hotel, not a resor
 ---
 
 ## What guests say
+
+**4.4/5 from 425 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1585880.html) (listed there as Longhai Duoleng Hot Spring Hotel, Jiaomei Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Close to the high-speed rail station; the room was large, very clean and well laid out, with the sleeping and bathing areas nicely separated, and the grounds…"
+>
+> — Ctrip guest "M482061****", 2 July 2026
+
+> "The worst hotel I've stayed in — over ¥500 a night and it rips off consumers. First, the air conditioning ran all night and the room was still 27 degrees, then…"
+>
+> — Ctrip guest "Shui Ming Langzi Xin", 13 August 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
 
 **22 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

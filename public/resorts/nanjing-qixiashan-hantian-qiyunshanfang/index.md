@@ -21,6 +21,18 @@ Your bundle: **1 night** in a 28–30㎡ Zen room with **breakfasts for 2**, the
 
 ## What guests say
 
+**4.6/5 from 4,193 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/71920569.html) (Nanjing Qixia Mountain Hantian Qiyunshanfang Hotel, Qixia Street, inside the Qixia Mountain scenic area — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "First time at Qixia Mountain; I read the reviews and chose the Hantian Qiyunshanfang Hotel — a great experience! Getting out to see the maples from the hotel is very convenient…"
+>
+> — Ctrip guest "xiangy****", 3 December 2026
+
+> "The location is great; check-in at the front desk was fast, they proactively reminded us of breakfast times and the Wi-Fi password and walked us to our room…"
+>
+> — Ctrip guest "M330827****", 25 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
+
 **8 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "A really satisfying stay — we wanted to surprise friends with a birthday, and the hotel helped so much. Manager Fu even pushed the cake into the room himself and sang happy birthday. A perfect trip. The hotel is new, and what pleased me most was the huge bathroom."

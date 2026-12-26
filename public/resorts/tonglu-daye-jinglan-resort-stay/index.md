@@ -25,6 +25,16 @@ The afternoon tea is a "Magic Forest Bear Party" set — chocolate cake, bear-pa
 
 ## What guests say
 
+**4.6/5 from 48 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/133280424.html) (listed there as Tonglu Daye Shui'an Jinglan Resort Hotel, 188 Xiaojingkou, Xiaojing Village, Baijiang — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Probably the best hotel around Tianzidi in Tonglu; service was attentive, the room facilities new, clean and well soundproofed, and there's a high-speed rail shuttle…"
+>
+> — Ctrip guest "Zuichu de Shihou Hainengle", 1 September 2026
+
+> "Bad review. Breakfast is a set meal, a nine-grid box, and it was cold; the zongzi was half-cooked. The room booking clearly included two breakfasts…"
+>
+> — Ctrip guest "205532****", 16 September 2026
+
 The booking platform holds no reviews yet for this listing — the hotel only opened in 2026 and this package went on sale on November 26.
 
 ---

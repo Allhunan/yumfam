@@ -31,6 +31,18 @@ The **Portman Seven Star Bay Hotel** (No. 7 Guanzhou Road, Tong'an) is a French-
 
 ## What guests say
 
+**4.6/5 from 6,558 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/60185397.html) (listed there as Xiamen Portman Seven Star Bay Hotel · Xihai, 7 Guanzhou Road, Tong'an — the main building of this same resort). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "So photogenic — our second time here. The hotel is great for photos, the restaurant food is delicious, the room was clean and tidy and the bedding soft and comfortable…"
+>
+> — Ctrip guest "Qianruoruo", 6 December 2026
+
+> "This time we chose the Seven Star Portman Hotel and the overall experience exceeded expectations — very suitable for families with kids. The family details start from check-in…"
+>
+> — Ctrip guest "Xiaoheshang Nianjing1234", 14 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
+
 **140 historical merchant reviews** on the booking platform (48 with photos or video). Representative guest reviews (translated from Chinese):
 
 > "Apart from the price, nothing to complain about — but once you're here you see why it costs what it does. The setting is gorgeous, like a palace, and the staff are polite and warm. With a kid, three days and two nights without ever leaving: handicraft activities, stage shows, the kids' park — and the sea and beach right across the road, plus the indoor pool. Effortless and fun; we'll be back."

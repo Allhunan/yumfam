@@ -27,6 +27,18 @@ The trade-off is the setting: this is a small-town hot-spring hotel, not a resor
 
 ## What guests say
 
+**4.4/5 from 425 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/1585880.html) (listed there as Longhai Duoleng Hot Spring Hotel, Jiaomei Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Close to the high-speed rail station; the room was large, very clean and well laid out, with the sleeping and bathing areas nicely separated, and the grounds…"
+>
+> — Ctrip guest "M482061****", 2 July 2026
+
+> "The worst hotel I've stayed in — over ¥500 a night and it rips off consumers. First, the air conditioning ran all night and the room was still 27 degrees, then…"
+>
+> — Ctrip guest "Shui Ming Langzi Xin", 13 August 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
+
 **22 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Very good value. The dinner buffet was generous too — most deals like this don't include dinner at all. The pools were plenty for a good soak, there's a swimming pool and a kids' area. With time to spare you can also stroll to the Jiaomei Wanda mall next door — it's close."

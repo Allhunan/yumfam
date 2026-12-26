@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [taizhou huangting international hotel stay](https://yumfam.com/go/taizhou-huangting-international-hotel-stay/) — 2026-12-26
+
+- [Taizhou Huangting International Hotel from ¥399 (≈$56) per Person: 2 Nights + 2 Buffet Breakfasts + 4 Main Meals, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/taizhou-huangting-international-hotel-stay/) — 2026-12-26
+
+- [longyan guanzhai baixiang resort stay](https://yumfam.com/go/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
+
+- [Longyan Guanzhai Baixiang Resort from ¥399 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids at the Foot of 5A Guanzhai Mountain, 2 Nights ¥699](https://yumfam.com/resorts/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
+
+- [huzhou yinju yuanxiang manor ski stay](https://yumfam.com/go/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
+
+- [Huzhou Yinju Yuanxiang Manor from ¥299 (≈$42): 1 Night + Breakfast for Two, Ski Tiers with 2 Xiaopu Ski Tickets from ¥459, No Weekend or New Year Surcharge](https://yumfam.com/resorts/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
+
+- [Hangzhou Rabbit Mountain Heyao Tea Experience ¥168 (≈$24) for 1 Adult + 1 Child: Pick Tea Flowers, Write a Fu Character, Fly a Kongming Lantern](https://yumfam.com/attractions/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26
+
+- [hangzhou rabbit mountain heyao tea experience](https://yumfam.com/go/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26
+
+- [guangzhou forest sea forest park tickets](https://yumfam.com/go/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
+
+- [Guangzhou Forest Sea Forest Park from ¥128 (≈$18): Rides, Animal Valley, Lake Boats and 34 Hot-Spring Pools, New Year No Surcharge](https://yumfam.com/attractions/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
+
 - [nantong links hot spring resort stay](https://yumfam.com/go/nantong-links-hot-spring-resort-stay/) — 2026-12-25
 
 - [Nantong Links Hot Spring Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + 2 Days of Hot-Spring Bathing, No Weekend or New Year Surcharge](https://yumfam.com/resorts/nantong-links-hot-spring-resort-stay/) — 2026-12-25
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [beijing grand bay hotel new years eve stay](https://yumfam.com/go/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
 
 - [Beijing Grand Bay Hotel New Year's Eve ¥2,398 (≈$338): Deluxe Twin Room + Western Dinner for Two + Countdown Party + 12 Hot-Spring Pools](https://yumfam.com/resorts/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
-
-- [Qingdao Xinjiang Wyndham New Year Stay ¥399 (≈$56): City-View Room + Breakfast for Two + 2 Hot-Spring Passes, No New Year's Eve Surcharge](https://yumfam.com/resorts/qingdao-xinjiang-wyndham-new-year-stay/) — 2026-12-23
-
-- [qingdao xinjiang wyndham new year stay](https://yumfam.com/go/qingdao-xinjiang-wyndham-new-year-stay/) — 2026-12-23
-
-- [Guangzhou Huihua DoubleTree Buffet Dinner from ¥188 (≈$26): 1 Adult + 1 Child, Hotpot, Oysters & Free-Flow Wine — New Year and Spring Festival Included](https://yumfam.com/buffets/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
-
-- [guangzhou huihua doubletree buffet dinner](https://yumfam.com/go/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
-
-- [Dongguan Tangxia Sanzheng Hot Spring Stay from ¥799 (≈$113): 2 Adults + 2 Kids, Unlimited Hot Springs & Water World, New Year Packages](https://yumfam.com/resorts/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23
-
-- [dongguan tangxia sanzheng hot spring new year stay](https://yumfam.com/go/dongguan-tangxia-sanzheng-hot-spring-new-year-stay/) — 2026-12-23
-
-- [beijing tuanjiehu ice snow park tickets](https://yumfam.com/go/beijing-tuanjiehu-ice-snow-park-tickets/) — 2026-12-23
-
-- [Beijing Tuanjiehu Ice & Snow Park Tickets from ¥49.9 (≈$7): Snow Tubes, Ice Slides & Ferris Wheel in Chaoyang, Holidays Included](https://yumfam.com/attractions/beijing-tuanjiehu-ice-snow-park-tickets/) — 2026-12-23
-
-- [anji jinle radisson ski hot spring stay](https://yumfam.com/go/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
-
-- [Anji Jinle Radisson Ski & Hot-Spring Stay from ¥499 (≈$70): 1 Night + Breakfast for Two + Jiangnan Tianchi Ski Tickets, No Weekend or New Year Room Surcharge](https://yumfam.com/resorts/anji-jinle-radisson-ski-hot-spring-stay/) — 2026-12-23
 

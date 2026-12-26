@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Huzhou Yinju Yuanxiang Manor from ¥299 (≈$42): 1 Night + Breakfast for Two, Ski Tiers with 2 Xiaopu Ski Tickets from ¥459, No Weekend or New Year Surcharge](https://yumfam.com/resorts/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
+
+- [Longyan Guanzhai Baixiang Resort from ¥399 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids at the Foot of 5A Guanzhai Mountain, 2 Nights ¥699](https://yumfam.com/resorts/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
+
+- [Taizhou Huangting International Hotel from ¥399 (≈$56) per Person: 2 Nights + 2 Buffet Breakfasts + 4 Main Meals, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/taizhou-huangting-international-hotel-stay/) — 2026-12-26
+
 - [Hefei Juxing Liangyi 1953 Hot-Spring Stay from ¥499 (≈$70): Bamboo-Forest Room + Breakfast for Two + Hot Spring + Intangible-Heritage Craft, No Surcharge at All](https://yumfam.com/resorts/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
 
 - [Hefei Shilili Shannan Fishing Resort from ¥399 (≈$56): Wooden Cabin Villa + Breakfast for Two + Hot Spring + Sound-Bowl Concert, No New Year Surcharge](https://yumfam.com/resorts/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
@@ -270,8 +276,6 @@
 - [Shenzhen MGallery Fashion Town Hotel from ¥699 (≈$97): Themed Family Room + Breakfast + Kirin Cat Kids' Park](https://yumfam.com/resorts/shenzhen-mgallery-fashion-town-family-hotel/) — 2026-11-05
 
 - [Anji Yunbanjian Wild-Luxury Hotel from ¥528 (≈$73): Bamboo-Forest Room at 800 m, No Weekend Surcharge](https://yumfam.com/resorts/anji-yunbanjian-wild-luxury-hotel/) — 2026-11-04
-
-- [Changtai Shanwai Yueju Villa from ¥289 (≈$40): Two-Bedroom Family Suite + Hot Spring Park Tickets near Xiamen](https://yumfam.com/resorts/changtai-shanwai-yueju-villa/) — 2026-11-04
 
 - [Haining Yanguan Chaole City Stay from ¥499 (≈$69): Old-Town Inn + Unlimited-Reentry Theme Town + Qiantang Tide-Watching](https://yumfam.com/resorts/haining-yanguan-chaole-city-stay/) — 2026-11-04
 

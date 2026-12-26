@@ -1,7 +1,7 @@
 ---
 title: "Changtai Shanwai Yueju Villa from ¥289 (≈$40): Two-Bedroom Family Suite + Hot Spring Park Tickets near Xiamen"
 date: 2026-11-04
-draft: false
+draft: true
 location: "Changtai, Zhangzhou, Fujian"
 price: "from ¥289 (≈$40)"
 was_price: "¥558"

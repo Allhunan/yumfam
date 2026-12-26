@@ -11,6 +11,9 @@ description: "Hantian Qiyunshanfang Hotel at the foot of Nanjing's Qixia Mountai
 cover:
   image: "https://img.xialv.com/uploads/2023/12/26/item_pic1703561489790381.jpeg?imageView2/1/w/1050/h/588"
   alt: "Nanjing Qixia Mountain Hantian Qiyunshanfang Hotel — Zen-style courtyard"
+hotel_rating: 4.6
+hotel_rating_count: 4193
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night + breakfasts + vegetarian noodles + 2 Qixia Mountain tickets + Zen experience — from ¥488 (≈$69)** (was ¥999, about 49% of list) · Autumn maple season + valid to Jun 2027 · ⏰ valid through Jun 30, 2027
@@ -28,6 +31,18 @@ Your bundle: **1 night** in a 28–30㎡ Zen room with **breakfasts for 2**, the
 - 70–75㎡ Wenchan garden mountain-view room + 2 breakfasts + photo shoot + Qixia Mountain tickets + Zen experience (pick 1 of 3) — **¥1,388** (≈$195, was ¥3,188)
 
 ## What guests say
+
+**4.6/5 from 4,193 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/71920569.html) (Nanjing Qixia Mountain Hantian Qiyunshanfang Hotel, Qixia Street, inside the Qixia Mountain scenic area — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "First time at Qixia Mountain; I read the reviews and chose the Hantian Qiyunshanfang Hotel — a great experience! Getting out to see the maples from the hotel is very convenient…"
+>
+> — Ctrip guest "xiangy****", 3 December 2026
+
+> "The location is great; check-in at the front desk was fast, they proactively reminded us of breakfast times and the Wi-Fi password and walked us to our room…"
+>
+> — Ctrip guest "M330827****", 25 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
 
 **8 merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

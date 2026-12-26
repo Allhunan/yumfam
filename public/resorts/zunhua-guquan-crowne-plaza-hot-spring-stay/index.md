@@ -23,6 +23,18 @@ The hotel sits inside Guquan Town, a green wellness resort built on the area's h
 
 ## What guests say
 
+**4.7/5 from 2,330 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/83333075.html) (listed there as Crowne Plaza Zunhua Jinrongjie Guquan, Tangquan Township — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay at the Crowne Plaza Zunhua Jinrongjie was excellent! The hotel is grand and tidy, the room spacious and comfortable, and the facilities very complete…"
+>
+> — Ctrip guest "M54347****", 20 December 2026
+
+> "Douyin kept recommending it and Ctrip lists it as a must-play. The kids had been wanting a hot-spring soak, so we booked two days over the weekend in advance…"
+>
+> — Ctrip guest "ColaMaMaaa", 21 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
+
 **7 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "The hotel is a bit out of the way, but the setting is lovely and the rooms are spacious. There's indoor play equipment for kindergarten-age kids, and breakfast is very generous. I'd especially recommend the villa area — soaking in the outdoor hot spring in the little courtyard on a cold winter day is wonderful. If you have time, take the kids to the water world next door."

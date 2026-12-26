@@ -12,6 +12,9 @@ cover:
   image: "https://img.xialv.com/uploads/2026/10/14/item_pic1791948880942440.jpeg?imageView2/1/w/1050/h/588"
   alt: "Xiamen Portman Seven Star Bay Hotel — seaview room and beachfront resort"
 klook_link: "https://klook.tpx.lt/XJIG4eiB"
+hotel_rating: 4.6
+hotel_rating_count: 6558
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2 nights from ¥999 (≈$140)** · 1-night seaview stays from ¥899 (≈$126) · Valid through Apr 30, 2027 · Refundable before you reserve; auto-refund if unused
@@ -39,6 +42,18 @@ The **Portman Seven Star Bay Hotel** (No. 7 Guanzhou Road, Tong'an) is a French-
 ---
 
 ## What guests say
+
+**4.6/5 from 6,558 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/60185397.html) (listed there as Xiamen Portman Seven Star Bay Hotel · Xihai, 7 Guanzhou Road, Tong'an — the main building of this same resort). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "So photogenic — our second time here. The hotel is great for photos, the restaurant food is delicious, the room was clean and tidy and the bedding soft and comfortable…"
+>
+> — Ctrip guest "Qianruoruo", 6 December 2026
+
+> "This time we chose the Seven Star Portman Hotel and the overall experience exceeded expectations — very suitable for families with kids. The family details start from check-in…"
+>
+> — Ctrip guest "Xiaoheshang Nianjing1234", 14 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
 
 **140 historical merchant reviews** on the booking platform (48 with photos or video). Representative guest reviews (translated from Chinese):
 

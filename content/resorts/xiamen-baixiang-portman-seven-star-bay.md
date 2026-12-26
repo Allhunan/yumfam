@@ -12,6 +12,9 @@ cover:
   image: "https://img.xialv.com/uploads/2026/10/14/item_pic1791948880942440.jpeg?imageView2/1/w/1050/h/588"
   alt: "Xiamen Baixiang Portman Seven Star Bay hotel"
 klook_link: "https://klook.tpx.lt/XJIG4eiB"
+hotel_rating: 4.6
+hotel_rating_count: 6558
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: from ¥899** (≈$126, was ¥2,399) · Headline 2-night bundle **¥1,299** · Valid through Apr 30, 2027 · ⏰ refundable if unreserved, auto-refund on expiry · Weekends at no extra charge
@@ -41,6 +44,18 @@ Every tier includes **buffet breakfast for two** (up to two kids under 1.2 m fre
 ---
 
 ## What guests say
+
+**4.6/5 from 6,558 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/60185397.html) (listed there as Xiamen Portman Seven Star Bay Hotel · Xihai, 7 Guanzhou Road, Tong'an — the main building of this same resort). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "So photogenic — our second time here. The hotel is great for photos, the restaurant food is delicious, the room was clean and tidy and the bedding soft and comfortable…"
+>
+> — Ctrip guest "Qianruoruo", 6 December 2026
+
+> "This time we chose the Seven Star Portman Hotel and the overall experience exceeded expectations — very suitable for families with kids. The family details start from check-in…"
+>
+> — Ctrip guest "Xiaoheshang Nianjing1234", 14 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
 
 With **140 historical merchant reviews**, it's one of the platform's best-reviewed resorts.
 

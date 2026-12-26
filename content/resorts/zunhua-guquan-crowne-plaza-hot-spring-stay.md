@@ -10,6 +10,9 @@ description: "Crowne Plaza Zunhua Guquan hot spring stay from ¥528 (≈$73, was
 cover:
   image: "https://img.xialv.com/uploads/2024/06/15/item_pic1718419686303848.jpeg?imageView2/1/w/1050/h/588"
   alt: "Crowne Plaza Zunhua Guquan — hot spring hotel with private balcony pools"
+hotel_rating: 4.7
+hotel_rating_count: 2330
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a Superior Twin Room with a private balcony hot-spring pool + kids' park pass — ¥528** (≈$73, was ¥1,188) · Valid December 1, 2026 – March 31, 2027 (Wednesday) · Book by 23:59 the day before · No weekend surcharge · Refundable if unbooked
@@ -29,6 +32,18 @@ The hotel sits inside Guquan Town, a green wellness resort built on the area's h
 ---
 
 ## What guests say
+
+**4.7/5 from 2,330 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-26 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/83333075.html) (listed there as Crowne Plaza Zunhua Jinrongjie Guquan, Tangquan Township — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay at the Crowne Plaza Zunhua Jinrongjie was excellent! The hotel is grand and tidy, the room spacious and comfortable, and the facilities very complete…"
+>
+> — Ctrip guest "M54347****", 20 December 2026
+
+> "Douyin kept recommending it and Ctrip lists it as a must-play. The kids had been wanting a hot-spring soak, so we booked two days over the weekend in advance…"
+>
+> — Ctrip guest "ColaMaMaaa", 21 December 2026
+
+The booking platform's own merchant reviews for this hotel follow below.
 
 **7 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 
