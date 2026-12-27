@@ -25,6 +25,16 @@ If you want the full mall weekend, the upper tiers add the good stuff: the **Sta
 
 ## What guests say
 
+**4.6/5 from 3,480 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/19822125.html) (listed there as Changzhou Global Harbor Meilun Cruise Hotel, 58 Hengshan Road, Xinbei (Global Harbor Gate 1) — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "After this stay I have to give the hotel full marks — the facilities earn big points: air conditioning and hot water the moment you turn them on, no waiting, Wi-Fi…"
+>
+> — Ctrip guest "M55462****", 14 December 2026
+
+> "We chose the Changzhou Global Harbor Cruise Hotel for this family trip and it beat expectations. The cruise-ship-themed decor has real character; the lobby…"
+>
+> — Ctrip guest "M769421****", 23 December 2026
+
 **32 historical merchant reviews** on the booking platform. Representative ones (translated from Chinese):
 
 > "The room was great, the breakfast buffet was great in the morning, and the staff were really friendly. Recommended, recommended!"

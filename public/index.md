@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Beihaiwan Hotel Weekend Buffet from ¥118 (≈$17): 1 Adult + 1 Child Lunch or Dinner + Jump Park or Hot-Spring Water Park, Valid to Jan 31](https://yumfam.com/buffets/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
+
+- [xiamen beihaiwan hotel weekend buffet](https://yumfam.com/go/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
+
+- [shenzhen apsaras qixing bay new year stay](https://yumfam.com/go/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27
+
+- [Shenzhen Apsaras Qixing Bay from ¥699 (≈$98): Sea-View Room + Breakfast + Dinner + 1-Hour Sailing, 2 Rooms ¥899 — New Year & Spring Festival No Surcharge if Booked by Jan 5](https://yumfam.com/resorts/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27
+
+- [shanghai tuwowo pancoat snow season tickets](https://yumfam.com/go/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
+
+- [Shanghai Tuwowo PANCOAT Snow Season from ¥39 (≈$6): Ice-Snow World + Giant Slides & No-Power Play Park, Family Ticket ¥109, Valid to Feb 28](https://yumfam.com/attractions/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
+
+- [Heyuan Kexia New Year Hot Spring Stay from ¥399 (≈$56): 2 Nights ¥649 Buy-1-Get-1, Unlimited Dinosaur Crystal Hot Spring + Breakfast for 2 Adults & 2 Kids, Jan 1–2 No Surcharge](https://yumfam.com/resorts/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
+
+- [heyuan kexia new year hot spring stay](https://yumfam.com/go/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
+
+- [beijing shougang qunming lake ice park tickets](https://yumfam.com/go/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
+
+- [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
+
 - [taizhou huangting international hotel stay](https://yumfam.com/go/taizhou-huangting-international-hotel-stay/) — 2026-12-26
 
 - [Taizhou Huangting International Hotel from ¥399 (≈$56) per Person: 2 Nights + 2 Buffet Breakfasts + 4 Main Meals, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/taizhou-huangting-international-hotel-stay/) — 2026-12-26
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [hangzhou senbo water park tickets](https://yumfam.com/go/hangzhou-senbo-water-park-tickets/) — 2026-12-25
 
 - [Guangzhou Caloca Space Forest Kids' Park: 1 Adult + 1 Child ¥39.9 (≈$6, was ¥98) — 3,000㎡ Space-Themed Indoor Playground, No Weekend or New Year Surcharge](https://yumfam.com/attractions/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
-
-- [guangzhou caloca space forest kids park tickets](https://yumfam.com/go/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
-
-- [taicang rose manor hotel stay](https://yumfam.com/go/taicang-rose-manor-hotel-stay/) — 2026-12-24
-
-- [Taicang Rose Manor Hotel from ¥508 (≈$72): Garden Room + Breakfast + Swan Castle Dinner for Two + Petting Zoo & Hape Castle](https://yumfam.com/resorts/taicang-rose-manor-hotel-stay/) — 2026-12-24
-
-- [Shanghai Zhujiajiao Altay Snow Village Tickets from ¥29 (≈$4): Swan Lake Entry + Snow Slide, Snow Play & Photo Spots](https://yumfam.com/attractions/shanghai-zhujiajiao-altay-snow-village-tickets/) — 2026-12-24
-
-- [shanghai zhujiajiao altay snow village tickets](https://yumfam.com/go/shanghai-zhujiajiao-altay-snow-village-tickets/) — 2026-12-24
-
-- [Hilton Guangzhou Science City New Year Stay ¥799 (≈$113): Balcony Room + Buffet Breakfast & BBQ-Seafood Dinner for 2 Adults + 2 Kids + Hot Springs](https://yumfam.com/resorts/guangzhou-emerald-hilton-new-year-stay/) — 2026-12-24
-
-- [guangzhou emerald hilton new year stay](https://yumfam.com/go/guangzhou-emerald-hilton-new-year-stay/) — 2026-12-24
-
-- [beijing happy kangaroo sports park tickets](https://yumfam.com/go/beijing-happy-kangaroo-sports-park-tickets/) — 2026-12-24
-
-- [Beijing Happy Kangaroo Sports Park from ¥49 (≈$7): 3,500㎡ Indoor Adventure Park on Longtan Lake — 30+ Activities, All-Day Play](https://yumfam.com/attractions/beijing-happy-kangaroo-sports-park-tickets/) — 2026-12-24
-
-- [beijing grand bay hotel new years eve stay](https://yumfam.com/go/beijing-grand-bay-hotel-new-years-eve-stay/) — 2026-12-24
 

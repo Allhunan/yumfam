@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
+
+- [Shanghai Tuwowo PANCOAT Snow Season from ¥39 (≈$6): Ice-Snow World + Giant Slides & No-Power Play Park, Family Ticket ¥109, Valid to Feb 28](https://yumfam.com/attractions/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
+
 - [Guangzhou Forest Sea Forest Park from ¥128 (≈$18): Rides, Animal Valley, Lake Boats and 34 Hot-Spring Pools, New Year No Surcharge](https://yumfam.com/attractions/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
 
 - [Hangzhou Rabbit Mountain Heyao Tea Experience ¥168 (≈$24) for 1 Adult + 1 Child: Pick Tea Flowers, Write a Fu Character, Fly a Kongming Lantern](https://yumfam.com/attractions/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26

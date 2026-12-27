@@ -24,6 +24,16 @@ Two more tiers run on the same base: **¥799** swaps the pick-3 for a winter pac
 
 ## What guests say
 
+**4.6/5 from 1,178 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/81763497.html) (listed there as Hyatt Place Beijing Shiyuan, Building 1, No. 12 Yankang Road, Yanqing — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A weekday stay — few people, quiet, a great experience. The hotel even upgraded us to a family room for free; the kids were delighted…"
+>
+> — Ctrip guest "M12202****", 19 December 2026
+
+> "A weekend relaxing in Yanqing; we chose the Shiyuan Hyatt Place and it beat expectations. Quiet setting, tidy spacious rooms, good bedding…"
+>
+> — Ctrip guest "M620790****", 19 December 2026
+
 8 merchant reviews on the booking platform.
 
 > "The room was huge with a balcony — they gave us an extra-large bed because we had a kid with us. The hotel surroundings are lovely, the hot spring was quiet in the morning, and the kids loved the Qibabu park. After check-out we walked through the Expo Park's Botanical Pavilion and even spotted some baby animals. Very satisfied." — guest review, Oct 2026

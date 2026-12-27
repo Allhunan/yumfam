@@ -11,6 +11,9 @@ description: "Qingdao Silver Beach Wyndham Supreme Hotel from ¥549 (≈$76, was
 cover:
   image: "https://img.xialv.com/uploads/2024/10/25/item_pic1729822408223125.jpeg?imageView2/1/w/1050/h/588"
   alt: "Qingdao Silver Beach Wyndham Supreme Hotel — sea-view hotel by Silver Beach"
+hotel_rating: 4.4
+hotel_rating_count: 3951
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a 40㎡ sea-view room + breakfast for two + dinner buffet or Chinese set for two — ¥549** (≈$76, was ¥1,298, about 58% off) · Valid Oct 20, 2026 – Mar 31, 2027 · New Year's Eve, New Year & Spring Festival — no top-up · Book by 18:00 on the day · Unbooked vouchers are refundable
@@ -29,6 +32,16 @@ The **¥549 package** covers 1 night in a 40㎡ sea-view king or twin room, a bu
 ---
 
 ## What guests say
+
+**4.4/5 from 3,951 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/429108.html) (listed there as Qingdao Silver Beach Wyndham Supreme Hotel, 178 Yinshatan Road, Huangdao — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay was a great experience — special praise for staff member Sophia Xiaoxue, warm and patient, quick to respond to every request…"
+>
+> — Ctrip guest "M490310****", 13 December 2026
+
+> "A very good room — not just big, the sea view faces the sunrise head-on; you can watch it from the balcony. Downstairs, the back garden leads to…"
+>
+> — Ctrip guest "Youjin", 12 December 2026
 
 12 merchant reviews on the booking platform.
 

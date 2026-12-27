@@ -10,6 +10,9 @@ description: "Shanghai Yaoxue Crowne Plaza from ¥999 (≈$138, was ¥2,098) —
 cover:
   image: "https://img.xialv.com/uploads/2025/05/16/item_pic_origin1747375678330512.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shanghai Yaoxue Crowne Plaza — official hotel of Yaoxue Ice & Snow World"
+hotel_rating: 4.7
+hotel_rating_count: 5564
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night + breakfast for two + snow-play tickets for 2 adults + 1 child + lunch buffet for 2 adults + 1 child — ¥999** (≈$138, was ¥2,098, about 52% off) · Snow-play tier valid Nov 7, 2026 – Feb 28, 2027 · Book by 23:59 the day before · Unbooked vouchers are refundable
@@ -30,6 +33,16 @@ Lingang is a full family weekend on its own: Shanghai Haichang Ocean Park, the S
 ---
 
 ## What guests say
+
+**4.7/5 from 5,564 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121198627.html) (listed there as Crowne Plaza Shanghai Snow World, No. 2, Lane 2088 Hucheng Ring Road, Nanhui New Town, Pudong — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Highly recommend the interstellar space theme room; the outdoor hot spring was a brand-new experience! In the theme room the bed lets you see the sky — the kids were very…"
+>
+> — Ctrip guest "M446930****", 12 December 2026
+
+> "We had a group-buy voucher about to expire, so we came to use it: two days of snow-play tickets for two adults and one child, and the little one had a great time…"
+>
+> — Ctrip guest "Wuyue Ai Chi Yu de Mao", 21 December 2026
 
 6 merchant reviews on the booking platform.
 

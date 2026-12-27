@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Heyuan Kexia New Year Hot Spring Stay from ¥399 (≈$56): 2 Nights ¥649 Buy-1-Get-1, Unlimited Dinosaur Crystal Hot Spring + Breakfast for 2 Adults & 2 Kids, Jan 1–2 No Surcharge](https://yumfam.com/resorts/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
+
+- [Shenzhen Apsaras Qixing Bay from ¥699 (≈$98): Sea-View Room + Breakfast + Dinner + 1-Hour Sailing, 2 Rooms ¥899 — New Year & Spring Festival No Surcharge if Booked by Jan 5](https://yumfam.com/resorts/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27
+
 - [Huzhou Yinju Yuanxiang Manor from ¥299 (≈$42): 1 Night + Breakfast for Two, Ski Tiers with 2 Xiaopu Ski Tickets from ¥459, No Weekend or New Year Surcharge](https://yumfam.com/resorts/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
 
 - [Longyan Guanzhai Baixiang Resort from ¥399 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids at the Foot of 5A Guanzhai Mountain, 2 Nights ¥699](https://yumfam.com/resorts/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26

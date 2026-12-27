@@ -10,6 +10,9 @@ description: "Beijing Hyatt Place Shiyuan from ¥699 (≈$96, was ¥1,938) — 1
 cover:
   image: "https://img.xialv.com/uploads/2026/11/11/item_pic1794376557856667.jpeg?imageView2/1/w/1050/h/588"
   alt: "Beijing Hyatt Place Shiyuan — garden hotel beside the Beijing Expo Park"
+hotel_rating: 4.6
+hotel_rating_count: 1178
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night with breakfast + any 3 of 6 activities — ¥699** (≈$96, was ¥1,938, about 64% off) · Valid Nov 13, 2026 – Mar 30, 2027 · No weekend top-up · Book by 23:59 the day before · Unbooked vouchers are refundable
@@ -30,6 +33,16 @@ Two more tiers run on the same base: **¥799** swaps the pick-3 for a winter pac
 ---
 
 ## What guests say
+
+**4.6/5 from 1,178 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/81763497.html) (listed there as Hyatt Place Beijing Shiyuan, Building 1, No. 12 Yankang Road, Yanqing — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A weekday stay — few people, quiet, a great experience. The hotel even upgraded us to a family room for free; the kids were delighted…"
+>
+> — Ctrip guest "M12202****", 19 December 2026
+
+> "A weekend relaxing in Yanqing; we chose the Shiyuan Hyatt Place and it beat expectations. Quiet setting, tidy spacious rooms, good bedding…"
+>
+> — Ctrip guest "M620790****", 19 December 2026
 
 8 merchant reviews on the booking platform.
 

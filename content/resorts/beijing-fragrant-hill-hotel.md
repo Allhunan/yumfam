@@ -11,6 +11,9 @@ description: "Beijing Fragrant Hill Hotel from ¥488 (≈$69, was ¥1,146): a Do
 cover:
   image: "https://img.xialv.com/uploads/2026/11/24/item_pic1795489610523859.jpeg?imageView2/1/w/1050/h/588"
   alt: "Beijing Fragrant Hill Hotel — white walls and grey tiles in the garden"
+hotel_rating: 4.4
+hotel_rating_count: 2036
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night from ¥488** (≈$69, was ¥1,146) · Breakfast for 2 adults + 1 child under 1.4 m · ¥50 restaurant voucher · Free Xiangshan Park entry during your stay · Valid Nov 26, 2026 – Mar 31, 2027 · Any day of the week · Book by 18:00 on the day of use · Refundable if unbooked · Not usable Feb 5, 2027
@@ -29,6 +32,16 @@ Staying inside Xiangshan Park itself: Fragrant Hill Hotel was designed by **I. M
 ---
 
 ## What guests say
+
+**4.4/5 from 2,036 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/454164.html) (listed there as Beijing Fragrant Hill Hotel, inside Xiangshan Park, Haidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Fragrant Hill Hotel has an elegant setting, right inside the park, very convenient. The front desk upgraded us to a renovated room type; the facilities were new…"
+>
+> — Ctrip guest "Liuxing Baoyu mqj", 14 December 2026
+
+> "We stayed during the Fragrant Hill red-leaf festival: a ten-plus-minute walk from the Xijiao line, with a dedicated channel — show your room booking and you are in…"
+>
+> — Ctrip guest "coco", 3 November 2026
 
 **28 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

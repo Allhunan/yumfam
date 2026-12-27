@@ -22,6 +22,16 @@ The **¥549 package** covers 1 night in a 40㎡ sea-view king or twin room, a bu
 
 ## What guests say
 
+**4.4/5 from 3,951 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/429108.html) (listed there as Qingdao Silver Beach Wyndham Supreme Hotel, 178 Yinshatan Road, Huangdao — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay was a great experience — special praise for staff member Sophia Xiaoxue, warm and patient, quick to respond to every request…"
+>
+> — Ctrip guest "M490310****", 13 December 2026
+
+> "A very good room — not just big, the sea view faces the sunrise head-on; you can watch it from the balcony. Downstairs, the back garden leads to…"
+>
+> — Ctrip guest "Youjin", 12 December 2026
+
 12 merchant reviews on the booking platform.
 
 > "The room was spacious and bright, clean and tidy, and the simple meal was pretty good. Overall a good experience." — guest review, May 2025

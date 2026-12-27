@@ -24,6 +24,16 @@ Lingang is a full family weekend on its own: Shanghai Haichang Ocean Park, the S
 
 ## What guests say
 
+**4.7/5 from 5,564 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121198627.html) (listed there as Crowne Plaza Shanghai Snow World, No. 2, Lane 2088 Hucheng Ring Road, Nanhui New Town, Pudong — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Highly recommend the interstellar space theme room; the outdoor hot spring was a brand-new experience! In the theme room the bed lets you see the sky — the kids were very…"
+>
+> — Ctrip guest "M446930****", 12 December 2026
+
+> "We had a group-buy voucher about to expire, so we came to use it: two days of snow-play tickets for two adults and one child, and the little one had a great time…"
+>
+> — Ctrip guest "Wuyue Ai Chi Yu de Mao", 21 December 2026
+
 6 merchant reviews on the booking platform.
 
 > "Great fun in the snow — just a shame we ran out of time before we could try skiing. We'll have to leave that for next time. Breakfast and lunch were both rich and varied, thank you." — guest review, Feb 2026

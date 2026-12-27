@@ -22,6 +22,16 @@ Staying inside Xiangshan Park itself: Fragrant Hill Hotel was designed by **I. M
 
 ## What guests say
 
+**4.4/5 from 2,036 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-27 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/454164.html) (listed there as Beijing Fragrant Hill Hotel, inside Xiangshan Park, Haidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Fragrant Hill Hotel has an elegant setting, right inside the park, very convenient. The front desk upgraded us to a renovated room type; the facilities were new…"
+>
+> — Ctrip guest "Liuxing Baoyu mqj", 14 December 2026
+
+> "We stayed during the Fragrant Hill red-leaf festival: a ten-plus-minute walk from the Xijiao line, with a dedicated channel — show your room booking and you are in…"
+>
+> — Ctrip guest "coco", 3 November 2026
+
 **28 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Apart from the wait at check-in and the slightly dated room fittings, everything was good — you can climb Fragrant Hill first thing in the morning, and two days is enough to cover the mountain and the Botanical Garden."

@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Beihaiwan Hotel Weekend Buffet from ¥118 (≈$17): 1 Adult + 1 Child Lunch or Dinner + Jump Park or Hot-Spring Water Park, Valid to Jan 31](https://yumfam.com/buffets/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
+
 - [Guangzhou Huihua DoubleTree Buffet Dinner from ¥188 (≈$26): 1 Adult + 1 Child, Hotpot, Oysters & Free-Flow Wine — New Year and Spring Festival Included](https://yumfam.com/buffets/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23
 
 - [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
