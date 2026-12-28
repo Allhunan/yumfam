@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Anji Jinle Radisson Ski Stay from ¥799 (≈$113): 1 Night + Breakfast + 2-Person 3-Day Yunshang Grassland Ski Passes + Hot Bath](https://yumfam.com/resorts/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
+
+- [Guangzhou Zengcheng Poly Junluxe from ¥499 (≈$70): Garden Room + Buffet Breakfast & Dinner for 2 Adults + 2 Kids — New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
+
+- [Rizhao Kaiyuan Senbo Snow Island from ¥718 (≈$101): Sea-View Room + Breakfast + Snow Park & Fantasy Island Tickets — 2 Nights ¥798](https://yumfam.com/resorts/rizhao-kaiyuan-senbo-snow-island-stay/) — 2026-12-28
+
+- [Xiamen Riyuegu Hot Spring from ¥139 (≈$20): 1 Adult + 1 Child, Double ¥259, with Beef Hotpot ¥388 — Weekends & New Year Included](https://yumfam.com/resorts/xiamen-riyuegu-hot-spring-new-year-tickets/) — 2026-12-28
+
 - [Heyuan Kexia New Year Hot Spring Stay from ¥399 (≈$56): 2 Nights ¥649 Buy-1-Get-1, Unlimited Dinosaur Crystal Hot Spring + Breakfast for 2 Adults & 2 Kids, Jan 1–2 No Surcharge](https://yumfam.com/resorts/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
 
 - [Shenzhen Apsaras Qixing Bay from ¥699 (≈$98): Sea-View Room + Breakfast + Dinner + 1-Hour Sailing, 2 Rooms ¥899 — New Year & Spring Festival No Surcharge if Booked by Jan 5](https://yumfam.com/resorts/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27

@@ -11,6 +11,9 @@ description: "Hangzhou Ludi Ancient Hot Spring Huanglong Resort Double-11 deal f
 cover:
   image: "https://img.xialv.com/uploads/2026/10/22/item_pic1792661697196587.jpeg?imageView2/1/w/1050/h/588"
   alt: "Hangzhou Ludi Hot Spring Huanglong Resort"
+hotel_rating: 4.4
+hotel_rating_count: 19
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: ¥599** (≈$83, was ¥2006 — 70% off) for 1 night · ⏰ Valid October 24, 2026 – February 28, 2027 · Fridays and Saturdays at no surcharge · Refundable if unbooked
@@ -29,6 +32,16 @@ A thousand-year-old spring in Hangzhou's western mountains: the **¥599** tier b
 ---
 
 ## What guests say
+
+**4.4/5 from 19 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/135527558.html) (listed there as Hangzhou Ludi Hot Spring Huanglong Resort Hotel, 68 Yejia, Tuankou Village, Tuankou Town, Lin'an — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Breakfast was delicious. The yogurt was silky — clearly a premium touch. Everything else was tasty too, the hotel environment even better, and after the hot spring soak, very…"
+>
+> — Ctrip guest "M38425****", 12 December 2026
+
+> "1. The room is spacious with new fittings, Kohler bathroom ware and a smart toilet. The mattress is comfortable, and the slippers and hot-spring robe both…"
+>
+> — Ctrip guest "M18371****", 22 November 2026
 
 No guest reviews on the booking platform yet — this is a new Double-11 listing for the resort. What's verifiable before you go: the Ludi springs are a long-established ancient-spring site in Lin'an's Chuankou valley, the unlimited-springs access covers two guests on every tier, weekends genuinely carry no surcharge, and every tier is refundable until you book it — so a speculative winter-weekend purchase carries no sunk-cost risk if plans change.
 

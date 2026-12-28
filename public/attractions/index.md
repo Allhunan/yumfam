@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Xiamen Yujian Minnan New Year's Eve from ¥78 (≈$11): 1 Adult + 1 Child, 3 Party Zones Open Till 1am — New Year Jan 1–3 from ¥128](https://yumfam.com/attractions/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
+
 - [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
 
 - [Shanghai Tuwowo PANCOAT Snow Season from ¥39 (≈$6): Ice-Snow World + Giant Slides & No-Power Play Park, Family Ticket ¥109, Valid to Feb 28](https://yumfam.com/attractions/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
@@ -31,8 +33,6 @@
 
 - [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
 
-- [Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)](https://yumfam.com/attractions/shanghai-fisherman-and-goldfish-childrens-play/) — 2026-12-16
-
 - [Beijing Longtan West Lake Ice Rink ¥49.9 (≈$7, was ¥169): Unlimited Ice-Chair Play All Day](https://yumfam.com/attractions/beijing-longtan-west-lake-ice-rink/) — 2026-12-15
 
 - [Hangzhou Fengzhigu Ski Super Ticket ¥148 (≈$21, was ¥388): Unlimited Skiing + Snow Play + Grassland Rides](https://yumfam.com/attractions/hangzhou-fengzhigu-ski-super-ticket/) — 2026-12-15
@@ -58,8 +58,6 @@
 - [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
 
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
-
-- [Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre](https://yumfam.com/attractions/shanghai-jingle-bells-christmas-concert/) — 2026-12-01
 
 - [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
 

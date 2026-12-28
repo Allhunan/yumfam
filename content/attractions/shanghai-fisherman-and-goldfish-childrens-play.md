@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Dec 27: Pushkin's The Fisherman and the Goldfish, Interactive Kids' Play from ¥198 (≈$28)"
 date: 2026-12-16
-draft: false
+draft: true
 location: "Hertz Planet Xintiandi Theatre, Huangpu, Shanghai"
 price: "from ¥198 (≈$28)"
 was_price: "¥268"

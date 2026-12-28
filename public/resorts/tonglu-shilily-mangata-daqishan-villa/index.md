@@ -24,6 +24,16 @@ All packages include a ¥50 (≈$7) dining voucher, welcome fruit, first-round m
 
 ## What guests say
 
+**4.7/5 from 2,077 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/96646879.html) (listed there as Tonglu Shilily Mangata Daqishan Villa Resort, 828 Daqishan Road — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "We'd booked to stay here in advance; the location is excellent, about 3 km from Daqishan, very convenient. Tonglu is small, so driving around is easy…"
+>
+> — Ctrip guest "breatedlan", 22 November 2026
+
+> "The hotel has a rare room type, the 'courtyard twin room' — actually a one-gate, two-household courtyard with two buildings inside…"
+>
+> — Ctrip guest "卡卢特勒莉蒂亚", 14 November 2026
+
 **5 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Clean and tidy hotel, beautiful setting, fresh air, and the staff were super nice."

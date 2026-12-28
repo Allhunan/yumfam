@@ -11,6 +11,9 @@ description: "Tonglu Shilily Mangata Daqishan Villa from ¥699 (≈$98, was ¥1,
 cover:
   image: "https://img.xialv.com/uploads/2026/11/10/item_pic1794296419998441.jpeg?imageView2/1/w/1050/h/588"
   alt: "Tonglu Shilily Mangata Daqishan Villa — Jiangnan-style villa resort by the Fuchun River"
+hotel_rating: 4.7
+hotel_rating_count: 2077
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: duplex family room or suite, 1 night + breakfast — ¥699** (≈$98, was ¥1,099) · 2 nights, superior twin room + breakfast — ¥799 (≈$113, was ¥1,099) · Valid Nov 12, 2026 – Mar 30, 2027 · Blackout Feb 6–12, 2027 · Check-in 15:00, check-out 12:00 · Book by 17:00 the day before · Refundable if unbooked
@@ -31,6 +34,16 @@ All packages include a ¥50 (≈$7) dining voucher, welcome fruit, first-round m
 ---
 
 ## What guests say
+
+**4.7/5 from 2,077 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/96646879.html) (listed there as Tonglu Shilily Mangata Daqishan Villa Resort, 828 Daqishan Road — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "We'd booked to stay here in advance; the location is excellent, about 3 km from Daqishan, very convenient. Tonglu is small, so driving around is easy…"
+>
+> — Ctrip guest "breatedlan", 22 November 2026
+
+> "The hotel has a rare room type, the 'courtyard twin room' — actually a one-gate, two-household courtyard with two buildings inside…"
+>
+> — Ctrip guest "卡卢特勒莉蒂亚", 14 November 2026
 
 **5 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 

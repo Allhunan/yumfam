@@ -10,6 +10,9 @@ description: "Jiaxing Meihuazhou (梅花洲) scenic-area stay: 2 nights from ¥4
 cover:
   image: "https://img.xialv.com/uploads/2026/09/16/item_pic1789550117560177.jpeg?imageView2/1/w/1050/h/588"
   alt: "Jiaxing Meihuazhou scenic town stay"
+hotel_rating: 4.4
+hotel_rating_count: 116
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2 nights, comfort room + breakfast for 2 adults + 1 child (under 1.4 m) — ¥469 (≈$66)** (was ¥996) · 1 night, same room + breakfast + DIY tie-dye + 2 drinks — ¥336 (≈$47, was ¥538) · ⏰ valid through Feb 28, 2027 · Weekends at no surcharge · Book at least 3 days ahead (by 20:00) · Unreserved vouchers refundable
@@ -25,6 +28,16 @@ The stay includes daily breakfast for 2 adults + 1 child (under 1.4 m), unlimite
 - 1 night, comfort room + breakfast for 2 adults + 1 child + unlimited scenic entry + DIY tie-dye + 2 drinks — **¥336** (≈$47, was ¥538)
 
 ## What guests say
+
+**4.4/5 from 116 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/2099130.html) (listed there as Jiaxing Meihuazhou Scenic Area Resort Hotel, 10 Sanxing Road, Fengqiao Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A treasure of a hotel hidden inside the Meihuazhou scenic area — open the window to ancient-style scenery, the thousand-year ginkgo is stunning at a glance. Rustic and quiet outside, the room…"
+>
+> — Ctrip guest "Anonymous guest", 2 December 2026
+
+> "We went on a weekday to dodge the weekend crowds; the hotel is right in the scenic area. Because of construction they upgraded our room — it was superb, and the scenic area's two trees…"
+>
+> — Ctrip guest "蓝绿色海洋", 1 December 2026
 
 **5 merchant reviews** on the booking platform. Representative guest review (translated from Chinese):
 

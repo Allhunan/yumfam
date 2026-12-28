@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Yujian Minnan New Year's Eve from ¥78 (≈$11): 1 Adult + 1 Child, 3 Party Zones Open Till 1am — New Year Jan 1–3 from ¥128](https://yumfam.com/attractions/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
+
+- [xiamen yujian minnan new year eve tickets](https://yumfam.com/go/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
+
+- [xiamen riyuegu hot spring new year tickets](https://yumfam.com/go/xiamen-riyuegu-hot-spring-new-year-tickets/) — 2026-12-28
+
+- [Xiamen Riyuegu Hot Spring from ¥139 (≈$20): 1 Adult + 1 Child, Double ¥259, with Beef Hotpot ¥388 — Weekends & New Year Included](https://yumfam.com/resorts/xiamen-riyuegu-hot-spring-new-year-tickets/) — 2026-12-28
+
+- [rizhao kaiyuan senbo snow island stay](https://yumfam.com/go/rizhao-kaiyuan-senbo-snow-island-stay/) — 2026-12-28
+
+- [Rizhao Kaiyuan Senbo Snow Island from ¥718 (≈$101): Sea-View Room + Breakfast + Snow Park & Fantasy Island Tickets — 2 Nights ¥798](https://yumfam.com/resorts/rizhao-kaiyuan-senbo-snow-island-stay/) — 2026-12-28
+
+- [guangzhou zengcheng poly junluxe new year stay](https://yumfam.com/go/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
+
+- [Guangzhou Zengcheng Poly Junluxe from ¥499 (≈$70): Garden Room + Buffet Breakfast & Dinner for 2 Adults + 2 Kids — New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
+
+- [anji jinle radisson yunshang ski stay](https://yumfam.com/go/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
+
+- [Anji Jinle Radisson Ski Stay from ¥799 (≈$113): 1 Night + Breakfast + 2-Person 3-Day Yunshang Grassland Ski Passes + Hot Bath](https://yumfam.com/resorts/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
+
 - [Xiamen Beihaiwan Hotel Weekend Buffet from ¥118 (≈$17): 1 Adult + 1 Child Lunch or Dinner + Jump Park or Hot-Spring Water Park, Valid to Jan 31](https://yumfam.com/buffets/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
 
 - [xiamen beihaiwan hotel weekend buffet](https://yumfam.com/go/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [hangzhou rabbit mountain heyao tea experience](https://yumfam.com/go/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26
 
 - [guangzhou forest sea forest park tickets](https://yumfam.com/go/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
-
-- [Guangzhou Forest Sea Forest Park from ¥128 (≈$18): Rides, Animal Valley, Lake Boats and 34 Hot-Spring Pools, New Year No Surcharge](https://yumfam.com/attractions/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
-
-- [nantong links hot spring resort stay](https://yumfam.com/go/nantong-links-hot-spring-resort-stay/) — 2026-12-25
-
-- [Nantong Links Hot Spring Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + 2 Days of Hot-Spring Bathing, No Weekend or New Year Surcharge](https://yumfam.com/resorts/nantong-links-hot-spring-resort-stay/) — 2026-12-25
-
-- [hefei shilili shannan fishing resort stay](https://yumfam.com/go/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
-
-- [Hefei Shilili Shannan Fishing Resort from ¥399 (≈$56): Wooden Cabin Villa + Breakfast for Two + Hot Spring + Sound-Bowl Concert, No New Year Surcharge](https://yumfam.com/resorts/hefei-shilili-shannan-fishing-resort-stay/) — 2026-12-25
-
-- [Hefei Juxing Liangyi 1953 Hot-Spring Stay from ¥499 (≈$70): Bamboo-Forest Room + Breakfast for Two + Hot Spring + Intangible-Heritage Craft, No Surcharge at All](https://yumfam.com/resorts/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
-
-- [hefei juxing liangyi 1953 hot spring stay](https://yumfam.com/go/hefei-juxing-liangyi-1953-hot-spring-stay/) — 2026-12-25
-
-- [Hangzhou Senbo Water Park Tickets: Kids ¥12.26 (≈$2, was ¥138) and Adults ¥122.6 (≈$17) — 9,200㎡ Indoor Heated Water Park, Dec 26 – Jan 31](https://yumfam.com/attractions/hangzhou-senbo-water-park-tickets/) — 2026-12-25
-
-- [hangzhou senbo water park tickets](https://yumfam.com/go/hangzhou-senbo-water-park-tickets/) — 2026-12-25
-
-- [Guangzhou Caloca Space Forest Kids' Park: 1 Adult + 1 Child ¥39.9 (≈$6, was ¥98) — 3,000㎡ Space-Themed Indoor Playground, No Weekend or New Year Surcharge](https://yumfam.com/attractions/guangzhou-caloca-space-forest-kids-park-tickets/) — 2026-12-25
 

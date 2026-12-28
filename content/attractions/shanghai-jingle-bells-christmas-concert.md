@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Jingle Bells Christmas Concert — Dec 27 Only, from ¥99 (≈$14) at the Lyceum Theatre"
 date: 2026-12-01
-draft: false
+draft: true
 location: "Lyceum Theatre (Lanxin Grand Theatre), 57 Maoming South Road, Huangpu, Shanghai"
 price: "¥99 (≈$14)"
 was_price: "¥180"

@@ -19,6 +19,16 @@ The stay includes daily breakfast for 2 adults + 1 child (under 1.4 m), unlimite
 
 ## What guests say
 
+**4.4/5 from 116 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/2099130.html) (listed there as Jiaxing Meihuazhou Scenic Area Resort Hotel, 10 Sanxing Road, Fengqiao Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A treasure of a hotel hidden inside the Meihuazhou scenic area — open the window to ancient-style scenery, the thousand-year ginkgo is stunning at a glance. Rustic and quiet outside, the room…"
+>
+> — Ctrip guest "Anonymous guest", 2 December 2026
+
+> "We went on a weekday to dodge the weekend crowds; the hotel is right in the scenic area. Because of construction they upgraded our room — it was superb, and the scenic area's two trees…"
+>
+> — Ctrip guest "蓝绿色海洋", 1 December 2026
+
 **5 merchant reviews** on the booking platform. Representative guest review (translated from Chinese):
 
 > "A very quiet setting. A shuttle cart runs from the scenic-area gate to the hotel door, which is convenient. The staff were all friendly, and the boatman on the rowing boat was lovely. A good place for a relaxing break."

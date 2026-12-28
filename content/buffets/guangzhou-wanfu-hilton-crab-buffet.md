@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Wanfu Hilton Crab Buffet from ¥168 (≈$23): 100+ Dishes, Hairy Crab & a Kids' Cooking Class"
 date: 2026-11-23
-draft: false
+draft: true
 location: "Baiyun, Guangzhou — near Guangzhou Children's Activity Center"
 price: "from ¥168 (≈$23)"
 was_price: "¥299"

@@ -21,6 +21,16 @@ Banyan Tree group's Yueliu brand built its retreat inside **Luchun, a thousand-y
 
 ## What guests say
 
+**4.8/5 from 1,228 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-28 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/82539359.html) (listed there as Huzhou Lucun Yueliu Hotel (Garrya Huzhou Lucun), 666 Changlu Road, Balidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Our 30th hotel with the kids — free upgrade to a Qianyang family room, better view on the 3rd floor; no desk, only…"
+>
+> — Ctrip guest "Shelly-Wu", 4 October 2026
+
+> "Even in the winter off-season the front desk responded very promptly; very happy with this stay! If the hotel had told us in advance about the second…"
+>
+> — Ctrip guest "jenny yang杨悦健", 27 December 2026
+
 **3 historical merchant reviews** on the booking platform, with just 1 written review — the package only recently listed:
 
 > "Good service, tasty breakfast, things for kids to do, a clean pool with a lifeguard — though it's on the small side. There's a free little train, a kids' playground, rice fields all around, and the hotel's architecture is unique."
