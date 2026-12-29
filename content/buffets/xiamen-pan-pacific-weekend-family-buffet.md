@@ -1,7 +1,7 @@
 ---
 title: "Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner"
 date: 2026-12-14
-draft: false
+draft: true
 location: "Pan Pacific Xiamen, Caesar's restaurant (3F), Xiamen, Fujian"
 price: "from ¥121.2 (≈$17)"
 was_price: "¥240"

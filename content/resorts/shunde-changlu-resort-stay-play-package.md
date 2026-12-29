@@ -1,7 +1,7 @@
 ---
 title: "Shunde Changlu Resort ¥438 (≈$62, was ¥1,000): 1 Night + Oceanarium, Zoo, Water World & ¥200 Play Credit for 2 Adults + 1 Child"
 date: 2026-12-13
-draft: false
+draft: true
 location: "Changlu Resort, 8 Jianshe East Road, Sanzhou, Lunjiao, Shunde, Foshan, Guangdong"
 price: "¥438 (≈$62)"
 was_price: "¥1,000"

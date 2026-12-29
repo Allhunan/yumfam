@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play"
 date: 2026-12-10
-draft: false
+draft: true
 location: "Baixiang Wutong Hotel, 2496 Huandao East Road, Huli District, Xiamen (Wuyuan Bay, private beach)"
 price: "from ¥168 (≈$23)"
 was_price: "¥216"
