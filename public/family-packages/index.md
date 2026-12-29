@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Changshu Guli Hongdou Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + Thrill-Pass Tickets & Pet Island — New Year Dates Open](https://yumfam.com/family-packages/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
+
 - [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
 
 - [Yesanpo Rongyi Fairytale Hotel Ski Stay ¥409 (≈$58, was ¥1,435): Themed Room + 2 Ski Passes with Gear](https://yumfam.com/family-packages/yesanpo-rongyi-fairytale-ski-family-stay/) — 2026-12-17

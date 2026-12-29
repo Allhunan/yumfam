@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Changzhou Hotel 2 Nights ¥888 (≈$125): 40–44㎡ Deluxe Room, Heated Pool & Gym — No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
+
+- [Guangzhou Dongfang Havana Hotel from ¥209 (≈$29): 1 Night + Wellness Soaking Pools for 2 Adults + 1 Child — New Year Tier ¥248](https://yumfam.com/resorts/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
+
 - [Anji Jinle Radisson Ski Stay from ¥799 (≈$113): 1 Night + Breakfast + 2-Person 3-Day Yunshang Grassland Ski Passes + Hot Bath](https://yumfam.com/resorts/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
 
 - [Guangzhou Zengcheng Poly Junluxe from ¥499 (≈$70): Garden Room + Buffet Breakfast & Dinner for 2 Adults + 2 Kids — New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28

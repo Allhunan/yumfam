@@ -11,6 +11,9 @@ description: "Jiaxing Kaiyuan Senbo from ¥799 (≈$111, was ¥1,298): 1 night i
 cover:
   image: "https://img.xialv.com/uploads/2026/11/13/item_pic_origin1794556507079371.jpeg?imageView2/1/w/1050/h/588"
   alt: "Jiaxing Kaiyuan Senbo Resort — hot-spring pools and resort gardens"
+hotel_rating: 4.7
+hotel_rating_count: 8453
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: deluxe room for 1 night + breakfast for 2 + 2 tickets to the Xihe Hot Spring or Fantasy Island — ¥799** (≈$111, was ¥1,298) · Valid Nov 14, 2026 – Mar 31, 2027 · Book by 23:59 the day before · Refundable if unbooked
@@ -38,6 +41,17 @@ The resort has 439 rooms across a hotel, cabins and a hot-spring wing, with shut
 ---
 
 ## What guests say
+
+**4.7/5 from 8,453 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-29 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/117999095.html). This is the same hotel at 1677 Ganpu Avenue, Ganpu Town, Haiyan, Jiaxing; excerpts are translated from Chinese, taken as shown, good or bad.
+
+> "Overall a good stay — the park is big and fun to wander, facilities are complete, and our butler Pudding was warm and helpful."
+
+> — Ctrip guest "小蘑菇头J", 12 December 2026
+
+> "Service and environment were both good, the butler was great, breakfast had plenty of choice, and picking oranges was fun."
+
+> — Ctrip guest "1865062****", 22 November 2026
+
 
 **74 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

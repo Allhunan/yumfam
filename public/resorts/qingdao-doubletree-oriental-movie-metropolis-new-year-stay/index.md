@@ -15,6 +15,17 @@
 
 ## What guests say
 
+**4.6/5 from 1,393 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-29 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/16126995.html). This is the same hotel at 788 Xinghaiwan Road, Huangdao District, Qingdao; excerpts are translated from Chinese, taken as shown, good or bad.
+
+> "The front-desk staff were lovely and breakfast was delicious. You can see the sea from the hotel — beautiful scenery."
+
+> — Ctrip guest "M524188****", 15 December 2026
+
+> "Hilton is my only choice for trips! The hotel is on Xingguang Island, very quiet around it, and we were upgraded to an executive sea-view room."
+
+> — Ctrip guest "babeLin霖", 7 October 2026
+
+
 The hotel has 18 merchant reviews on the booking platform. A returning guest praises the details — valet parking, the homemade cookie at check-in, an easy-to-redeem park ticket and a dinner buffet with steak, foie gras and unlimited salmon they called outstanding value; another simply said "very good, very satisfied — the hotel service is thoughtful."
 
 ---

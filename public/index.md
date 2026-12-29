@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Xiamen Lianxianglou Cantonese Dim Sum from ¥139 (≈$20): Wine-Paired Dim Sum Set, or Traditional Dim Sum for Four ¥298 — New Year Included](https://yumfam.com/buffets/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
+
+- [xiamen lianxianglou cantonese dim sum](https://yumfam.com/go/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
+
+- [Guangzhou Wanfu Hilton Hotpot Buffet from ¥168 (≈$24): 1 Adult + 1 Child Lunch, 2+2 Family Lunch ¥299, Wagyu Dinner from ¥243 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
+
+- [guangzhou wanfu hilton hotpot buffet 2027](https://yumfam.com/go/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
+
+- [guangzhou dongfang havana new year stay](https://yumfam.com/go/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
+
+- [Guangzhou Dongfang Havana Hotel from ¥209 (≈$29): 1 Night + Wellness Soaking Pools for 2 Adults + 1 Child — New Year Tier ¥248](https://yumfam.com/resorts/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
+
+- [changzhou hotel two night new year stay](https://yumfam.com/go/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
+
+- [Changzhou Hotel 2 Nights ¥888 (≈$125): 40–44㎡ Deluxe Room, Heated Pool & Gym — No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
+
+- [Changshu Guli Hongdou Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + Thrill-Pass Tickets & Pet Island — New Year Dates Open](https://yumfam.com/family-packages/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
+
+- [changshu guli hongdou resort family stay](https://yumfam.com/go/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
+
 - [Xiamen Yujian Minnan New Year's Eve from ¥78 (≈$11): 1 Adult + 1 Child, 3 Party Zones Open Till 1am — New Year Jan 1–3 from ¥128](https://yumfam.com/attractions/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
 
 - [xiamen yujian minnan new year eve tickets](https://yumfam.com/go/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [beijing shougang qunming lake ice park tickets](https://yumfam.com/go/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
 
 - [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
-
-- [taizhou huangting international hotel stay](https://yumfam.com/go/taizhou-huangting-international-hotel-stay/) — 2026-12-26
-
-- [Taizhou Huangting International Hotel from ¥399 (≈$56) per Person: 2 Nights + 2 Buffet Breakfasts + 4 Main Meals, New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/taizhou-huangting-international-hotel-stay/) — 2026-12-26
-
-- [Rizhao's New Snow Park by the Sea: Senbo Family Stays from ¥374 a Night, Tickets Included](https://yumfam.com/guides/rizhao-senbo-snow-park-family-guide/) — 2026-12-26
-
-- [longyan guanzhai baixiang resort stay](https://yumfam.com/go/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
-
-- [Longyan Guanzhai Baixiang Resort from ¥399 (≈$56): 1 Night + Breakfast for 2 Adults & 2 Kids at the Foot of 5A Guanzhai Mountain, 2 Nights ¥699](https://yumfam.com/resorts/longyan-guanzhai-baixiang-resort-stay/) — 2026-12-26
-
-- [huzhou yinju yuanxiang manor ski stay](https://yumfam.com/go/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
-
-- [Huzhou Yinju Yuanxiang Manor from ¥299 (≈$42): 1 Night + Breakfast for Two, Ski Tiers with 2 Xiaopu Ski Tickets from ¥459, No Weekend or New Year Surcharge](https://yumfam.com/resorts/huzhou-yinju-yuanxiang-manor-ski-stay/) — 2026-12-26
-
-- [Hangzhou Rabbit Mountain Heyao Tea Experience ¥168 (≈$24) for 1 Adult + 1 Child: Pick Tea Flowers, Write a Fu Character, Fly a Kongming Lantern](https://yumfam.com/attractions/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26
-
-- [hangzhou rabbit mountain heyao tea experience](https://yumfam.com/go/hangzhou-rabbit-mountain-heyao-tea-experience/) — 2026-12-26
-
-- [guangzhou forest sea forest park tickets](https://yumfam.com/go/guangzhou-forest-sea-forest-park-tickets/) — 2026-12-26
 

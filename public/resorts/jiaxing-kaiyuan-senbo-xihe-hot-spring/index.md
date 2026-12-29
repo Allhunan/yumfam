@@ -31,6 +31,17 @@ The resort has 439 rooms across a hotel, cabins and a hot-spring wing, with shut
 
 ## What guests say
 
+**4.7/5 from 8,453 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-29 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/117999095.html). This is the same hotel at 1677 Ganpu Avenue, Ganpu Town, Haiyan, Jiaxing; excerpts are translated from Chinese, taken as shown, good or bad.
+
+> "Overall a good stay — the park is big and fun to wander, facilities are complete, and our butler Pudding was warm and helpful."
+
+> — Ctrip guest "小蘑菇头J", 12 December 2026
+
+> "Service and environment were both good, the butler was great, breakfast had plenty of choice, and picking oranges was fun."
+
+> — Ctrip guest "1865062****", 22 November 2026
+
+
 **74 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "The service was great — our butler Qingtian was very attentive. Even though it was hot, the photographer worked hard, and it was a really enjoyable photo-shoot experience."

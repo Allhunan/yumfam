@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Guangzhou Wanfu Hilton Hotpot Buffet from ¥168 (≈$24): 1 Adult + 1 Child Lunch, 2+2 Family Lunch ¥299, Wagyu Dinner from ¥243 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
+
+- [Xiamen Lianxianglou Cantonese Dim Sum from ¥139 (≈$20): Wine-Paired Dim Sum Set, or Traditional Dim Sum for Four ¥298 — New Year Included](https://yumfam.com/buffets/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
+
 - [Xiamen Beihaiwan Hotel Weekend Buffet from ¥118 (≈$17): 1 Adult + 1 Child Lunch or Dinner + Jump Park or Hot-Spring Water Park, Valid to Jan 31](https://yumfam.com/buffets/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
 
 - [Guangzhou Huihua DoubleTree Buffet Dinner from ¥188 (≈$26): 1 Adult + 1 Child, Hotpot, Oysters & Free-Flow Wine — New Year and Spring Festival Included](https://yumfam.com/buffets/guangzhou-huihua-doubletree-buffet-dinner/) — 2026-12-23

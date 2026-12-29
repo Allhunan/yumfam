@@ -10,6 +10,9 @@ description: "Winter stay at Wanda Realm Resort Sanya Haitang Bay: 2 consecutive
 cover:
   image: "https://img.xialv.com/uploads/2023/02/16/item_pic167653295163985.jpeg?imageView2/1/w/1050/h/588"
   alt: "Wanda Realm Resort Sanya Haitang Bay winter stay"
+hotel_rating: 4.3
+hotel_rating_count: 4426
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 2 consecutive nights with daily breakfast for two — from ¥1,212** (≈$170, was ¥1,599) · **Valid Dec 1, 2026–Mar 31, 2027 · date surcharges apply (below)**
@@ -22,15 +25,15 @@ A warm-winter base on Haitang Bay, Sanya's "national coast". The entry tier at *
 
 ## What guests say
 
-This deal listing has no guest reviews on the booking platform yet, so we checked Ctrip, China's largest travel site, where this same hotel carries **4,439 guest reviews**. Source: Ctrip guest reviews, checked 2026-12-18 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/345069.html). The short excerpts below are translated from Chinese; we take the first reviews shown, good or bad.
+**4.3/5 from 4,426 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-29 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/345069.html). This is the same hotel at 18 Haitang North Road, Haitang District, Sanya; excerpts are translated from Chinese, taken as shown, good or bad.
 
-> "Butler Ella's service throughout was excellent — proactively sending useful sightseeing tips and helping with a late check-out. The hotel environment is lovely."
+> "I've stayed here two years in a row. The room facilities are comfortable, and the long desk is friendly for those of us who write every day."
 
-> — Ctrip guest, 6 December 2026
+> — Ctrip guest "舍得", 23 December 2026
 
-> "The outdoor environment is beyond reproach — lawns and pools look so relaxing. But stepping into the room, the gap is big: the facilities are clearly dated."
+> "Checked in on Christmas Eve and it felt especially warm. Comfortable location, not far from the duty-free mall."
 
-> — Ctrip guest "jsyinyi****", 17 December 2026
+> — Ctrip guest "M44208****", 24 December 2026
 
 ---
 ## 📸 Photos

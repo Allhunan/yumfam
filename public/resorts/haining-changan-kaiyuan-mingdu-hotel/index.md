@@ -24,7 +24,17 @@ The setting is the draw. Chang'an is a 1,300-year-old town on the Beijing–Hang
 
 ## What guests say
 
-No guest reviews on the booking platform yet — this is a brand-new hotel (its opening ceremony is November 25, 2026), so treat it as an unreviewed find and confirm the room details with customer service before you pay.
+**4.8/5 from 81 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-29 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/136137376.html). This is the same hotel at 188 Huanzhen East Road, Chang'an Town, Haining; excerpts are translated from Chinese, taken as shown, good or bad.
+
+> "Praise for Xiaonan's service — greeted us warmly at the door with a smile. The hotel's location is also convenient."
+
+> — Ctrip guest "M485906****", 13 December 2026
+
+> "Quite good overall — the opening price is a bargain, the client I booked for was satisfied, big rooms and complete facilities."
+
+> — Ctrip guest "M360350****", 2 December 2026
+
+The booking platform itself still has no reviews for this new hotel, so the Ctrip pool above is the only guest signal so far.
 
 ---
 
