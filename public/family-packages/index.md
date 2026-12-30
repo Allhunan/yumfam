@@ -99,8 +99,6 @@
 
 - [Changtai Banyue Mountain Hot Spring — 1 Adult + 1 Child Ticket from ¥189 (≈$27), Any Day](https://yumfam.com/family-packages/changtai-banyue-mountain-hot-spring/) — 2026-10-12
 
-- [Anji Hello Kitty Castle Hotel — 1 Night + 2-Day Unlimited Theme Park Entry, from ¥699 (≈$98)](https://yumfam.com/family-packages/anji-hello-kitty-castle-hotel/) — 2026-10-11
-
 - [Wuyuan Mingyu Hotel — 1 Night by a 4A Scenic Area + Breakfast from ¥299 (≈$42)](https://yumfam.com/family-packages/wuyuan-mingyu-hotel/) — 2026-10-09
 
 - [Shanghai Lingang Ice-Snow Mingcheng Hotel — 1 Night + 2 All-Day Snow-Play Tickets, ¥799 (≈$113)](https://yumfam.com/family-packages/shanghai-lingang-ice-snow-mingcheng/) — 2026-10-08

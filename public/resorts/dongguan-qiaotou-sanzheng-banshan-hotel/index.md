@@ -24,6 +24,16 @@ A family hotel built around water and greenery in Dongguan's Qiaotou town: rooms
 
 ## What guests say
 
+**4.6/5 from 2,039 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/436969.html) (listed there as Qiaotou Sanzheng Banshan Hotel, 2 Hubin Road, Qiaotou Town, Dongguan — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A long-established garden-style hotel, quite large, with a swimming pool, water slide and play room — a good place to take kids in summer. The facilities…"
+>
+> — Ctrip guest "M5814****", 1 June 2026
+
+> "The hotel environment is very good and the price is fair, with no hidden charges; thumbs up for the front desk, who explained the hotel in detail…"
+>
+> — Ctrip guest "Anonymous", 7 December 2026
+
 **14 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "The hotel grounds are lovely, the lotus festival was buzzing, and the staff were warm and welcoming."

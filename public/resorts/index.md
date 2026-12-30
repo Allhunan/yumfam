@@ -3,6 +3,14 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Guangzhou Nansha Lingnan Oriental Hotel from ¥499 (≈$70): Lantern Fair Tickets, Kids' Park & Infinity Pool — New Year No Surcharge](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
+
+- [Gubei Water Town New Year Stay ¥1,088 (≈$153): Zhiguang or William Edgar Hotel, Town Tickets, Night Great Wall or Dinner & Hot Spring](https://yumfam.com/resorts/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
+
+- [Qingyuan Fogang Xilegu Hot Spring from ¥388 (≈$55): New Year's Eve Music Festival Tiers from ¥568, Phoenix Hot Spring & Kids' Park](https://yumfam.com/resorts/qingyuan-fogang-xilegu-new-year-hot-spring-stay/) — 2026-12-30
+
+- [Qingyuan Lianzhou Ramada Resort from ¥448 (≈$63): Yao Hot Spring, Luoshen Valley Tickets & Breakfast — New Year Tiers from ¥698](https://yumfam.com/resorts/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
+
 - [Changzhou Hotel 2 Nights ¥888 (≈$125): 40–44㎡ Deluxe Room, Heated Pool & Gym — No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
 
 - [Guangzhou Dongfang Havana Hotel from ¥209 (≈$29): 1 Night + Wellness Soaking Pools for 2 Adults + 1 Child — New Year Tier ¥248](https://yumfam.com/resorts/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
@@ -92,8 +100,6 @@
 - [Jiande Aviation Town Junlan Resort ¥299 (≈$42, was ¥1,599): 1 Night + Breakfast for 3 + Dinosaur Ark Tickets](https://yumfam.com/resorts/jiande-aviation-town-junlan-resort/) — 2026-12-14
 
 - [Liyang Quchanli Autograph Collection ¥899 (≈$127, was ¥1,199): 65 m² Family Room + Hot Springs by Nanshan Bamboo Sea](https://yumfam.com/resorts/liyang-quchanli-autograph-collection-hot-spring/) — 2026-12-13
-
-- [Shunde Changlu Resort ¥438 (≈$62, was ¥1,000): 1 Night + Oceanarium, Zoo, Water World & ¥200 Play Credit for 2 Adults + 1 Child](https://yumfam.com/resorts/shunde-changlu-resort-stay-play-package/) — 2026-12-13
 
 - [Swissôtel Guangzhou ¥899 (≈$127, was ¥2,188): Buy One Night Get One Free + Breakfast, or Stay with Seafood Buffet Dinner](https://yumfam.com/resorts/guangzhou-swissotel-buy-one-get-one-stay/) — 2026-12-13
 

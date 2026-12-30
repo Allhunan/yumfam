@@ -1,7 +1,7 @@
 ---
 title: "Anji Hello Kitty Castle Hotel — 1 Night + 2-Day Unlimited Theme Park Entry, from ¥699 (≈$98)"
 date: 2026-10-11
-draft: false
+draft: true
 location: "Anji, Zhejiang (Huzhou)"
 price: "¥699 (≈$98)"
 was_price: "¥1,298"

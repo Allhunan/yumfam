@@ -11,6 +11,9 @@ description: "Moganshan Kaiyuan Senbo Resort from ¥799 (≈$113, was ¥1,598): 
 cover:
   image: "https://img.xialv.com/uploads/2026/06/17/item_pic1781673888063848.jpeg?imageView2/1/w/1050/h/588"
   alt: "Moganshan Kaiyuan Senbo Resort — garden rooms beside the Fantasy Island playground"
+hotel_rating: 4.8
+hotel_rating_count: 19954
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: 1 night in a garden-view room from ¥799** (≈$113, was ¥1,598) · Breakfast for 2 + Fantasy Island tickets for 2 adults + 1 kid (under 1.5 m) + 2 coffees + a ¥30 voucher · Valid Dec 1, 2026 – Feb 28, 2027 · No top-up Dec–Feb except New Year and Spring Festival · Book by 17:00 on the day of use · Refundable if unbooked
@@ -29,6 +32,16 @@ Tucked into the bamboo hills of Moganshan, about 40 minutes from Hangzhou, Kaiyu
 ---
 
 ## What guests say
+
+**4.8/5 from 19,954 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/43844242.html) (listed there as Kaiyuan Senbo Moganshan Resort Park, Baotashan Village, Yuping Road, Xiazhuhu, Deqing — the same resort). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Butler Wanwan was meticulous and sincere, arranging everything big and small for us; the whole stay went smoothly, and outside the window…"
+>
+> — Ctrip guest "Heihei Pangpang Gu", 20 December 2026
+
+> "The room had a bed rail and breakfast was rich; main-building rooms have balconies and are bigger and more comfortable than the Jiliwala area rooms…"
+>
+> — Ctrip guest "M230003****", 24 December 2026
 
 **108 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

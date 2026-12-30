@@ -10,6 +10,9 @@ description: "Beijing Wukuang Junlan from ¥699 (≈$97, was ¥1,688): 1 night i
 cover:
   image: "https://img.xialv.com/uploads/2026/11/11/item_pic_origin1794363692769166.jpeg?imageView2/1/w/1050/h/588"
   alt: "Beijing Wukuang Junlan Hotel — family hotel at the foot of the Western Hills"
+hotel_rating: 4.6
+hotel_rating_count: 2309
+hotel_rating_source: "Ctrip"
 ---
 
 **Deal price: Xishan room for 1 night + breakfast for 2 adults + 1 child + Super Wings playland ticket — ¥699** (≈$97, was ¥1,688) · Valid Nov 20, 2026 – Feb 28, 2027 · New Year & Spring Festival zero top-up on the dinner tier · Refundable if unbooked
@@ -32,6 +35,16 @@ A well-known Beijing family hotel at the foot of the Western Hills, Wukuang Junl
 ---
 
 ## What guests say
+
+**4.6/5 from 2,309 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/66335859.html) (listed there as Narada Beijing Hotel (Beijing Wukuang Junlan Hotel), Building 1, 55 Bei'anhe Road, Haidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A weekend at a family hotel with our 2-year-3-month-old — overall very satisfied. The hotel butler added us on WeChat in advance and sent…"
+>
+> — Ctrip guest "Nianqiuer", 13 December 2026
+
+> "Our child had an exam and this is the closest hotel to the school; the conditions and environment are very good, with buffet dinner and breakfast, great value…"
+>
+> — Ctrip guest "Chunnuan Huakai zhi Xuanyuan Xiongdi", 14 December 2026
 
 **58 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 

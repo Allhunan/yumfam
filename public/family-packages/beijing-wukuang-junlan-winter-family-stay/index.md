@@ -26,6 +26,16 @@ A well-known Beijing family hotel at the foot of the Western Hills, Wukuang Junl
 
 ## What guests say
 
+**4.6/5 from 2,309 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/66335859.html) (listed there as Narada Beijing Hotel (Beijing Wukuang Junlan Hotel), Building 1, 55 Bei'anhe Road, Haidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A weekend at a family hotel with our 2-year-3-month-old — overall very satisfied. The hotel butler added us on WeChat in advance and sent…"
+>
+> — Ctrip guest "Nianqiuer", 13 December 2026
+
+> "Our child had an exam and this is the closest hotel to the school; the conditions and environment are very good, with buffet dinner and breakfast, great value…"
+>
+> — Ctrip guest "Chunnuan Huakai zhi Xuanyuan Xiongdi", 14 December 2026
+
 **58 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "I've always heard Beijing Wukuang Junlan is a great family hotel, so I brought the kids for a weekend. The room was nice — we had a twin room, well furnished, with welcome fruit. There are lots of kids' activities to book, though they're not easy to get into. There's outdoor non-powered play equipment, an indoor Super Wings experience hall, and the indoor pool has a small pool for kids. The next day's breakfast buffet was great, with a generous spread."

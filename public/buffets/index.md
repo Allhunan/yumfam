@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Guangzhou Crowne Plaza Central Family Buffet from ¥168 (≈$24): 2 Adults + 2 Kids Lunch ¥289, Dinner ¥389 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
+
 - [Guangzhou Wanfu Hilton Hotpot Buffet from ¥168 (≈$24): 1 Adult + 1 Child Lunch, 2+2 Family Lunch ¥299, Wagyu Dinner from ¥243 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
 
 - [Xiamen Lianxianglou Cantonese Dim Sum from ¥139 (≈$20): Wine-Paired Dim Sum Set, or Traditional Dim Sum for Four ¥298 — New Year Included](https://yumfam.com/buffets/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
@@ -13,8 +15,6 @@
 
 - [Xiamen Wyndham Grand Yuzhou Buffet ¥178 (≈$25) for 1 Adult + 1 Child: Yunnan Sour-Soup Hot Pot, Weekend Dinner ¥248](https://yumfam.com/buffets/xiamen-wyndham-grand-yuzhou-buffet/) — 2026-12-21
 
-- [Pan Pacific Xiamen Weekend Buffet ¥121.2 (≈$17, was ¥240): 1 Adult + 1 Child, Lunch or Dinner](https://yumfam.com/buffets/xiamen-pan-pacific-weekend-family-buffet/) — 2026-12-14
-
 - [Xiamen Portman Seven Star Bay Minnan Set Meal for Two ¥298 (≈$42, was ¥498): Heritage Fujian Dishes, No Weekend Surcharge](https://yumfam.com/buffets/xiamen-portman-minnan-set-meal-for-two/) — 2026-12-13
 
 - [Xiamen Portman Seven Star Bay Buffet ¥199 (≈$28, was ¥298): 1 Adult + 1 Kid, Valid to Mar 2027](https://yumfam.com/buffets/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
@@ -22,8 +22,6 @@
 - [Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
 
 - [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
-
-- [Xiamen Baixiang Wutong Buffet from ¥168 (≈$23): Weekend Lunch for 1 Adult + 1 Kid, Free Hairy Crab & Kids' Play](https://yumfam.com/buffets/xiamen-baixiang-wutong-buffet/) — 2026-12-10
 
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
 

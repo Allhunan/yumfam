@@ -5,9 +5,31 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [qingyuan lianzhou ramada yao hot spring stay](https://yumfam.com/go/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
+
+- [Qingyuan Lianzhou Ramada Resort from ¥448 (≈$63): Yao Hot Spring, Luoshen Valley Tickets & Breakfast — New Year Tiers from ¥698](https://yumfam.com/resorts/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
+
+- [qingyuan fogang xilegu new year hot spring stay](https://yumfam.com/go/qingyuan-fogang-xilegu-new-year-hot-spring-stay/) — 2026-12-30
+
+- [Qingyuan Fogang Xilegu Hot Spring from ¥388 (≈$55): New Year's Eve Music Festival Tiers from ¥568, Phoenix Hot Spring & Kids' Park](https://yumfam.com/resorts/qingyuan-fogang-xilegu-new-year-hot-spring-stay/) — 2026-12-30
+
+- [gubei water town new year two hotel stay](https://yumfam.com/go/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
+
+- [Gubei Water Town New Year Stay ¥1,088 (≈$153): Zhiguang or William Edgar Hotel, Town Tickets, Night Great Wall or Dinner & Hot Spring](https://yumfam.com/resorts/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
+
+- [guangzhou nansha lingnan oriental lantern fair stay](https://yumfam.com/go/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
+
+- [Guangzhou Nansha Lingnan Oriental Hotel from ¥499 (≈$70): Lantern Fair Tickets, Kids' Park & Infinity Pool — New Year No Surcharge](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
+
+- [Guangzhou Crowne Plaza Central Family Buffet from ¥168 (≈$24): 2 Adults + 2 Kids Lunch ¥289, Dinner ¥389 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
+
+- [guangzhou crowne plaza central family buffet 2027](https://yumfam.com/go/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
+
 - [Xiamen Lianxianglou Cantonese Dim Sum from ¥139 (≈$20): Wine-Paired Dim Sum Set, or Traditional Dim Sum for Four ¥298 — New Year Included](https://yumfam.com/buffets/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
 
 - [xiamen lianxianglou cantonese dim sum](https://yumfam.com/go/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
+
+- [Xiamen Airport Baixiang Garden Hotel Buffet](https://yumfam.com/go/xiamen-airport-baixiang-buffet/) — 2026-12-29
 
 - [Guangzhou Wanfu Hilton Hotpot Buffet from ¥168 (≈$24): 1 Adult + 1 Child Lunch, 2+2 Family Lunch ¥299, Wagyu Dinner from ¥243 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
 
@@ -42,26 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Guangzhou Zengcheng Poly Junluxe from ¥499 (≈$70): Garden Room + Buffet Breakfast & Dinner for 2 Adults + 2 Kids — New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
 
 - [anji jinle radisson yunshang ski stay](https://yumfam.com/go/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
-
-- [Anji Jinle Radisson Ski Stay from ¥799 (≈$113): 1 Night + Breakfast + 2-Person 3-Day Yunshang Grassland Ski Passes + Hot Bath](https://yumfam.com/resorts/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
-
-- [Xiamen Beihaiwan Hotel Weekend Buffet from ¥118 (≈$17): 1 Adult + 1 Child Lunch or Dinner + Jump Park or Hot-Spring Water Park, Valid to Jan 31](https://yumfam.com/buffets/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
-
-- [xiamen beihaiwan hotel weekend buffet](https://yumfam.com/go/xiamen-beihaiwan-hotel-weekend-buffet/) — 2026-12-27
-
-- [shenzhen apsaras qixing bay new year stay](https://yumfam.com/go/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27
-
-- [Shenzhen Apsaras Qixing Bay from ¥699 (≈$98): Sea-View Room + Breakfast + Dinner + 1-Hour Sailing, 2 Rooms ¥899 — New Year & Spring Festival No Surcharge if Booked by Jan 5](https://yumfam.com/resorts/shenzhen-apsaras-qixing-bay-new-year-stay/) — 2026-12-27
-
-- [shanghai tuwowo pancoat snow season tickets](https://yumfam.com/go/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
-
-- [Shanghai Tuwowo PANCOAT Snow Season from ¥39 (≈$6): Ice-Snow World + Giant Slides & No-Power Play Park, Family Ticket ¥109, Valid to Feb 28](https://yumfam.com/attractions/shanghai-tuwowo-pancoat-snow-season-tickets/) — 2026-12-27
-
-- [Heyuan Kexia New Year Hot Spring Stay from ¥399 (≈$56): 2 Nights ¥649 Buy-1-Get-1, Unlimited Dinosaur Crystal Hot Spring + Breakfast for 2 Adults & 2 Kids, Jan 1–2 No Surcharge](https://yumfam.com/resorts/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
-
-- [heyuan kexia new year hot spring stay](https://yumfam.com/go/heyuan-kexia-new-year-hot-spring-stay/) — 2026-12-27
-
-- [beijing shougang qunming lake ice park tickets](https://yumfam.com/go/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
-
-- [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
 

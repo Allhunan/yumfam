@@ -22,6 +22,16 @@ Tucked into the bamboo hills of Moganshan, about 40 minutes from Hangzhou, Kaiyu
 
 ## What guests say
 
+**4.8/5 from 19,954 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/43844242.html) (listed there as Kaiyuan Senbo Moganshan Resort Park, Baotashan Village, Yuping Road, Xiazhuhu, Deqing — the same resort). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "Butler Wanwan was meticulous and sincere, arranging everything big and small for us; the whole stay went smoothly, and outside the window…"
+>
+> — Ctrip guest "Heihei Pangpang Gu", 20 December 2026
+
+> "The room had a bed rail and breakfast was rich; main-building rooms have balconies and are bigger and more comfortable than the Jiliwala area rooms…"
+>
+> — Ctrip guest "M230003****", 24 December 2026
+
 **108 historical merchant reviews** on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Coming here in autumn and winter, the mountain air is crisp and the place is quiet — perfect for slowing down. Our butler reminded us about the big temperature swing between morning and evening in the mountains and told us to bring extra layers. There are plenty of activities in the park, far from the city noise, and it's ideal for decompressing. The kids played solidly for three days, and the butler sent a warm activity reminder every day."

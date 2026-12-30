@@ -24,6 +24,16 @@ The **¥659 package** covers 1 night in a Junlan Western Hills king or twin room
 
 ## What guests say
 
+**4.6/5 from 2,309 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-30 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/66335859.html) (listed there as Narada Beijing Hotel (Beijing Wukuang Junlan Hotel), Building 1, 55 Bei'anhe Road, Haidian — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "A weekend at a family hotel with our 2-year-3-month-old — overall very satisfied. The hotel butler added us on WeChat in advance and sent…"
+>
+> — Ctrip guest "Nianqiuer", 13 December 2026
+
+> "Our child had an exam and this is the closest hotel to the school; the conditions and environment are very good, with buffet dinner and breakfast, great value…"
+>
+> — Ctrip guest "Chunnuan Huakai zhi Xuanyuan Xiongdi", 14 December 2026
+
 **58 historical merchant reviews** for the hotel on the booking platform. Representative guest reviews (translated from Chinese):
 
 > "Plenty to do nearby, places to eat close by, the hotel pool is big with good water temperature and a lovely warm little pool. The setting is beautiful and the air is fresh."
