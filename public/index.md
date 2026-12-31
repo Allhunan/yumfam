@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [xiamen marriott tongan dinner buffet new year](https://yumfam.com/go/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31
+
+- [Xiamen Marriott Tong'an Dinner Buffet from ¥178 (≈$25): 1 Adult + 1 Child Under 1.4m, Fri–Sun, No New Year Surcharge](https://yumfam.com/buffets/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31
+
+- [Wuyishan Yuehua Resort 2 Nights from ¥999 (≈$141): Breakfast for 2 Adults + 1 Child, Afternoon Tea & Dawang Peak Views](https://yumfam.com/resorts/wuyishan-yuehua-resort-2-night-stay/) — 2026-12-31
+
+- [wuyishan yuehua resort 2 night stay](https://yumfam.com/go/wuyishan-yuehua-resort-2-night-stay/) — 2026-12-31
+
+- [Nanjing Lishui Yaquan Yuehu Resort 2 Nights + 6 Meals ¥599 (≈$84): 70㎡ Room, Hot Spring & Sauna, Kids Under 12 Eat Free](https://yumfam.com/resorts/nanjing-lishui-yaquan-yuehu-2-night-6-meals/) — 2026-12-31
+
+- [nanjing lishui yaquan yuehu 2 night 6 meals](https://yumfam.com/go/nanjing-lishui-yaquan-yuehu-2-night-6-meals/) — 2026-12-31
+
+- [foshan xiqiaoshan hampton new year stay](https://yumfam.com/go/foshan-xiqiaoshan-hampton-new-year-stay/) — 2026-12-31
+
+- [Foshan Xiqiao Mountain Hampton by Hilton ¥499 (≈$70): Garden Room, Breakfast for 2 Adults + 2 Kids & a Choice of Meal, Cable Car or Treetop Adventure — No New Year Surcharge](https://yumfam.com/resorts/foshan-xiqiaoshan-hampton-new-year-stay/) — 2026-12-31
+
+- [Anji Yunyue Resort Ski Stay from ¥399 (≈$56): Mountain-View Balcony Room, Breakfast & Guanyintang Ski Passes for 2](https://yumfam.com/family-packages/anji-yunyue-resort-guanyintang-ski-stay/) — 2026-12-31
+
+- [anji yunyue resort guanyintang ski stay](https://yumfam.com/go/anji-yunyue-resort-guanyintang-ski-stay/) — 2026-12-31
+
 - [qingyuan lianzhou ramada yao hot spring stay](https://yumfam.com/go/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
 
 - [Qingyuan Lianzhou Ramada Resort from ¥448 (≈$63): Yao Hot Spring, Luoshen Valley Tickets & Breakfast — New Year Tiers from ¥698](https://yumfam.com/resorts/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Changzhou Hotel 2 Nights ¥888 (≈$125): 40–44㎡ Deluxe Room, Heated Pool & Gym — No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
 
 - [Changshu Guli Hongdou Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + Thrill-Pass Tickets & Pet Island — New Year Dates Open](https://yumfam.com/family-packages/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
-
-- [changshu guli hongdou resort family stay](https://yumfam.com/go/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
-
-- [Xiamen Yujian Minnan New Year's Eve from ¥78 (≈$11): 1 Adult + 1 Child, 3 Party Zones Open Till 1am — New Year Jan 1–3 from ¥128](https://yumfam.com/attractions/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
-
-- [xiamen yujian minnan new year eve tickets](https://yumfam.com/go/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
-
-- [xiamen riyuegu hot spring new year tickets](https://yumfam.com/go/xiamen-riyuegu-hot-spring-new-year-tickets/) — 2026-12-28
-
-- [Xiamen Riyuegu Hot Spring from ¥139 (≈$20): 1 Adult + 1 Child, Double ¥259, with Beef Hotpot ¥388 — Weekends & New Year Included](https://yumfam.com/resorts/xiamen-riyuegu-hot-spring-new-year-tickets/) — 2026-12-28
-
-- [rizhao kaiyuan senbo snow island stay](https://yumfam.com/go/rizhao-kaiyuan-senbo-snow-island-stay/) — 2026-12-28
-
-- [Rizhao Kaiyuan Senbo Snow Island from ¥718 (≈$101): Sea-View Room + Breakfast + Snow Park & Fantasy Island Tickets — 2 Nights ¥798](https://yumfam.com/resorts/rizhao-kaiyuan-senbo-snow-island-stay/) — 2026-12-28
-
-- [guangzhou zengcheng poly junluxe new year stay](https://yumfam.com/go/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
-
-- [Guangzhou Zengcheng Poly Junluxe from ¥499 (≈$70): Garden Room + Buffet Breakfast & Dinner for 2 Adults + 2 Kids — New Year & Spring Festival No Surcharge](https://yumfam.com/resorts/guangzhou-zengcheng-poly-junluxe-new-year-stay/) — 2026-12-28
-
-- [anji jinle radisson yunshang ski stay](https://yumfam.com/go/anji-jinle-radisson-yunshang-ski-stay/) — 2026-12-28
 

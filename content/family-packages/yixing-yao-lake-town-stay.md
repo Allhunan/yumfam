@@ -1,7 +1,7 @@
 ---
 title: "Yixing Yao Lake Town Stay from ¥599 (≈$83): Pottery Town + Hillside Train + Bird Show in Jiangsu"
 date: 2026-11-03
-draft: false
+draft: true
 location: "Yixing, Wuxi, Jiangsu"
 price: "from ¥599 (≈$83)"
 was_price: "¥799"

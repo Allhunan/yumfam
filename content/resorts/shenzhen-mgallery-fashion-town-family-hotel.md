@@ -1,7 +1,7 @@
 ---
 title: "Shenzhen MGallery Fashion Town Hotel from ¥699 (≈$97): Themed Family Room + Breakfast + Kirin Cat Kids' Park"
 date: 2026-11-05
-draft: false
+draft: true
 location: "Longhua, Shenzhen, Guangdong"
 price: "from ¥699 (≈$97)"
 was_price: "¥1,299"

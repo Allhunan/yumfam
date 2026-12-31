@@ -1,7 +1,7 @@
 ---
 title: "Nanjing Yihe Jiezi Garden Hotel — 5 Nights from ¥2,240 (≈$309), was ¥3,200, Inside Laomendong"
 date: 2026-11-16
-draft: false
+draft: true
 location: "Laomendong, Qinhuai District, Nanjing, Jiangsu"
 price: "¥2,240 (≈$309) for 5 nights"
 was_price: "¥3,200"

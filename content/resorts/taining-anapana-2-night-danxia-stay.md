@@ -1,7 +1,7 @@
 ---
 title: "Taining ANAPANA 2-Night Danxia Valley Stay ¥1,212 (≈$168): Valley Room, Breakfast & Danxia Hike, was ¥2,436"
 date: 2026-12-11
-draft: false
+draft: true
 location: "ANAPANA Taining, 35 Jiangjiafang, Jixi Village, Shancheng Town, Taining County, Sanming, Fujian"
 price: "¥1,212 (≈$168)"
 was_price: "¥2,436"

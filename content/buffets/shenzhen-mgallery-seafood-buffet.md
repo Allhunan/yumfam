@@ -1,7 +1,7 @@
 ---
 title: "Shenzhen MGallery Seafood Buffet Dinner for Two from ¥358 (≈$50)"
 date: 2026-11-27
-draft: false
+draft: true
 location: "Shenzhen MGallery Hotel, No. 8 Langyun Road, Longhua District, Shenzhen — 6F Binshan Restaurant"
 price: "from ¥358 (≈$50)"
 was_price: "¥1,099"

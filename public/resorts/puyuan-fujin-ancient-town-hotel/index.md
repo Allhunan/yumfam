@@ -26,6 +26,16 @@
 
 ## What guests say
 
+**4.6/5 from 2,519 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/105399413.html) (listed there as Puyuan Fashion Ancient Town Pujin Grand Hotel, Building 2, 218 Puchuan Street, Puyuan Town, Tongxiang — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel sits opposite the scenic area, so getting around is easy. The room was clean and tidy with good soundproofing; every room has its own air conditioner…"
+>
+> — Ctrip guest "M369536****", 6 December 2026
+
+> "Superb location: about 0.32 km from Puyuan Fashion Ancient Town, so you can be inside the old town soon after leaving the hotel; most guest packages include ancient-town entry…"
+>
+> — Ctrip guest "100113****", 9 December 2026
+
 **7 historical merchant reviews** on the booking platform so far — this is a new listing and the reviews are still short. Representative guest reviews (translated from Chinese):
 
 > "Very nice."

@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Snow World Crowne Plaza — 2-Day Snow Play Stay for ¥999"
 date: 2026-10-05
-draft: false
+draft: true
 location: "Shanghai (Pudong / Lingang)"
 price: "¥999 (≈$138)"
 was_price: "¥1,699"

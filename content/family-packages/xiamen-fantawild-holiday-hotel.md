@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Fantawild Holiday Hotel — 1 Night + 2-Day Park Tickets for 2, from ¥899 (≈$124)"
 date: 2026-11-15
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥899 (≈$124)"
 was_price: "¥1,399"

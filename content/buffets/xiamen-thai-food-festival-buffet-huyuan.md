@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Thai Food Festival Buffet at Garden Hotel — 1 Adult + 1 Kid Lunch ¥148 (≈$21)"
 date: 2026-10-10
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "¥148 (≈$21)"
 was_price: "¥228"

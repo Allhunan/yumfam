@@ -1,7 +1,7 @@
 ---
 title: "Nanjing Yihe Jiezi Garden Hotel from ¥499 (≈$69): Garden Hotel Inside Laomendong, Near Confucius Temple"
 date: 2026-11-08
-draft: false
+draft: true
 location: "Qinhuai District, Nanjing, Jiangsu"
 price: "from ¥499 (≈$69)"
 was_price: "¥999"

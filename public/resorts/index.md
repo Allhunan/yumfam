@@ -3,6 +3,12 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Foshan Xiqiao Mountain Hampton by Hilton ¥499 (≈$70): Garden Room, Breakfast for 2 Adults + 2 Kids & a Choice of Meal, Cable Car or Treetop Adventure — No New Year Surcharge](https://yumfam.com/resorts/foshan-xiqiaoshan-hampton-new-year-stay/) — 2026-12-31
+
+- [Nanjing Lishui Yaquan Yuehu Resort 2 Nights + 6 Meals ¥599 (≈$84): 70㎡ Room, Hot Spring & Sauna, Kids Under 12 Eat Free](https://yumfam.com/resorts/nanjing-lishui-yaquan-yuehu-2-night-6-meals/) — 2026-12-31
+
+- [Wuyishan Yuehua Resort 2 Nights from ¥999 (≈$141): Breakfast for 2 Adults + 1 Child, Afternoon Tea & Dawang Peak Views](https://yumfam.com/resorts/wuyishan-yuehua-resort-2-night-stay/) — 2026-12-31
+
 - [Guangzhou Nansha Lingnan Oriental Hotel from ¥499 (≈$70): Lantern Fair Tickets, Kids' Park & Infinity Pool — New Year No Surcharge](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
 
 - [Gubei Water Town New Year Stay ¥1,088 (≈$153): Zhiguang or William Edgar Hotel, Town Tickets, Night Great Wall or Dinner & Hot Spring](https://yumfam.com/resorts/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
@@ -109,8 +115,6 @@
 
 - [Shanghai Haichang Ocean Park Hotel from ¥799 (≈$111): 1 Night + 2-Day Unlimited Park Tickets, Double 12 Flash Sale](https://yumfam.com/resorts/shanghai-haichang-double12-hotel-park-stay/) — 2026-12-11
 
-- [Taining ANAPANA 2-Night Danxia Valley Stay ¥1,212 (≈$168): Valley Room, Breakfast & Danxia Hike, was ¥2,436](https://yumfam.com/resorts/taining-anapana-2-night-danxia-stay/) — 2026-12-11
-
 - [Beijing Minmetals Junlan Hotel: Super Wings Family Stay from ¥659 (≈$92) — Strawberry Picking, Kids' Club & Indoor Pool](https://yumfam.com/resorts/beijing-wukuang-junlan-super-wings-family-stay/) — 2026-12-10
 
 - [Huizhou Yingfuxing Hotel: Buy 1 Get 1 — 2 Nights in a Balcony Room from ¥499 (≈$69), Weekends & Spring Festival at No Surcharge](https://yumfam.com/resorts/huizhou-yingfuxing-balcony-room-2-night-stay/) — 2026-12-10
@@ -130,8 +134,6 @@
 - [Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-tangerine-picking/) — 2026-12-08
 
 - [Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums](https://yumfam.com/resorts/guangzhou-meihua-aviation-hotel/) — 2026-12-07
-
-- [Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle](https://yumfam.com/resorts/gulangyu-villa-hotel-shanyin-stay/) — 2026-12-07
 
 - [Tonglu Shilily Mangata Daqishan Villa from ¥699 (≈$98): 2 Nights by the Fuchun River with Breakfast & Afternoon Tea](https://yumfam.com/resorts/tonglu-shilily-mangata-daqishan-villa/) — 2026-12-07
 
@@ -169,8 +171,6 @@
 
 - [Tonglu Daye Jinglan Resort Stay from ¥399 (≈$55): New Forest Hotel in Hangzhou's Tonglu County — 1–3 Nights with Breakfast, Afternoon Tea & Craft Class](https://yumfam.com/resorts/tonglu-daye-jinglan-resort-stay/) — 2026-11-30
 
-- [Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs](https://yumfam.com/resorts/zhangzhou-jintangwan-seaside-hot-spring/) — 2026-11-30
-
 - [Foshan Sanshui Phoenix Hotel — Forest Hot Springs + Breakfast for 2 Adults + 2 Kids from ¥398 (≈$55)](https://yumfam.com/resorts/foshan-sanshui-phoenix-hot-spring-hotel/) — 2026-11-29
 
 - [Shenzhen Apsaras Qixingwan Yacht Hotel from ¥499 (≈$69): Sea-View Room + Breakfast + Kayaking at the Marina](https://yumfam.com/resorts/shenzhen-apsaras-qixingwan-yacht-hotel/) — 2026-11-29
@@ -192,8 +192,6 @@
 - [Wen'an Hilton 3 Nights from ¥1,299 (≈$180): Family Stay by the Huamei Shengdi Ski Resort — No Surcharge on Weekends, New Year or Spring Festival](https://yumfam.com/resorts/wenan-green-hilton-3-night-family-stay/) — 2026-11-26
 
 - [Zhangzhou Duoleng Hot Spring Ticket from ¥59.9 (≈$8): 1 Adult + 1 Child, Weekends & Holidays with No Surcharge](https://yumfam.com/resorts/zhangzhou-duoleng-hot-spring-ticket/) — 2026-11-26
-
-- [Changtai Banyue Mountain Hot Spring Mansion from ¥799 (≈$111): 50㎡ Room with Private Soak Pool + Breakfast & Unlimited Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/changtai-banyue-mountain-hot-spring-mansion/) — 2026-11-25
 
 - [Gubei Water Town Inn Stay from ¥399 (≈$55): 1 Night + Scenic Tickets + Hot-Spring Baths + Great Wall or Afternoon Tea](https://yumfam.com/resorts/gubei-water-town-inn-all-inclusive/) — 2026-11-25
 
@@ -225,8 +223,6 @@
 
 - [Zhangzhou Duoleng Hot Spring Hotel — 1 Night + Breakfast + Unlimited Hot Springs from ¥299 (≈$42)](https://yumfam.com/resorts/zhangzhou-duoleng-hot-spring-hotel/) — 2026-11-21
 
-- [Conghua Tianrenshanshui Valley Camp — Hot-Spring Pool Room from ¥699 (≈$97)](https://yumfam.com/resorts/guangzhou-tianrenshanshui-valley-camp-pool-room/) — 2026-11-20
-
 - [Dehua Lusheng Ceramic Hotel — 1 Night from ¥499 (≈$69)](https://yumfam.com/resorts/dehua-lusheng-ceramic-hotel/) — 2026-11-20
 
 - [Nanping Bestway Hotel + Wuyi Dream Huacheng Tickets — Garden-View Room from ¥439 (≈$61)](https://yumfam.com/resorts/nanping-bestway-hotel-wuyi-dream-huacheng/) — 2026-11-20
@@ -243,8 +239,6 @@
 
 - [Shankouling Village Resort near Hefei — from ¥369 (≈$51) a Night incl. Breakfast, Noodles & Afternoon Tea, was ¥1,388](https://yumfam.com/resorts/shankouling-resort-hefei/) — 2026-11-18
 
-- [Beixi Tangjing Hot Spring Lodge, Zhangzhou — 1 Night + Campsite BBQ from ¥499 (≈$69), was ¥888](https://yumfam.com/resorts/zhangzhou-beixi-tangjing-hot-spring-lodge/) — 2026-11-17
-
 - [Riyuegu Hot Spring 4-Visit Card, Xiamen — ¥399 (≈$55) for 4 Visits, was ¥1,072](https://yumfam.com/resorts/xiamen-riyuegu-hot-spring-4-visit-card/) — 2026-11-17
 
 - [Tangcheng Yupin Hot Spring Hotel, Yongchun — 1 Night with Private Balcony Pool from ¥428 (≈$59), was ¥738](https://yumfam.com/resorts/yongchun-tangcheng-yupin-hot-spring-hotel/) — 2026-11-17
@@ -253,15 +247,11 @@
 
 - [Fufeng Dijian Nanshan Hot Spring Hotel, Baoji — 5 Nights from ¥999 (≈$138), was ¥1,790, with 10 Hot-Spring Entries](https://yumfam.com/resorts/baoji-fufeng-dijian-nanshan-hot-spring/) — 2026-11-16
 
-- [Nanjing Yihe Jiezi Garden Hotel — 5 Nights from ¥2,240 (≈$309), was ¥3,200, Inside Laomendong](https://yumfam.com/resorts/nanjing-yihe-jiezi-garden-5-night/) — 2026-11-16
-
 - [Qingdao Silver Beach Wyndham Supreme Hotel — 1 Night from ¥549 (≈$76), was ¥1,298, with Dinner Buffet & No Holiday Top-Up](https://yumfam.com/resorts/qingdao-silver-beach-wyndham-supreme/) — 2026-11-16
 
 - [Shanghai Yaoxue Crowne Plaza — 1 Night from ¥999 (≈$138), was ¥2,098, with Snow-Play Tickets & Lunch Buffet](https://yumfam.com/resorts/shanghai-yaoxue-crowne-plaza-snow/) — 2026-11-16
 
 - [Beijing Hyatt Place Shiyuan — 1 Night from ¥699 (≈$96), was ¥1,938, with Ice-Snow Carnival Picks](https://yumfam.com/resorts/beijing-shiyuan-hyatt-place-winter/) — 2026-11-15
-
-- [Xiamen Shengzhixiang Hot Spring Resort — 1 Night + Hot Springs for 2 Adults + 1 Child from ¥588 (≈$81), was ¥1,699](https://yumfam.com/resorts/xiamen-shengzhixiang-hot-spring-2a1c/) — 2026-11-15
 
 - [Qingdao Shican Hotel, Curio Collection by Hilton — 1 Night from ¥559 (≈$78), was ¥1,298](https://yumfam.com/resorts/qingdao-shican-hotel-hilton-curio/) — 2026-11-14
 
@@ -272,8 +262,6 @@
 - [Guangzhou Dongfang Xiawanna Hot Spring Hotel — 1 Night for 2 Adults + 1 Child from ¥299 (≈$42), was ¥888](https://yumfam.com/resorts/guangzhou-dongfang-xiawanna-hot-spring-hotel/) — 2026-11-13
 
 - [Shanghai Yaoxue Crowne Plaza Ski Hotel — 1 Night + Snow Play from ¥999 (≈$139), was ¥2,098](https://yumfam.com/resorts/shanghai-yaoxue-crown-plaza-ski-hotel/) — 2026-11-13
-
-- [Changtai Banyue Mountain Hot Spring Hotel — Private-Pool Room for 2 Adults + 2 Kids ¥659 (≈$93)](https://yumfam.com/resorts/changtai-banyue-mountain-hot-spring-hotel/) — 2026-11-12
 
 - [Yingde Tianyue Kingdom Hotel — Hot Spring + Buffet Stay for 2 Adults + 2 Kids ¥559 (≈$79)](https://yumfam.com/resorts/yingde-tianyue-kingdom-hot-spring-hotel/) — 2026-11-12
 
@@ -287,15 +275,11 @@
 
 - [Longyan Qingshui Tianyi Hot Spring Resort from ¥299 (≈$42): 1 Night + Breakfast & Unlimited Hot Springs for 2, was ¥1,299](https://yumfam.com/resorts/longyan-qingshui-tianyi-hot-spring-resort/) — 2026-11-08
 
-- [Nanjing Yihe Jiezi Garden Hotel from ¥499 (≈$69): Garden Hotel Inside Laomendong, Near Confucius Temple](https://yumfam.com/resorts/nanjing-yihe-jiezi-garden-hotel/) — 2026-11-08
-
 - [Shanghai Haichang Ocean Park Resort Hotel from ¥999 (≈$139): 1 Night + 2-Day Unlimited Park Tickets for 2 Adults, was ¥1,290](https://yumfam.com/resorts/shanghai-haichang-ocean-park-resort-hotel/) — 2026-11-08
 
 - [Tianjin Jingji Shengguang Hot Spring Resort from ¥499 (≈$69): Hot Spring or Kids' Park, 2-Night Deal ¥719](https://yumfam.com/resorts/tianjin-jingji-shengguang-hot-spring-resort/) — 2026-11-08
 
 - [Dongguan San Zheng Banshan Hotel from ¥399 (≈$56): Garden Rooms, Buffet Meals & a Jungle Water Slide](https://yumfam.com/resorts/dongguan-sanzheng-banshan-hotel/) — 2026-11-07
-
-- [Shenzhen MGallery Fashion Town Hotel from ¥699 (≈$97): Themed Family Room + Breakfast + Kirin Cat Kids' Park](https://yumfam.com/resorts/shenzhen-mgallery-fashion-town-family-hotel/) — 2026-11-05
 
 - [Anji Yunbanjian Wild-Luxury Hotel from ¥528 (≈$73): Bamboo-Forest Room at 800 m, No Weekend Surcharge](https://yumfam.com/resorts/anji-yunbanjian-wild-luxury-hotel/) — 2026-11-04
 
@@ -310,8 +294,6 @@
 - [Suzhou Golden Riverside Hotel from ¥398 (≈$55): Garden Room + Hairy Crab Pair + Kids' Park on Taihu Lake](https://yumfam.com/resorts/suzhou-golden-riverside-hotel-crab-stay/) — 2026-11-03
 
 - [Jiaxing Meihuazhou — 2 Nights from ¥469 (≈$66): Stay Inside a 4A Scenic Town, Golden Ginkgo Season](https://yumfam.com/resorts/jiaxing-meihuazhou-scenic-stay-2-night/) — 2026-11-02
-
-- [Nanjing Guchengwan Kaiyuan Resort — 1 Night from ¥399 (≈$56): Lakeside Room Inside the Scenic Area + Hairy Crab](https://yumfam.com/resorts/nanjing-guchengwan-kaiyuan-resort-stay/) — 2026-11-02
 
 - [Xiamen Langham Place — 2 Nights from ¥899 (≈$126): Art Hotel by Wuyuan Bay, Breakfast Included](https://yumfam.com/resorts/xiamen-langham-place-double11-2-night/) — 2026-11-02
 
@@ -363,8 +345,6 @@
 
 - [Dongguan Sanzheng Banshan Hot Spring Resort: 2 Adults + 2 Kids from ¥699 (≈$97) — Hot Springs, Water World & New Kids Park](https://yumfam.com/resorts/dongguan-sanzheng-banshan-hot-spring/) — 2026-10-25
 
-- [Foshan Tanzhou Hilton Garden Inn: 2 Nights for ¥499 (≈$69) — Buy 1 Get 1 Free, Weekends No Surcharge](https://yumfam.com/resorts/foshan-tanzhou-hilton-garden-inn/) — 2026-10-25
-
 - [Qiandao Lake Free InterContinental: 2 Nights from ¥1119 (≈$155) — Be the Island's Only Hotel, New 'Dead Sea' Hot Spring](https://yumfam.com/resorts/qiandaohu-free-intercontinental/) — 2026-10-25
 
 - [Tonglu Kaiyuan Senbo Resort: New Snow Park + Garden-View Room from ¥699 (≈$97)](https://yumfam.com/resorts/tonglu-kaiyuan-senbo-snow-paradise/) — 2026-10-25
@@ -383,8 +363,6 @@
 
 - [Gubei Light Resort Beijing from ¥1,099 (≈$153): Gubei Water Town + Hot Spring + Great Wall Cableway](https://yumfam.com/resorts/beijing-gubei-light-resort-stay/) — 2026-10-20
 
-- [Huian Julong Hot Spring Resort ¥488 (≈$68): Private Hot-Spring Room + Unlimited Soaking for 2 Adults & 2 Kids](https://yumfam.com/resorts/huian-julong-hot-spring-resort/) — 2026-10-20
-
 - [Xiamen Langham Hotel from ¥699 (≈$97): 40㎡ Art-Hotel Room + Breakfast, No Weekend Surcharge](https://yumfam.com/resorts/xiamen-langham-hotel-stay/) — 2026-10-20
 
 - [Nanjing Wolonghu Lakeside Resort 2 Nights ¥499 (≈$70): 70㎡ Room, Water Play + Sauna Passes](https://yumfam.com/resorts/nanjing-wolonghu-lake-resort-2-night/) — 2026-10-17
@@ -395,8 +373,6 @@
 
 - [Qiandaohu 4-Night Lakeside Stay ¥698 (≈$98) — Daily Breakfast, Lunch & Dinner Included](https://yumfam.com/resorts/qiandaohu-lichen-ruixuan-4-night-stay/) — 2026-10-15
 
-- [Hui'an Longgu Shanfang Hot Spring Suite — ¥488 (≈$69) for 2 Adults + 2 Kids, was ¥988](https://yumfam.com/resorts/huian-longgu-shanfang-hot-spring-suite/) — 2026-10-13
-
 - [Zhangzhou Baixiang Yuanshan Hot Spring Hotel — Family Room from ¥799 (≈$113), was ¥1,999](https://yumfam.com/resorts/zhangzhou-baixiang-yuanshan-hot-spring-hotel/) — 2026-10-13
 
 - [Taihu Longemont Resort — 1-Night Stay from ¥629 (≈$89) at Your Choice of 3 Themed Hotels + 2 Park Tickets](https://yumfam.com/resorts/taihu-longemont-resort/) — 2026-10-12
@@ -405,8 +381,6 @@
 
 - [Yangzhou Slender West Lake Huijing Hotel — 2 Nights + 3 Buffet Meals a Day, from ¥579 (≈$82)](https://yumfam.com/resorts/yangzhou-slender-west-lake-huijing-hotel/) — 2026-10-11
 
-- [Hangzhou Tianmu Dusit Thani — 50㎡ Garden-View Room + Private Hot-Spring Soak, ¥599 (≈$84)](https://yumfam.com/resorts/hangzhou-tianmu-dusit-thani-hot-spring/) — 2026-10-08
-
 - [Beijing Minmetals Narada (Xishan) — 6th Anniversary Family Package from ¥799 (≈$111)](https://yumfam.com/resorts/beijing-minmetals-narada-anniversary/) — 2026-10-07
 
 - [Shanghai Luan Garden Hotel — 2 Nights from ¥548 (≈$76), Free Disney Shuttle](https://yumfam.com/resorts/shanghai-luan-garden-disney-hotel/) — 2026-10-07
@@ -414,8 +388,6 @@
 - [Hangzhou Hilton Garden Inn Luniao — Forest Retreat with Rafting from ¥499 (≈$69)](https://yumfam.com/resorts/hangzhou-hilton-garden-inn-luniao/) — 2026-10-06
 
 - [Shanghai Four Points by Sheraton Qingpu — 2 Nights from ¥699 (≈$97)](https://yumfam.com/resorts/shanghai-four-points-qingpu/) — 2026-10-06
-
-- [Shanghai Snow World Crowne Plaza — 2-Day Snow Play Stay for ¥999](https://yumfam.com/resorts/shanghai-snow-world-crowne-plaza/) — 2026-10-05
 
 - [Beijing Shiyuan Hyatt — 1 Night + Breakfast + Pick-3 Activity Pass from ¥699](https://yumfam.com/resorts/beijing-shiyuan-hyatt/) — 2026-10-04
 

@@ -1,7 +1,7 @@
 ---
 title: "Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)"
 date: 2026-11-29
-draft: false
+draft: true
 location: "Suzhou Paradise Candy World, 99 Xiangshan Road, Huqiu, Suzhou — indoor, heated, 12,000㎡"
 price: "from ¥69 (≈$10)"
 was_price: "¥158"

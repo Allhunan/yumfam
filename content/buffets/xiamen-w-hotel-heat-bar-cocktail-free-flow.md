@@ -1,7 +1,7 @@
 ---
 title: "Xiamen W Hotel HEAT Bar 2-Hour Cocktail Free-Flow from ¥138 (≈$19): 35th-Floor Skyline Bar, Any Night of the Week"
 date: 2026-11-06
-draft: false
+draft: true
 location: "Siming, Xiamen, Fujian"
 price: "from ¥138 (≈$19)"
 was_price: "¥446"

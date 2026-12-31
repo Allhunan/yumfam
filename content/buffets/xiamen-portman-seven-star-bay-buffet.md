@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Portman Seven Star Bay Buffet from ¥219 (≈$31) for 1 Adult + 1 Child: Lunch or Weekday Dinner"
 date: 2026-11-07
-draft: false
+draft: true
 location: "Tong'an, Xiamen, Fujian"
 price: "from ¥219 (≈$31)"
 was_price: "¥298"

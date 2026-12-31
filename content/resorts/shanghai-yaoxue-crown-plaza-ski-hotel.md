@@ -7,6 +7,9 @@ price: "¥999 (≈$139)"
 was_price: "¥2,098"
 valid_until: "2027-02-28"
 description: "Shanghai Yaoxue Crowne Plaza, the official hotel of Yaoxue Snow World: 1 night from ¥999 (≈$139, was ¥2,098) with breakfast, a lunch set and snow-play tickets for 2 adults + 1 child — or ¥1,200 with full-day ski passes. Valid Nov 7, 2026 – Feb 28, 2027."
+hotel_rating: 4.7
+hotel_rating_count: 5581
+hotel_rating_source: "Ctrip"
 cover:
   image: "https://img.xialv.com/uploads/2025/05/16/item_pic_origin1747375678330512.jpeg?imageView2/1/w/1050/h/588"
   alt: "Shanghai Yaoxue Crowne Plaza hotel — snow-themed rooms next to the indoor snow park"
@@ -28,6 +31,16 @@ The **¥999 snow-play package** covers 1 night in a deluxe room, breakfast for t
 ---
 
 ## What guests say
+
+**4.7/5 from 5,581 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121198627.html) (listed there as Crowne Plaza Shanghai Snow World, Building 2, Lane 2088 Huchenghuan Road, Nanhui New Town, Pudong, Shanghai — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "I really recommend the interstellar-space themed room — the outdoor hot spring was a brand-new experience! In the themed room there's a bed where you can see the sky, and the child was very…"
+>
+> — Ctrip guest "M446930****", 12 December 2026
+
+> "The room is still within a fairly comfortable service life and housekeeping is done well. But the service really falls far short of the city centre…"
+>
+> — Ctrip guest "203802****", 27 December 2026
 
 6 merchant reviews on the booking platform.
 

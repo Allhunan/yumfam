@@ -1,7 +1,7 @@
 ---
 title: "Foshan Tanzhou Hilton Garden Inn: 2 Nights for ¥499 (≈$69) — Buy 1 Get 1 Free, Weekends No Surcharge"
 date: "2026-10-25"
-draft: "false"
+draft: true
 location: "Foshan Tanzhou International Convention & Exhibition Center Hilton Garden Inn, Lingzhan Building, 2 Gongzhan Middle Road, Beijiao Town, Shunde, Foshan, Guangdong (walk to Foshan Metro Line 3; about 30 minutes' drive from Guangzhou)"
 price: "¥499 (≈$69) for 2 nights"
 was_price: "¥1088"

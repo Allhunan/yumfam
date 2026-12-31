@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Ruiyi Hotel Buffet Lunch — 1 Adult + 1 Child ¥138 (≈$19), 200+ Dishes"
 date: 2026-11-12
-draft: false
+draft: true
 location: "Siming District, Xiamen (near the ferry terminal, Zhongshan Road area)"
 price: "¥138 (≈$19)"
 was_price: "¥298"

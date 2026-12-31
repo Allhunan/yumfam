@@ -1,7 +1,7 @@
 ---
 title: "Beixi Tangjing Hot Spring Lodge, Zhangzhou — 1 Night + Campsite BBQ from ¥499 (≈$69), was ¥888"
 date: 2026-11-17
-draft: false
+draft: true
 location: "Longwen District, Zhangzhou, Fujian (about 20 minutes' drive from Zhangzhou Ancient City)"
 price: "¥499 (≈$69) for 1 night"
 was_price: "¥888"

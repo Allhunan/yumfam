@@ -1,7 +1,7 @@
 ---
 title: "Beijing Tangquan Liangzi Sauna — 16-Hour Hot Spring & Sauna from ¥19.9"
 date: 2026-10-04
-draft: false
+draft: true
 location: "Beijing (Shijingshan)"
 price: "¥19.9–¥169.9 (≈$2.75–$23)"
 was_price: "¥49"

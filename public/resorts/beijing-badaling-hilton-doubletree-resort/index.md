@@ -26,6 +26,16 @@ The hot spring and the kids' park are nearby attractions, not inside the hotel �
 
 ## What guests say
 
+**4.6/5 from 1,181 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/81000101.html) (listed there as DoubleTree by Hilton Beijing Badaling, 69 Dongwai Street, Yanqing District — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "This stay was very pleasant! The hotel's overall environment is beautiful and comfortable, and both the facilities and service were very…"
+>
+> — Ctrip guest "Guest", 13 December 2026
+
+> "DoubleTree welcome cookie: I received a warm, freshly baked cookie at check-in — pure happiness. The double scenic-area tickets…"
+>
+> — Ctrip guest "Gaga0729", 28 October 2026
+
 4 merchant reviews for this hotel on the booking platform. One guest who stayed in August 2026 called it better than expected, praising the smiling service from front desk to housekeeping, genuinely blackout curtains, a master light switch that kills every light (including the button backlights), and soundproofing so good that corridor noise and neighbouring rooms were inaudible — plus 41 slow EV chargers in the underground car park and a complimentary upgrade to an executive room with a bathtub the kids loved. The same review notes the pillows are very soft, the car-park entrance is narrow, and the charging bays are often taken by non-EVs in the evening.
 
 > "We came with parents and kids — the sights and the kids' park were arranged for everyone, great value and much less hassle than planning it ourselves." — August 2026

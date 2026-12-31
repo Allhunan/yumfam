@@ -1,7 +1,7 @@
 ---
 title: "Conghua Tianrenshanshui Valley Camp — Hot-Spring Pool Room from ¥699 (≈$97)"
 date: 2026-11-20
-draft: false
+draft: true
 location: "Tianrenshanshui Resort · Valley Camp, No. 666 Shangqingyou Street, Taiping Town, Conghua District, Guangzhou"
 price: "from ¥699 (≈$97)"
 was_price: "¥1,299"

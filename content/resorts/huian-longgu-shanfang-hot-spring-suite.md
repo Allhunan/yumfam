@@ -1,7 +1,7 @@
 ---
 title: "Hui'an Longgu Shanfang Hot Spring Suite — ¥488 (≈$69) for 2 Adults + 2 Kids, was ¥988"
 date: 2026-10-13
-draft: false
+draft: true
 location: "Hui'an, Quanzhou, Fujian"
 price: "¥488 (≈$69)"
 was_price: "¥988"

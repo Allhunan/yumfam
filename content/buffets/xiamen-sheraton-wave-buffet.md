@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Sheraton Buffet — 1 Adult + 1 Child ¥138 (≈$19): Weekend Lunch or Dinner at the Wave Pan-Asian Restaurant"
 date: 2026-12-03
-draft: false
+draft: true
 location: "Wave Pan-Asian Buffet Restaurant, Sheraton Xiamen, No. 386-1 Jiahe Road, Huli District, Xiamen"
 price: "¥138 (≈$19)"
 was_price: "¥298"

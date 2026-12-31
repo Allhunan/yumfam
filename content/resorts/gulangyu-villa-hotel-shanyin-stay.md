@@ -1,7 +1,7 @@
 ---
 title: "Gulangyu Villa Hotel from ¥599 (≈$84): 1–2 Nights on Gulangyu Island with Breakfast & Pier Shuttle"
 date: 2026-12-07
-draft: false
+draft: true
 location: "Gulangyu Villa Hotel, 14 Gusheng Road, Gulangyu, Xiamen"
 price: "from ¥599 (≈$84)"
 was_price: "¥1,299"

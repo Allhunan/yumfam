@@ -59,13 +59,9 @@
 
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
 
-- [Suzhou Candy World — Indoor Heated Kids' Park from ¥69 (≈$10)](https://yumfam.com/attractions/suzhou-candy-world/) — 2026-11-29
-
 - [Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)](https://yumfam.com/attractions/xiamen-jimei-guole-park/) — 2026-11-28
 
 - [Longyan Tianzi Hot Spring & Water Park — 1 Adult + 1 Kid from ¥128 (≈$18)](https://yumfam.com/attractions/longyan-tianzi-hot-spring-water-park/) — 2026-11-21
-
-- [Steiff Teddy Bear Ice Rink in Shanghai from ¥39.90 (≈$6): 90 Minutes on Real Ice under a 12-Metre Teddy Bear](https://yumfam.com/attractions/shanghai-steiff-teddy-bear-ice-rink/) — 2026-11-19
 
 - [Shunde Changlu Holiday Park Family Ticket — ¥99 (≈$14) for 3 Days, was ¥350](https://yumfam.com/attractions/shunde-changlu-holiday-park-family-ticket/) — 2026-11-17
 

@@ -1,7 +1,7 @@
 ---
 title: "Zhangzhou Jintangwan Seaside Hot Spring from ¥499 (≈$69): 1 Night for 2 Adults + 2 Kids with Unlimited Seawater Hot Springs"
 date: 2026-11-30
-draft: false
+draft: true
 location: "Yunxiao, Zhangzhou, Fujian — Haishui Hot Spring Resort, Da'nan Village, Chendai Town"
 price: "from ¥499 (≈$69)"
 was_price: "¥988"

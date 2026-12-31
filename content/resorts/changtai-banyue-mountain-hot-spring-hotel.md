@@ -1,7 +1,7 @@
 ---
 title: "Changtai Banyue Mountain Hot Spring Hotel — Private-Pool Room for 2 Adults + 2 Kids ¥659 (≈$93)"
 date: 2026-11-12
-draft: false
+draft: true
 location: "Changtai, Zhangzhou, Fujian (~1 hour from Xiamen)"
 price: "¥659 (≈$93)"
 was_price: "¥1,398"

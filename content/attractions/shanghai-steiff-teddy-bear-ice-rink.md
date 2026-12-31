@@ -1,7 +1,7 @@
 ---
 title: "Steiff Teddy Bear Ice Rink in Shanghai from ¥39.90 (≈$6): 90 Minutes on Real Ice under a 12-Metre Teddy Bear"
 date: 2026-11-19
-draft: false
+draft: true
 location: "Shanghai Jiuguang Center, No. 2188 Gonghe New Road, Jing'an District"
 price: "from ¥39.90 (≈$6)"
 was_price: "¥89"

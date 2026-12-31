@@ -22,6 +22,16 @@ The **¥999 snow-play package** covers 1 night in a deluxe room, breakfast for t
 
 ## What guests say
 
+**4.7/5 from 5,581 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/121198627.html) (listed there as Crowne Plaza Shanghai Snow World, Building 2, Lane 2088 Huchenghuan Road, Nanhui New Town, Pudong, Shanghai — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "I really recommend the interstellar-space themed room — the outdoor hot spring was a brand-new experience! In the themed room there's a bed where you can see the sky, and the child was very…"
+>
+> — Ctrip guest "M446930****", 12 December 2026
+
+> "The room is still within a fairly comfortable service life and housekeeping is done well. But the service really falls far short of the city centre…"
+>
+> — Ctrip guest "203802****", 27 December 2026
+
 6 merchant reviews on the booking platform.
 
 > "The hotel is new — there's still a faint new-hotel smell — but the experience is great. It's spacious, with its own mall for meals, and the ski slopes are genuinely good: big, and better than the one in Taicang in my opinion." — 5 stars

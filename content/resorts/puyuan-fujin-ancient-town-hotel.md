@@ -7,6 +7,9 @@ price: "¥499 (≈$70)"
 was_price: "¥670"
 valid_until: "2027-03-31"
 description: "Puyuan Fashion Ancient Town from ¥499 (≈$70): a night at the Fujin Hotel with breakfast, 2 adult ancient-town tickets, autumn art exhibitions and 30+ live performances — valid weekends and holidays with no surcharge, through at least Dec 20, 2026."
+hotel_rating: 4.6
+hotel_rating_count: 2519
+hotel_rating_source: "Ctrip"
 cover:
   image: "https://img.xialv.com/uploads/2026/02/27/item_pic1772175737151993.jpeg?imageView2/1/w/1050/h/588"
   alt: "Puyuan Fashion Ancient Town Fujin Hotel"
@@ -32,6 +35,16 @@ cover:
 ---
 
 ## What guests say
+
+**4.6/5 from 2,519 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/105399413.html) (listed there as Puyuan Fashion Ancient Town Pujin Grand Hotel, Building 2, 218 Puchuan Street, Puyuan Town, Tongxiang — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel sits opposite the scenic area, so getting around is easy. The room was clean and tidy with good soundproofing; every room has its own air conditioner…"
+>
+> — Ctrip guest "M369536****", 6 December 2026
+
+> "Superb location: about 0.32 km from Puyuan Fashion Ancient Town, so you can be inside the old town soon after leaving the hotel; most guest packages include ancient-town entry…"
+>
+> — Ctrip guest "100113****", 9 December 2026
 
 **7 historical merchant reviews** on the booking platform so far — this is a new listing and the reviews are still short. Representative guest reviews (translated from Chinese):
 

@@ -1,7 +1,7 @@
 ---
 title: "Nanjing Guchengwan Kaiyuan Resort — 1 Night from ¥399 (≈$56): Lakeside Room Inside the Scenic Area + Hairy Crab"
 date: 2026-11-02
-draft: false
+draft: true
 location: "Nanjing, Jiangsu"
 price: "from ¥399 (≈$56)"
 was_price: "¥599"

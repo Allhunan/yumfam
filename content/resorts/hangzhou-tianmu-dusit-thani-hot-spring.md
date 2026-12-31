@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Tianmu Dusit Thani — 50㎡ Garden-View Room + Private Hot-Spring Soak, ¥599 (≈$84)"
 date: 2026-10-08
-draft: false
+draft: true
 location: "Hangzhou, Zhejiang"
 price: "from ¥599 (≈$84)"
 was_price: "¥1,999"

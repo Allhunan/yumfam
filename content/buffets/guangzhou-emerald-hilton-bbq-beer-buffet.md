@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Emerald Hilton “Ice BBQ & Beer Festival” Buffet from ¥218 (≈$30): Charcoal Oysters, Thick-Cut Salmon & Free-Flow Drinks"
 date: 2026-10-18
-draft: false
+draft: true
 location: "Huangpu, Guangzhou"
 price: "from ¥218 (≈$30)"
 was_price: "¥416"

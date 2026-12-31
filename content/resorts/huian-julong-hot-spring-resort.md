@@ -1,7 +1,7 @@
 ---
 title: "Huian Julong Hot Spring Resort ¥488 (≈$68): Private Hot-Spring Room + Unlimited Soaking for 2 Adults & 2 Kids"
 date: 2026-10-20
-draft: false
+draft: true
 location: "Julong Town, Huian, Quanzhou"
 price: "¥488 (≈$68)"
 was_price: "¥828"

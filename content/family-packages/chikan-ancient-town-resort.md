@@ -1,7 +1,7 @@
 ---
 title: "Chikan Ancient Town Resort, Kaiping — 1 Night + 2 Days Unlimited Park Entry for 2 Adults & 2 Kids, from ¥728 (≈$103)"
 date: 2026-10-29
-draft: false
+draft: true
 location: "Kaiping (Chikan), Guangdong"
 price: "from ¥728 (≈$103)"
 was_price: "¥1,588"

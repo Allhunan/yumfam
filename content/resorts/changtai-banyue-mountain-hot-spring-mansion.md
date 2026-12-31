@@ -1,7 +1,7 @@
 ---
 title: "Changtai Banyue Mountain Hot Spring Mansion from ¥799 (≈$111): 50㎡ Room with Private Soak Pool + Breakfast & Unlimited Hot Springs for 2 Adults + 2 Kids"
 date: 2026-11-25
-draft: false
+draft: true
 location: "Changtai, Zhangzhou, Fujian — ~45 minutes from Xiamen Gaoqi Airport, ~1 hour from Xiamen"
 price: "from ¥799 (≈$111)"
 was_price: "¥1,398"

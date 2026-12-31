@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Shengzhixiang Hot Spring Resort — 1 Night + Hot Springs for 2 Adults + 1 Child from ¥588 (≈$81), was ¥1,699"
 date: 2026-11-15
-draft: false
+draft: true
 location: "Tong'an District, Xiamen (Tingxi Town)"
 price: "¥588 (≈$81)"
 was_price: "¥1,699"

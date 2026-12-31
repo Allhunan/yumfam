@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/family-packages/
 
 
+- [Anji Yunyue Resort Ski Stay from ¥399 (≈$56): Mountain-View Balcony Room, Breakfast & Guanyintang Ski Passes for 2](https://yumfam.com/family-packages/anji-yunyue-resort-guanyintang-ski-stay/) — 2026-12-31
+
 - [Changshu Guli Hongdou Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + Thrill-Pass Tickets & Pet Island — New Year Dates Open](https://yumfam.com/family-packages/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
 
 - [Beijing CITIC Guquan Hotel New Year Family Stay ¥699 (≈$98, was ¥1,099): Scenic Room, Kids Park & Breakfast for 2+2](https://yumfam.com/family-packages/beijing-citic-guquan-new-year-family-stay/) — 2026-12-17
@@ -35,8 +37,6 @@
 
 - [Chengdu 5-Day Family Tour — Pandas, Sanxingdui & a Palace Feast, Child from ¥4,180 (≈$577)](https://yumfam.com/family-packages/chengdu-5-day-family-tour/) — 2026-11-15
 
-- [Xiamen Fantawild Holiday Hotel — 1 Night + 2-Day Park Tickets for 2, from ¥899 (≈$124)](https://yumfam.com/family-packages/xiamen-fantawild-holiday-hotel/) — 2026-11-15
-
 - [Harbin–Snow Town–Jilin–Changchun 6-Day Family Tour from ¥4,480 (≈$627) per Child, was ¥5,480](https://yumfam.com/family-packages/harbin-snow-town-jilin-changchun-6-day-family-tour/) — 2026-11-14
 
 - [Yichun & Lesser Khingan Mountains 6-Day Snow Family Tour from ¥3,880 (≈$543) per Child, was ¥4,880](https://yumfam.com/family-packages/yichun-xiaoxinganling-snow-family-tour-6-day/) — 2026-11-14
@@ -53,13 +53,9 @@
 
 - [Jiaxing Senbo Water Park Tickets from ¥99 (≈$14): Indoor Heated Water Park + Fantasy Island, Valid to June 2027](https://yumfam.com/family-packages/jiaxing-senbo-water-park-tickets/) — 2026-11-04
 
-- [Yixing Yao Lake Town Stay from ¥599 (≈$83): Pottery Town + Hillside Train + Bird Show in Jiangsu](https://yumfam.com/family-packages/yixing-yao-lake-town-stay/) — 2026-11-03
-
 - [Shenzhen Hurricane Adventure — Full-Sensory Immersive Park from ¥29.9 (≈$4)](https://yumfam.com/family-packages/shenzhen-hurricane-adventure-park/) — 2026-10-31
 
 - [Hefei Yuanxiao'ao Magic Bookstore — 1,500㎡ Immersive Kids' Wonderland from ¥79 (≈$11)](https://yumfam.com/family-packages/hefei-yuanxiaoao-magic-bookstore/) — 2026-10-30
-
-- [Chikan Ancient Town Resort, Kaiping — 1 Night + 2 Days Unlimited Park Entry for 2 Adults & 2 Kids, from ¥728 (≈$103)](https://yumfam.com/family-packages/chikan-ancient-town-resort/) — 2026-10-29
 
 - [Qingdao Sunac Land — 10 Rides Unlimited for 2 Days, from ¥99 (≈$14)](https://yumfam.com/family-packages/qingdao-sunac-land-2day-pass/) — 2026-10-29
 
@@ -78,8 +74,6 @@
 - [Suzhou Gulliver Parent-Child Resort Hotel from ¥399 (≈$56): Themed Room + Breakfast + Petting Zoo & Indoor Kids' Park](https://yumfam.com/family-packages/suzhou-gulliver-parent-child-resort/) — 2026-10-23
 
 - [Shanghai Brightland Kids' Play Park from ¥59 (≈$8): Dual-Park Card with Four Seasons Ice & Snow World](https://yumfam.com/family-packages/shanghai-brightland-kids-play-dual-park/) — 2026-10-22
-
-- [Shanghai Yaoxue Snow World + Ice-Snow Hotel from ¥799 (≈$112): 2-Day Snow-Play Passes + Hot Spring + 1 Night — Ski Bundles from ¥999](https://yumfam.com/family-packages/shanghai-yaoxue-ski-lingang-hotel/) — 2026-10-21
 
 - [Disney 100 Years of Wonder Exhibition — China Premiere in Beijing (from ¥108)](https://yumfam.com/family-packages/disney-100-years-exhibition-beijing/) — 2026-10-20
 
@@ -108,8 +102,6 @@
 - [Huzhou Longemont Dreamland — Theme-Park Hotel Stay from ¥479 (≈$67)](https://yumfam.com/family-packages/huzhou-longemont-dreamland-yashi/) — 2026-10-06
 
 - [Qiandaohu Pure Fun Resort — 2 Nights + Full Board from ¥499](https://yumfam.com/family-packages/qiandaohu-pure-fun-resort/) — 2026-10-05
-
-- [Beijing Tangquan Liangzi Sauna — 16-Hour Hot Spring & Sauna from ¥19.9](https://yumfam.com/family-packages/tangquan-liangzi-shougang-sauna/) — 2026-10-04
 
 - [Guangzhou Star River Hotel — Near Chimelong, Buy-1-Get-1 2 Nights from ¥999](https://yumfam.com/family-packages/guangzhou-star-river-chimelong/) — 2026-10-04
 

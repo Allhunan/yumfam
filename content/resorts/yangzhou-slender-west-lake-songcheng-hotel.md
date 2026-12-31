@@ -8,6 +8,9 @@ was_price: "¥1,198"
 coupon: "Xialv Money-Saver Card — ¥30 off this product + ¥50 welcome bonus on signup"
 valid_until: "2027-03-31"
 description: "Yangzhou Slender West Lake Songcheng Resort Hotel by the Slender West Lake: 1 room for 2 consecutive nights or 2 rooms for 1 night from ¥499 (was ¥1,198) — weekends at no surcharge through January 2027 — with welcome fruit, a couple photoshoot and scenic-area shuttle."
+hotel_rating: 4.8
+hotel_rating_count: 2652
+hotel_rating_source: "Ctrip"
 cover:
   image: "https://img.xialv.com/uploads/2025/07/18/item_pic1752803732449683.jpeg?imageView2/1/w/1050/h/588"
   alt: "Yangzhou Slender West Lake Songcheng Resort Hotel — hotel exterior"
@@ -24,6 +27,16 @@ The Songcheng Resort Hotel sits a short shuttle ride from Yangzhou's Slender Wes
 - 1 room × 2 consecutive nights OR 2 rooms × 1 night, 25–28㎡ view room + welcome fruit + couple photoshoot + scenic shuttle — **¥499** (≈$70, was ¥1,198)
 
 ## What guests say
+
+**4.8/5 from 2,652 guest reviews.** Source: Ctrip guest reviews, checked 2026-12-31 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/6501858.html) (listed there as Slender West Lake Songcheng Resort Hotel, 1 Youyi Road, Hanjiang District, Yangzhou — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The hotel environment is lovely and the facilities are very good too — there's a mini fridge with drinks, and a Dyson hair dryer; on the first floor…"
+>
+> — Ctrip guest "guqian****", 21 December 2026
+
+> "Yangzhou is still beautiful in autumn and winter, and the cooler weather is just right for hot springs; this hotel belongs to the official Slender West Lake hotel circle. Compared with…"
+>
+> — Ctrip guest "Bryce Huang", 12 December 2026
 
 **7 merchant reviews** on the booking platform (no product reviews yet for this new listing). Representative guest reviews (translated from Chinese):
 

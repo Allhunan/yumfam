@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Yaoxue Snow World + Ice-Snow Hotel from ¥799 (≈$112): 2-Day Snow-Play Passes + Hot Spring + 1 Night — Ski Bundles from ¥999"
 date: "2026-10-21"
-draft: "false"
+draft: true
 location: "Lingang, Pudong, Shanghai"
 price: "¥799 (≈$112)"
 was_price: "¥1,598"
