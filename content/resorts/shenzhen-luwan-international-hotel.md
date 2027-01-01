@@ -1,7 +1,7 @@
 ---
 title: "Shenzhen Luwan International Hotel from ¥399 (≈$55): French Chateau Rooms by the Sea, 3D Cinema & a Sea-View Splash Pool"
 date: 2026-11-24
-draft: false
+draft: true
 location: "Xiyong, Dapeng New District, Shenzhen"
 price: "from ¥399 (≈$55)"
 was_price: "¥1,288"

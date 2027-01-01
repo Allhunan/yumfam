@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Koala Jungle Adventure from ¥99 (≈$14): Treetop Ropes Courses in the Forest at Senbo Resort"
 date: 2026-11-06
-draft: false
+draft: true
 location: "Xiaoshan, Hangzhou, Zhejiang"
 price: "from ¥99 (≈$14)"
 was_price: "¥128"

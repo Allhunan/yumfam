@@ -1,7 +1,7 @@
 ---
 title: "Yongchun Tangcheng Yupin Hot Spring Hotel from ¥458 (≈$64): Private Balcony Pool + Tangerine Picking"
 date: 2026-12-08
-draft: false
+draft: true
 location: "Tangcheng Yupin Hot Spring Hotel, 759 Tangcheng Village, Penghu Town, Yongchun, Quanzhou"
 price: "from ¥458 (≈$64)"
 was_price: "¥738"

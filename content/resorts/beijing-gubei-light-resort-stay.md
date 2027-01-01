@@ -1,7 +1,7 @@
 ---
 title: "Gubei Light Resort Beijing from ¥1,099 (≈$153): Gubei Water Town + Hot Spring + Great Wall Cableway"
 date: 2026-10-20
-draft: false
+draft: true
 location: "Gubei Water Town, Miyun, Beijing"
 price: "from ¥1,099 (≈$153)"
 was_price: "¥1,550"

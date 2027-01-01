@@ -1,7 +1,7 @@
 ---
 title: "Qiyun Mountain Resort Hotel — 2 Nights + Scenic Tickets, Bamboo Raft & Night Show, from ¥399 (≈$56)"
 date: 2026-10-11
-draft: false
+draft: true
 location: "Huangshan, Anhui"
 price: "from ¥399 (≈$56)"
 was_price: "¥1,199"

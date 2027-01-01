@@ -1,7 +1,7 @@
 ---
 title: "Quanzhou Julong Town New Year's Eve Stay from ¥599 (≈$84): 1 Night + Hot Spring + Fireworks, BBQ & Countdown Party, Dec 31 Only"
 date: 2026-12-22
-draft: false
+draft: true
 location: "Julong Town, Huangtang Town, Hui'an County, Quanzhou, Fujian — Julong Renwen Hotel, Julong Hot Spring Park Hotel or Longgu Shanfang"
 price: "from ¥599 (≈$84)"
 was_price: "¥1,158"

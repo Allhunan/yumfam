@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Le Méridien Hotel Buffet 4-Visit Card ¥598 (≈$84) for 1 Adult + 1 Kid: Lunch or Dinner + Hairy Crab + 600㎡ Kids' Playground"
 date: "2026-10-24"
-draft: "false"
+draft: true
 location: "Xiamen Le Méridien (艾美酒店), 6-13 Nanshan Champion Road, Huli, Xiamen"
 price: "¥598 (≈$84)"
 was_price: "¥912"

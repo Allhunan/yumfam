@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [Taicang Alps Snow World Night Ski Ticket ¥299 (≈$42): Unlimited Advanced Slopes + Ice Park, Gear Included](https://yumfam.com/attractions/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
+
+- [taicang alps snow world night ski ticket](https://yumfam.com/go/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
+
+- [Gulangyu Gulang Villa Hotel from ¥499 (≈$70): Beachfront Room + Breakfast for 2, Free Pier Shuttle](https://yumfam.com/resorts/gulangyu-gulang-villa-hotel-beach-stay/) — 2027-01-01
+
+- [gulangyu gulang villa hotel beach stay](https://yumfam.com/go/gulangyu-gulang-villa-hotel-beach-stay/) — 2027-01-01
+
+- [Guangzhou HNA Westin Hotpot Buffet from ¥188 (≈$26): 1 Adult + 1 Child Lunch, No Holiday Surcharge](https://yumfam.com/buffets/guangzhou-hna-westin-hotpot-buffet-2027/) — 2027-01-01
+
+- [guangzhou hna westin hotpot buffet 2027](https://yumfam.com/go/guangzhou-hna-westin-hotpot-buffet-2027/) — 2027-01-01
+
+- [beijing longtan ice snow building block kingdom](https://yumfam.com/go/beijing-longtan-ice-snow-building-block-kingdom/) — 2027-01-01
+
+- [Beijing Longtan Ice & Snow Building-Block Kingdom from ¥99 (≈$14): 28 Snow Rides, Unlimited Play](https://yumfam.com/attractions/beijing-longtan-ice-snow-building-block-kingdom/) — 2027-01-01
+
+- [Anji Yinrun Jiating Hotel Ski Stay from ¥318 (≈$45): 1 Night + Breakfast + 2 Guanyintang Ski Passes with Gear](https://yumfam.com/family-packages/anji-yinrun-jiating-hotel-guanyintang-ski-stay/) — 2027-01-01
+
+- [anji yinrun jiating hotel guanyintang ski stay](https://yumfam.com/go/anji-yinrun-jiating-hotel-guanyintang-ski-stay/) — 2027-01-01
+
 - [xiamen marriott tongan dinner buffet new year](https://yumfam.com/go/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31
 
 - [Xiamen Marriott Tong'an Dinner Buffet from ¥178 (≈$25): 1 Adult + 1 Child Under 1.4m, Fri–Sun, No New Year Surcharge](https://yumfam.com/buffets/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Guangzhou Crowne Plaza Central Family Buffet from ¥168 (≈$24): 2 Adults + 2 Kids Lunch ¥289, Dinner ¥389 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
 
 - [guangzhou crowne plaza central family buffet 2027](https://yumfam.com/go/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
-
-- [Xiamen Lianxianglou Cantonese Dim Sum from ¥139 (≈$20): Wine-Paired Dim Sum Set, or Traditional Dim Sum for Four ¥298 — New Year Included](https://yumfam.com/buffets/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
-
-- [xiamen lianxianglou cantonese dim sum](https://yumfam.com/go/xiamen-lianxianglou-cantonese-dim-sum/) — 2026-12-29
-
-- [Xiamen Airport Baixiang Garden Hotel Buffet](https://yumfam.com/go/xiamen-airport-baixiang-buffet/) — 2026-12-29
-
-- [Guangzhou Wanfu Hilton Hotpot Buffet from ¥168 (≈$24): 1 Adult + 1 Child Lunch, 2+2 Family Lunch ¥299, Wagyu Dinner from ¥243 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
-
-- [guangzhou wanfu hilton hotpot buffet 2027](https://yumfam.com/go/guangzhou-wanfu-hilton-hotpot-buffet-2027/) — 2026-12-29
-
-- [guangzhou dongfang havana new year stay](https://yumfam.com/go/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
-
-- [Guangzhou Dongfang Havana Hotel from ¥209 (≈$29): 1 Night + Wellness Soaking Pools for 2 Adults + 1 Child — New Year Tier ¥248](https://yumfam.com/resorts/guangzhou-dongfang-havana-new-year-stay/) — 2026-12-29
-
-- [changzhou hotel two night new year stay](https://yumfam.com/go/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
-
-- [Changzhou Hotel 2 Nights ¥888 (≈$125): 40–44㎡ Deluxe Room, Heated Pool & Gym — No New Year or Spring Festival Surcharge](https://yumfam.com/resorts/changzhou-hotel-two-night-new-year-stay/) — 2026-12-29
-
-- [Changshu Guli Hongdou Resort from ¥399 (≈$56): 1 Night + Breakfast for Two + Thrill-Pass Tickets & Pet Island — New Year Dates Open](https://yumfam.com/family-packages/changshu-guli-hongdou-resort-family-stay/) — 2026-12-29
 

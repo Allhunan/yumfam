@@ -1,7 +1,7 @@
 ---
 title: "Maoshan Oriental Salt Lake City ¥599 (≈$85, was ¥988): 2 Nights + 3 Days of Unlimited Park Entry for 2 Adults + 1 Child"
 date: 2026-12-14
-draft: false
+draft: true
 location: "Shanju Inn, Oriental Salt Lake City, Maoshan, Jintan, Changzhou, Jiangsu"
 price: "from ¥599 (≈$85)"
 was_price: "¥988"

@@ -7,6 +7,9 @@ price: "from ¥499 (≈$69)"
 was_price: "¥899"
 valid_until: "2027-03-31"
 description: "Huizhou Yingfuxing Hotel from ¥499 (≈$69, was ¥899): 1 night in a garden balcony room (floor-to-ceiling windows, viewing balcony, bathtub) with breakfast for 2 adults + 2 kids under 1.4 m, a fruit-picking voucher and unlimited hotel hot-spring pools — or buy 1 get 1 for 2 nights with dinner included. Weekends, New Year and Spring Festival at no surcharge. Valid December 11, 2026 to March 31, 2027."
+hotel_rating: 4.3
+hotel_rating_count: 178
+hotel_rating_source: "Ctrip"
 cover:
   image: "https://img.xialv.com/uploads/2026/12/07/item_pic1796622166928785.jpeg?imageView2/1/w/1050/h/588"
   alt: "Huizhou Yingfuxing Hotel garden balcony room with Tonghu wetland views"
@@ -30,7 +33,17 @@ The hotel sits right on the Tonghu wetland greenway, with a lakeside path outsid
 
 ## What guests say
 
-No guest reviews for this hotel on the booking platform yet — this is a newly listed deal.
+**4.3/5 from 178 guest reviews.** Source: Ctrip guest reviews, checked 2027-01-01 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/23965944.html) (listed there as Huizhou Yingfuxing Hotel, Yingfuxing Commercial Building, Tonghu Country Garden Sci-Tech Town, Lilin Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room was good, clean and tidy, front-desk Xiao Zhou was helpful, overall a very good stay — will come again next time."
+>
+> — Ctrip guest "E2866****", 13 August 2026
+
+> "The hotel prepared welcome fruit, breakfast had plenty of variety, overall the stay was fine."
+>
+> — Ctrip guest "274254****", 8 October 2026
+
+There are no guest reviews for this deal on the booking platform yet.
 
 ## 📸 Photos
 

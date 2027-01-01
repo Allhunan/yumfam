@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Phoenix City Hotel ¥499 (≈$70): 1 Night + Breakfast & Dinner for 2 Adults + 1 Kid, No Weekend Surcharge"
 date: "2026-10-22"
-draft: "false"
+draft: true
 location: "Phoenix City, Zengcheng, Guangzhou, Guangdong"
 price: "¥499 (≈$70)"
 was_price: "¥1088"

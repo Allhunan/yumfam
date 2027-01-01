@@ -1,7 +1,7 @@
 ---
 title: "Wuyuan Mingyu Hotel — 1 Night by a 4A Scenic Area + Breakfast from ¥299 (≈$42)"
 date: 2026-10-09
-draft: false
+draft: true
 location: "Wuyuan, Jiangxi"
 price: "from ¥299 (≈$42)"
 was_price: "¥699"

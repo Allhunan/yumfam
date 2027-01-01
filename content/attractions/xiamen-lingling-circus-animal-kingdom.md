@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show"
 date: 2026-12-07
-draft: false
+draft: true
 location: "Lingling International Circus City, 366 Xingjin Road, Xinglin, Jimei, Xiamen"
 price: "from ¥159 (≈$22)"
 was_price: "¥240"

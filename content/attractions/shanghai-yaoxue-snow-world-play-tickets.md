@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Yaoxue Snow World Play Tickets — from ¥129 (≈$18), was ¥248"
 date: 2026-11-13
-draft: false
+draft: true
 location: "Lingang New Town, Pudong, Shanghai (Yaoxue Snow World, Hucheng Ring Road)"
 price: "¥129 (≈$18)"
 was_price: "¥248"

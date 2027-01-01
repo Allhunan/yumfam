@@ -1,7 +1,7 @@
 ---
 title: "Ningbo Xiangshan Banbianshan Guantang Resort — Seaside Stay + Seafood Dinner from ¥399 (≈$56)"
 date: 2026-10-31
-draft: false
+draft: true
 location: "Ningbo, Zhejiang"
 price: "from ¥399 (≈$56)"
 was_price: "¥699"

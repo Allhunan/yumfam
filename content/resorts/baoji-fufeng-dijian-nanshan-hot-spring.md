@@ -1,7 +1,7 @@
 ---
 title: "Fufeng Dijian Nanshan Hot Spring Hotel, Baoji — 5 Nights from ¥999 (≈$138), was ¥1,790, with 10 Hot-Spring Entries"
 date: 2026-11-16
-draft: false
+draft: true
 location: "Fufeng County, Baoji, Shaanxi (about 1.1 km from Famen Temple)"
 price: "¥999 (≈$138) for 5 nights"
 was_price: "¥1,790"

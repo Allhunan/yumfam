@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Langham Hotel from ¥699 (≈$97): 40㎡ Art-Hotel Room + Breakfast, No Weekend Surcharge"
 date: 2026-10-20
-draft: false
+draft: true
 location: "Huli, Xiamen (near Wanda Plaza)"
 price: "from ¥699 (≈$97)"
 was_price: "¥1,198"

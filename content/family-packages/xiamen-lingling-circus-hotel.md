@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Lingling Hotel — 1 Night + 2 Circus Tickets + Animal Kingdom Access, ¥599 (≈$84)"
 date: 2026-10-08
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥599 (≈$84)"
 was_price: "¥1,930"

@@ -2,7 +2,7 @@
 title: "Winter Family Picks 2026–27"
 date: 2026-11-08
 draft: false
-description: "Thirty-nine winter family deals — Harbin ice and snow, outdoor skiing, hot-spring escapes and indoor snow parks across China, from ¥59.9."
+description: "Twenty-six winter family deals — Harbin ice and snow, outdoor skiing, hot-spring escapes and indoor snow parks across China, from ¥59.9."
 ---
 
 Winter has arrived — Start of Winter fell on November 7 — and the ice season is about to get expensive: Harbin's Ice and Snow World is expected to open in late December, with its opening ceremony expected on January 5, 2027, and prices across the ice season typically rise from December 21. We checked every deal below against the live booking page on November 8, 2026: each one is still on sale, with the starting price, validity and inclusions exactly as listed. The outdoor-ski section below was checked the same way on November 17, 2026. The three hot-spring additions at the end of the hot-spring section were verified on sale on November 19, 2026, and the two further hot-spring additions there were verified on sale on November 20, 2026, and two more hot-spring additions on November 21, 2026, and two more hot-spring additions plus one indoor-snow addition were verified on sale on November 22, 2026, and one more hot-spring addition was verified on sale on November 23, 2026, and three more hot-spring additions plus one indoor-snow addition were verified on sale on November 25, 2026, and two more hot-spring additions were verified on sale on November 26, 2026, and two more hot-spring additions were verified on sale on November 27, 2026, and two more hot-spring additions were verified on sale on November 28, 2026, and one more hot-spring addition was verified on sale on November 29, 2026, and one more hot-spring addition was verified on sale on November 30, 2026. Book before the ice-season price rise, because prices and availability may change after December 21 — each deal's own booking validity is shown below.
@@ -61,28 +61,8 @@ A note on the four famous resorts first: we searched the booking platform for st
 <div><a href="/resorts/longyan-qingshui-tianyi-hot-spring-resort/"><strong>Longyan Qingshui Tianyi Hot Spring Resort — 1 Night from ¥299 (≈$42)</strong></a><br>annex mountain room with private tub, breakfast for two and unlimited access to 50+ hot-spring pools — 77% off. Valid Nov 5, 2026 – Jan 31, 2027.</div>
 </div>
 <div class="autumn-item">
-<a href="/resorts/huian-longgu-shanfang-hot-spring-suite/"><img src="https://img.xialv.com/uploads/2025/01/25/item_pic1737777866736542.jpeg?imageView2/1/w/1050/h/588" alt="Longgu Shanfang hot spring suite, Hui'an" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/huian-longgu-shanfang-hot-spring-suite/"><strong>Hui'an Longgu Shanfang Hot Spring Suite — ¥488 (≈$69)</strong></a><br>hot-spring suite for 2 adults + 2 kids with breakfast and hot-spring access. Valid through Dec 30, 2026.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/hangzhou-tianmu-dusit-thani-hot-spring/"><img src="https://img.xialv.com/uploads/2025/10/28/item_pic1761636787748649.jpeg?imageView2/1/w/1050/h/588" alt="Tianmu Dusit Thani Hotel — garden-view room" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/hangzhou-tianmu-dusit-thani-hot-spring/"><strong>Hangzhou Tianmu Dusit Thani — Garden-View Room from ¥599 (≈$84)</strong></a><br>1 night with breakfast and a private hot-spring soak in the Tianmu mountains. Valid through Dec 30, 2026.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/dongguan-sanzheng-banshan-hot-spring/"><img src="https://img.xialv.com/uploads/2025/05/12/item_pic_origin1747028950590136.jpeg?imageView2/1/w/1050/h/588" alt="Dongguan Sanzheng Banshan Hot Spring Hotel" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/dongguan-sanzheng-banshan-hot-spring/"><strong>Dongguan Sanzheng Banshan Hot Spring — from ¥699 (≈$97)</strong></a><br>garden room with breakfast, hot-spring water world and a no-power kids' playground — family tiers for 3 or 4. Valid through Dec 31, 2026.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/xiamen-shengzhixiang-hot-spring-resort/"><img src="https://img.xialv.com/uploads/2026/01/20/item_pic_origin1768890942188581.jpeg?imageView2/1/w/1050/h/588" alt="Xiamen Shengzhixiang Hot Spring Resort — hot spring pools" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/xiamen-shengzhixiang-hot-spring-resort/"><strong>Xiamen Shengzhixiang Hot Spring Resort — from ¥568 (≈$80)</strong></a><br>deluxe room for 1 night with breakfast and hot springs for 2 adults + 2 kids. Valid through Dec 31, 2026.</div>
-</div>
-<div class="autumn-item">
 <a href="/resorts/xiamen-sujia-puyue-double11-hot-spring-villa/"><img src="https://img.xialv.com/uploads/2025/01/22/item_pic1737538299184777.jpeg?imageView2/1/w/1050/h/588" alt="Xiamen Sujia Puyue private hot-spring villa" loading="lazy" referrerpolicy="no-referrer"></a>
 <div><a href="/resorts/xiamen-sujia-puyue-double11-hot-spring-villa/"><strong>Xiamen Sujia Puyue — Private Hot-Spring 3BR Villa from ¥578 (≈$81)</strong></a><br>a whole villa with its own hot-spring pool, plus a mahjong or KTV room, afternoon tea and farm fishing. Valid through Jan 24, 2027.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/xiamen-riyuegu-hot-spring-hotpot/"><img src="https://img.xialv.com/uploads/2025/02/26/item_pic1740572994798146.jpeg?imageView2/1/w/1050/h/588" alt="Riyuegu Hot Spring Resort, Xiamen — outdoor hot-spring pools" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/xiamen-riyuegu-hot-spring-hotpot/"><strong>Xiamen Riyuegu Hot Spring + Beef Hotpot — from ¥239 (≈$33)</strong></a><br>hot-spring day ticket plus a beef hotpot meal, one free child under 1.5 m per adult, a treasure hunt, sound-bowl meditation and a free shuttle from Dongfu metro station. Valid Nov 19 – Dec 31, 2026.</div>
 </div>
 <div class="autumn-item">
 <a href="/resorts/beijing-gubei-water-town-two-hotel-pass/"><img src="https://img.xialv.com/uploads/2025/03/14/item_pic_origin1741944746398580.jpeg?imageView2/1/w/1050/h/588" alt="Gubei Water Town — canals and grey-tiled roofs at dusk" loading="lazy" referrerpolicy="no-referrer"></a>
@@ -101,24 +81,12 @@ A note on the four famous resorts first: we searched the booking platform for st
 <div><a href="/resorts/zhangzhou-duoleng-hot-spring-hotel/"><strong>Zhangzhou Duoleng Hot Spring Hotel — 1 Night + Unlimited Hot Springs from ¥299 (≈$42)</strong></a><br>deluxe room with breakfast for 2 and unlimited hot-spring park entry for the whole stay — no weekend top-up, a metro ride from Xiamen. Valid Nov 19, 2026 – Jun 30, 2027.</div>
 </div>
 <div class="autumn-item">
-<a href="/attractions/longyan-tianzi-hot-spring-water-park/"><img src="https://img.xialv.com/uploads/2026/04/09/item_pic1775740415757510.jpeg?imageView2/1/w/1050/h/588" alt="Longyan Tianzi Hot Spring — forest hot-spring pools" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/attractions/longyan-tianzi-hot-spring-water-park/"><strong>Longyan Tianzi Hot Spring & Water Park — 1 Adult + 1 Kid from ¥128 (≈$18)</strong></a><br>day ticket for 1 adult + 1 kid covering 100+ forest hot-spring pools and the water park — buy and use the same day. Valid Apr 24 – Dec 31, 2026.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/jiashan-yunlanwan-hot-spring-hotel/"><img src="https://img.xialv.com/uploads/2024/12/17/item_pic1734415179841591.jpeg?imageView2/1/w/1050/h/588" alt="Jiashan Yunlanwan Hot Spring Hotel — hot-spring pools and resort gardens" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/jiashan-yunlanwan-hot-spring-hotel/"><strong>Jiashan Yunlanwan Hot Spring Hotel — 1 Night + Hot Springs from ¥659 (≈$92)</strong></a><br>deluxe room with breakfast for 2, hot-spring tickets, flower-sea park with a mini train and the building-block park, inside a 1,300-acre hot-spring resort. Valid Sep 19 – Dec 31, 2026.</div>
-</div>
-<div class="autumn-item">
 <a href="/resorts/nanjing-banyan-tree-garden-expo-resort/"><img src="https://img.xialv.com/uploads/2025/06/20/item_pic1750385585343168.jpeg?imageView2/1/w/1050/h/588" alt="Nanjing Banyan Tree Garden Expo — cliff-side rooms above the old quarry valley" loading="lazy" referrerpolicy="no-referrer"></a>
 <div><a href="/resorts/nanjing-banyan-tree-garden-expo-resort/"><strong>Nanjing Banyan Tree Garden Expo — 2 Nights in a Cliff Room with Private Hot Spring from ¥3,188 (≈$443)</strong></a><br>60㎡ cliff room carved into a former quarry, with breakfast for 2, a dining voucher, a private in-room hot spring and public pools, plus nature-park and Yangshan Stele tickets. Valid Oct 15, 2026 – Mar 31, 2027.</div>
 </div>
 <div class="autumn-item">
 <a href="/resorts/guangzhou-jinyezi-hot-spring-hotel/"><img src="https://img.xialv.com/uploads/2024/05/09/item_pic1715223578783898.jpeg?imageView2/1/w/1050/h/588" alt="Guangzhou Jinyezi Hot Spring Hotel — hot-spring pools in the forested Baishuizhai mountains" loading="lazy" referrerpolicy="no-referrer"></a>
 <div><a href="/resorts/guangzhou-jinyezi-hot-spring-hotel/"><strong>Guangzhou Jinyezi Hot Spring Hotel — 1 Night + Hot Springs from ¥399 (≈$55)</strong></a><br>garden-view room with breakfast for 2 adults + 2 kids, unlimited mountain hot springs, a kids' playground, a spring-water pool and sauna, beside the 4A Baishuizhai scenic area. Valid Nov 18, 2026 – Jan 31, 2027.</div>
-</div>
-<div class="autumn-item">
-<a href="/resorts/changtai-banyue-mountain-hot-spring-mansion/"><img src="https://img.xialv.com/uploads/2022/12/26/item_pic1672018574191940.jpeg?imageView2/1/w/1050/h/588" alt="Changtai Banyue Mountain Hot Spring — outdoor hot-spring pools in a forested valley" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/changtai-banyue-mountain-hot-spring-mansion/"><strong>Changtai Banyue Mountain Hot Spring Mansion — 50㎡ Room with Private Soak Pool from ¥799 (≈$111)</strong></a><br>private in-room hot-spring pool, breakfast and unlimited use of 50+ pools for 2 adults + 2 kids, about an hour from Xiamen. Valid through Dec 30, 2026.</div>
 </div>
 <div class="autumn-item">
 <a href="/resorts/huizhou-fuli-yangshenggu-hot-spring-villa/"><img src="https://img.xialv.com/uploads/2026/07/23/item_pic1784768700047324.jpeg?imageView2/1/w/1050/h/588" alt="Huizhou Fuli Yangshenggu hot-spring villa — private villa with its own hot-spring pool" loading="lazy" referrerpolicy="no-referrer"></a>
@@ -156,10 +124,6 @@ A note on the four famous resorts first: we searched the booking platform for st
 <a href="/resorts/foshan-sanshui-phoenix-hot-spring-hotel/"><img src="https://img.xialv.com/uploads/2025/11/27/item_pic1764212980037178.jpeg?imageView2/1/w/1050/h/588" alt="Foshan Sanshui Phoenix Hotel — forest hot springs" loading="lazy" referrerpolicy="no-referrer"></a>
 <div><a href="/resorts/foshan-sanshui-phoenix-hot-spring-hotel/"><strong>Foshan Sanshui Phoenix Hotel — Forest Hot Springs from ¥398 (≈$55)</strong></a><br>Forest hot-spring hotel by Nanhu Lake with unlimited soaks in medicinal pools, breakfast for 2 adults + 2 kids, and a hot pot tier. Valid Nov 27, 2026 – Feb 4, 2027, weekends and New Year at no extra charge.</div>
 </div>
-<div class="autumn-item">
-<a href="/resorts/zhangzhou-jintangwan-seaside-hot-spring/"><img src="https://img.xialv.com/uploads/2026/09/11/item_pic1789091597415199.jpeg?imageView2/1/w/1050/h/588" alt="Zhangzhou Jintangwan Seaside Hot Spring Resort — seawater hot-spring park" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/zhangzhou-jintangwan-seaside-hot-spring/"><strong>Zhangzhou Jintangwan Seaside Hot Spring — 1 Night for 2 Adults + 2 Kids from ¥499 (≈$69)</strong></a><br>seaside hot-spring resort in Yunxiao with breakfast for 2 adults + 2 kids under 1.2 m, unlimited seawater hot-spring park and a kids' playground — weekends at no extra charge. Valid Nov 11 – Dec 30, 2026.</div>
-</div>
 </div>
 
 ## Indoor snow parks
@@ -170,20 +134,8 @@ A note on the four famous resorts first: we searched the booking platform for st
 <div><a href="/resorts/tonglu-kaiyuan-senbo-snow-paradise/"><strong>Tonglu Kaiyuan Senbo Resort — Snow Park + Garden-View Room from ¥699 (≈$97)</strong></a><br>1 night with breakfast and 2 tickets to the brand-new Aoneng Snow World — ice slides, bumper cars on ice and a snowfall zone — or swap for the water park. Valid through Jun 30, 2027.</div>
 </div>
 <div class="autumn-item">
-<a href="/resorts/shanghai-snow-world-crowne-plaza/"><img src="https://img.xialv.com/uploads/2025/05/16/item_pic_origin1747375678330512.jpeg?imageView2/1/w/1050/h/588" alt="Shanghai Snow World Crowne Plaza — Snow Play Stay" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/resorts/shanghai-snow-world-crowne-plaza/"><strong>Shanghai Snow World Crowne Plaza — 2-Day Snow Play Stay for ¥999 (≈$138)</strong></a><br>stay beside the indoor snow park with snow-play access for the family. Valid through Dec 30, 2026.</div>
-</div>
-<div class="autumn-item">
-<a href="/family-packages/shanghai-lingang-ice-snow-mingcheng/"><img src="https://img.xialv.com/uploads/2024/10/21/item_pic1729498227062147.jpeg?imageView2/1/w/1050/h/588" alt="Shanghai Lingang Ice-Snow Mingcheng Hotel" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/family-packages/shanghai-lingang-ice-snow-mingcheng/"><strong>Shanghai Lingang Ice-Snow Mingcheng — Snow Play Package from ¥799 (≈$113)</strong></a><br>1 night with all-day snow-play and beginner ski options for two. Valid through Dec 30, 2026.</div>
-</div>
-<div class="autumn-item">
 <a href="/resorts/taicang-club-med-ski-resort-stay/"><img src="https://img.xialv.com/uploads/2024/12/06/item_pic1733468727262860.jpeg?imageView2/1/w/1050/h/588" alt="Club Med Taicang ski resort — indoor ski slopes at the Alps Snow World" loading="lazy" referrerpolicy="no-referrer"></a>
 <div><a href="/resorts/taicang-club-med-ski-resort-stay/"><strong>Taicang Club Med Ski Resort — 2 Nights + Ski Passes from ¥1,698 (≈$236)</strong></a><br>2 nights with breakfast for 2 adults + 1 child and beginner-slope ski passes inside the Alps Snow World indoor-ski complex, about an hour from Shanghai. Valid Nov 20, 2026 – Mar 31, 2027.</div>
-</div>
-<div class="autumn-item">
-<a href="/family-packages/shanghai-yaoxue-ski-hot-spring-duo/"><img src="https://img.xialv.com/uploads/2026/11/19/item_pic_origin1795073084212196.jpeg?imageView2/1/w/1050/h/588" alt="Shanghai Yaoxue Snow World — indoor ski slopes under a snow-covered mountain" loading="lazy" referrerpolicy="no-referrer"></a>
-<div><a href="/family-packages/shanghai-yaoxue-ski-hot-spring-duo/"><strong>Shanghai Yaoxue Ski + Hot Spring for Two — 4 Hours on All Slopes from ¥799 (≈$111)</strong></a><br>4-hour intermediate/advanced ski pass for two with gear included, plus hot-spring tickets for two next door. Weekdays ¥799, weekends ¥899. Valid Nov 21 – Dec 31, 2026.</div>
 </div>
 </div>
 

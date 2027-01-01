@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Marco Polo Weekday Buffet"
 date: 2026-12-01
-draft: false
+draft: true
 layout: "go"
 target_url: "https://m.xialv.com/xianlu/152197?a=union/b8v537pf"
 description: "Deal redirect page."

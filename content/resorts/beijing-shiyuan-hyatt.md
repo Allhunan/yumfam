@@ -1,7 +1,7 @@
 ---
 title: "Beijing Shiyuan Hyatt — 1 Night + Breakfast + Pick-3 Activity Pass from ¥699"
 date: 2026-10-04
-draft: false
+draft: true
 location: "Beijing (Yanqing)"
 price: "¥699–¥1,388 (≈$96–$191)"
 was_price: "¥1,938"

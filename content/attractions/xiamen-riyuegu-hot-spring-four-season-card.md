@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592"
 date: 2026-12-11
-draft: false
+draft: true
 location: "Riyuegu Hot Spring Resort, 1888–1889 Fulian Road, Haicang District, Xiamen"
 price: "¥199 (≈$28)"
 was_price: "¥592"

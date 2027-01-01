@@ -23,7 +23,17 @@ The hotel sits right on the Tonghu wetland greenway, with a lakeside path outsid
 
 ## What guests say
 
-No guest reviews for this hotel on the booking platform yet — this is a newly listed deal.
+**4.3/5 from 178 guest reviews.** Source: Ctrip guest reviews, checked 2027-01-01 — see the hotel on [Ctrip](https://hotels.ctrip.com/hotels/23965944.html) (listed there as Huizhou Yingfuxing Hotel, Yingfuxing Commercial Building, Tonghu Country Garden Sci-Tech Town, Lilin Town — the same hotel). The short excerpts below are from Ctrip guests who stayed at this same hotel, translated from Chinese; we take the first reviews shown, good or bad.
+
+> "The room was good, clean and tidy, front-desk Xiao Zhou was helpful, overall a very good stay — will come again next time."
+>
+> — Ctrip guest "E2866****", 13 August 2026
+
+> "The hotel prepared welcome fruit, breakfast had plenty of variety, overall the stay was fine."
+>
+> — Ctrip guest "274254****", 8 October 2026
+
+There are no guest reviews for this deal on the booking platform yet.
 
 ## 📸 Photos
 

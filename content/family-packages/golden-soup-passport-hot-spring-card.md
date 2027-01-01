@@ -1,7 +1,7 @@
 ---
 title: "“Golden Soup Passport” Hot-Spring Card ¥168 (≈$23): One Soak Each at 28 Hot Springs Across 9 Provinces"
 date: 2026-10-18
-draft: false
+draft: true
 location: "Nationwide — 9 provinces"
 price: "¥168 (≈$23)"
 was_price: "¥1969"

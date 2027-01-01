@@ -1,7 +1,7 @@
 ---
 title: "Ningde Baixiang Sanduao Hotel from ¥799 (≈$111): Lakeside Rooms, Two Meals & She Ethnic Dress-Up for the Kids"
 date: 2026-11-24
-draft: false
+draft: true
 location: "Dongqiao, Ningde, Fujian"
 price: "from ¥799 (≈$111)"
 was_price: "¥1,499"

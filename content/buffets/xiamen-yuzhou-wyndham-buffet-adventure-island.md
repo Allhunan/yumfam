@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Yuzhou Wyndham — Buffet + Adventure Island Play, 1 Adult + 1 Kid ¥198 (≈$28)"
 date: 2026-10-07
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥198 (≈$28)"
 was_price: "¥298"

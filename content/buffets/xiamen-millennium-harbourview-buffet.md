@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Millennium Harbourview Hotel — 1 Adult + 1 Kid Buffet ¥198 (≈$28), Weekends No Surcharge"
 date: 2026-10-16
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥128 (≈$18)"
 was_price: "¥255"

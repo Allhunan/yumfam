@@ -1,7 +1,7 @@
 ---
 title: "Foshan Metoo Sports Theme Park — 10,000㎡ Sci-Fi Play Arena: 1 Adult + 1 Kid 3-Hour Pass ¥188 (≈$26)"
 date: 2026-10-14
-draft: false
+draft: true
 location: "Foshan, Guangdong — Shunde (Lecong)"
 price: "from ¥138 (≈$19)"
 was_price: "¥198"

@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Riyuegu Hot Spring + Beef Hotpot from ¥239 (≈$33): Soak, Eat, and Bring a Child Free"
 date: 2026-11-19
-draft: false
+draft: true
 location: "Riyuegu Hot Spring Resort, No. 1888–1889 Fulian Road, Haicang District, Xiamen — free shuttle from Dongfu metro station"
 price: "from ¥239 (≈$33)"
 was_price: "¥348"

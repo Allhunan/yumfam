@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Extreme JUMP Trampoline Park — All-Day Play from ¥69 (≈$10), was ¥99"
 date: 2026-11-13
-draft: false
+draft: true
 location: "Kangqiao, Pudong, Shanghai (Kangshan Road)"
 price: "¥69 (≈$10)"
 was_price: "¥99"

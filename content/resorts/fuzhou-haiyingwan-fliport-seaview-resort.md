@@ -1,7 +1,7 @@
 ---
 title: "Fuzhou Haiyingwan Fliport Seaview Resort — Beach Stay from ¥538 (≈$76)"
 date: 2026-11-01
-draft: false
+draft: true
 location: "Fuzhou, Fujian"
 price: "from ¥538 (≈$76)"
 was_price: "¥1,128"

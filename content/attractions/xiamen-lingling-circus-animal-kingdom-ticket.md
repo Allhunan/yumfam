@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Lingling Circus City: Animal Kingdom Ticket ¥79 (≈$11) or Circus Show + Zoo ¥159 (≈$22)"
 date: 2026-11-11
-draft: false
+draft: true
 location: "Jimei District, Xiamen, Fujian"
 price: "¥79 (≈$11)"
 was_price: "¥140"

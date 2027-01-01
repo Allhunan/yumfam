@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Haichang Ocean Park Resort — 1 Night + 2-Day Unlimited Park Entry"
 date: 2026-10-01
-draft: false
+draft: true
 location: "Shanghai"
 price: "¥999 / night (≈$139)"
 was_price: "¥1,590"

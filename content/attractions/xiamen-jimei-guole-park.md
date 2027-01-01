@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)"
 date: 2026-11-28
-draft: false
+draft: true
 location: "Jimei Guole Park, No. 3535 Tongji South Road, Jimei, Xiamen"
 price: "from ¥179 (≈$25)"
 was_price: "¥668"

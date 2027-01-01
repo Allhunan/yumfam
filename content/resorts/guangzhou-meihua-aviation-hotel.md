@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Meihua Aviation Hotel from ¥539 (≈$76): Space-Capsule Family Rooms, Flight Simulators & Aerospace Museums"
 date: 2026-12-07
-draft: false
+draft: true
 location: "Meihua Aviation Theme Hotel, Huashan, Huadu, Guangzhou"
 price: "from ¥539 (≈$76)"
 was_price: "¥1,788"

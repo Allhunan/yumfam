@@ -1,7 +1,7 @@
 ---
 title: "Beijing Minmetals Narada (Xishan) — 6th Anniversary Family Package from ¥799 (≈$111)"
 date: 2026-10-07
-draft: false
+draft: true
 location: "Beijing (Xishan)"
 price: "from ¥799 (≈$111)"
 was_price: "¥1,688"

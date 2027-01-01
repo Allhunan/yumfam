@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest"
 date: 2026-12-06
-draft: false
+draft: true
 location: "Zhengjia Rainforest Botanical Garden, Grandview Mall, Tianhe, Guangzhou"
 price: "from ¥169 (≈$24)"
 was_price: "¥259"

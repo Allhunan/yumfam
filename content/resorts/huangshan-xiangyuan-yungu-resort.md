@@ -1,7 +1,7 @@
 ---
 title: "Huangshan Xiangyuan Yungu Resort — Stay Inside Huangshan Scenic Area + Hot Springs, from ¥730 (≈$103)"
 date: 2026-10-29
-draft: false
+draft: true
 location: "Huangshan, Anhui"
 price: "from ¥730 (≈$103)"
 was_price: "¥3,588"

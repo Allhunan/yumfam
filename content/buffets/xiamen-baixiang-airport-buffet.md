@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free"
 date: 2026-12-01
-draft: false
+draft: true
 location: "Baixiang Garden Hotel (Airport branch), 50 Xiangyun 1st Road, Gaoqi International Airport, Huli, Xiamen — inside the airport area"
 price: "¥108 (≈$15)"
 was_price: "¥168"

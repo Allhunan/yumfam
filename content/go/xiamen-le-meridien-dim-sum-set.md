@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Le Méridien Dim Sum Set"
 date: 2026-11-05
-draft: false
+draft: true
 layout: "go"
 target_url: "https://m.xialv.com/xianlu/153253?a=union/b8v537pf"
 description: "Deal redirect page."

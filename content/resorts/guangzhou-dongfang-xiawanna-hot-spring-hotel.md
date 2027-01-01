@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Dongfang Xiawanna Hot Spring Hotel — 1 Night for 2 Adults + 1 Child from ¥299 (≈$42), was ¥888"
 date: 2026-11-13
-draft: false
+draft: true
 location: "Conghua District, Guangzhou (Xiawanna Avenue, Taiping Town)"
 price: "¥299 (≈$42)"
 was_price: "¥888"

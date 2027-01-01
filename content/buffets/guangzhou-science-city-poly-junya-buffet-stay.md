@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Science City Poly Junya — 1 Night + Breakfast for 2 Adults + 2 Kids from ¥518 (≈$73); Buffet Tiers Fri–Sat"
 date: 2026-10-08
-draft: false
+draft: true
 location: "Guangzhou, Guangdong"
 price: "from ¥518 (≈$73)"
 was_price: "¥1,299"

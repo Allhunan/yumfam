@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Beijing Longtan Ice & Snow Building-Block Kingdom from ¥99 (≈$14): 28 Snow Rides, Unlimited Play](https://yumfam.com/attractions/beijing-longtan-ice-snow-building-block-kingdom/) — 2027-01-01
+
+- [Taicang Alps Snow World Night Ski Ticket ¥299 (≈$42): Unlimited Advanced Slopes + Ice Park, Gear Included](https://yumfam.com/attractions/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
+
 - [Xiamen Yujian Minnan New Year's Eve from ¥78 (≈$11): 1 Adult + 1 Child, 3 Party Zones Open Till 1am — New Year Jan 1–3 from ¥128](https://yumfam.com/attractions/xiamen-yujian-minnan-new-year-eve-tickets/) — 2026-12-28
 
 - [Beijing Shougang Qunming Lake Ice Park from ¥39 (≈$6): Entry + Unlimited Ice-Bike Skating on 50,000㎡ of Frozen Lake, Valid Dec 30 – Feb 4](https://yumfam.com/attractions/beijing-shougang-qunming-lake-ice-park-tickets/) — 2026-12-27
@@ -27,8 +31,6 @@
 
 - [Beijing Longtan Ice & Snow Brick Kingdom from ¥79 (≈$11): 28 Snow Activities Unlimited, Dec 24 – Jan 10](https://yumfam.com/attractions/beijing-longtan-ice-snow-brick-kingdom-2026/) — 2026-12-20
 
-- [Qingdao Sunac Land New Year's Eve Night Ticket ¥49.9 (≈$7): 10 Rides Unlimited, 16:00–24:00 on Dec 31](https://yumfam.com/attractions/qingdao-sunac-land-new-years-eve-night-ticket-2026/) — 2026-12-20
-
 - [Qingdao Sunac Land Christmas–New Year Ticket ¥89.9 (≈$13, was ¥158): 2 Consecutive Days, 10 Rides Unlimited](https://yumfam.com/attractions/qingdao-sunac-land-christmas-new-year-2-day-ticket/) — 2026-12-19
 
 - [Guangzhou Senba Treetop Adventure from ¥29.9 (≈$4, was ¥68): Christmas–New Year Courses for Kids & Families](https://yumfam.com/attractions/guangzhou-senba-treetop-adventure-christmas-new-year/) — 2026-12-18
@@ -45,45 +47,11 @@
 
 - [Shenzhen Nick Playtime Kids Ticket from ¥228 (≈$32): 1 Adult + 1 Child Weekday Pass with Kids' Meal](https://yumfam.com/attractions/shenzhen-nick-playtime-kids-ticket/) — 2026-12-11
 
-- [Xiamen Riyuegu Four-Season Hot Spring Card ¥199 (≈$28): One Soak Per Season for a Year, was ¥592](https://yumfam.com/attractions/xiamen-riyuegu-hot-spring-four-season-card/) — 2026-12-11
-
 - [Beijing Haidian Park Ice & Snow Carnival: All-Day Ticket from ¥59.9 (≈$8)](https://yumfam.com/attractions/beijing-haidian-park-ice-snow-carnival/) — 2026-12-09
-
-- [Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel](https://yumfam.com/attractions/guangzhou-zhengjia-polar-ocean-world/) — 2026-12-08
-
-- [Xiamen Lingling International Circus from ¥159 (≈$22): Animal Kingdom + Award-Winning Big Top Show](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom/) — 2026-12-07
-
-- [Guangzhou Zhengjia Rainforest Botanical Garden from ¥169 (≈$24): Parent-Child Ticket to a 15,000㎡ Indoor Rainforest](https://yumfam.com/attractions/guangzhou-zhengjia-rainforest-botanical-garden/) — 2026-12-06
-
-- [Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6](https://yumfam.com/attractions/qingdao-silk-road-show-tickets/) — 2026-12-06
 
 - [2027 Yangtze River Delta Annual Pass from ¥249 (≈$35): 200+ Attractions, Shows and Hotel Buffets for a Whole Year](https://yumfam.com/attractions/yangtze-river-delta-annual-pass-2027/) — 2026-12-04
 
-- [Xiamen Jimei Guole Park — 2 Adults + 2 Kids, 14 Activities from ¥179 (≈$25)](https://yumfam.com/attractions/xiamen-jimei-guole-park/) — 2026-11-28
-
-- [Longyan Tianzi Hot Spring & Water Park — 1 Adult + 1 Kid from ¥128 (≈$18)](https://yumfam.com/attractions/longyan-tianzi-hot-spring-water-park/) — 2026-11-21
-
 - [Shunde Changlu Holiday Park Family Ticket — ¥99 (≈$14) for 3 Days, was ¥350](https://yumfam.com/attractions/shunde-changlu-holiday-park-family-ticket/) — 2026-11-17
 
-- [Shanghai Extreme JUMP Trampoline Park — All-Day Play from ¥69 (≈$10), was ¥99](https://yumfam.com/attractions/shanghai-extreme-jump-trampoline-park/) — 2026-11-13
-
-- [Shanghai Yaoxue Snow World Play Tickets — from ¥129 (≈$18), was ¥248](https://yumfam.com/attractions/shanghai-yaoxue-snow-world-play-tickets/) — 2026-11-13
-
-- [Hangzhou Luyewan Forest Ranch — Family Play Ticket ¥39.90 (≈$6), 20 Activities + 4 Rides](https://yumfam.com/attractions/hangzhou-luyewan-forest-ranch/) — 2026-11-12
-
-- [Shanghai Yaoxue Snow World: Unlimited Skiing for Two + Hot Springs — ¥999 (≈$141)](https://yumfam.com/attractions/shanghai-yaoxue-snow-world-ski-double11/) — 2026-11-11
-
-- [Xiamen Lingling Circus City: Animal Kingdom Ticket ¥79 (≈$11) or Circus Show + Zoo ¥159 (≈$22)](https://yumfam.com/attractions/xiamen-lingling-circus-animal-kingdom-ticket/) — 2026-11-11
-
-- [Beijing Chocolate Museum from ¥29.9 (≈$4): Single Ticket with Stamp Booklet, was ¥198 — Family Ticket ¥198 with DIY](https://yumfam.com/attractions/beijing-chocolate-museum/) — 2026-11-08
-
-- [Paradox Museum Shanghai (The Bund) from ¥59 (≈$8): Single Ticket to 50+ Immersive Illusion Experiences, was ¥158](https://yumfam.com/attractions/shanghai-paradox-museum/) — 2026-11-08
-
 - [Suzhou Paradise Forest World Annual Pass from ¥365 (≈$51): 30+ Rides, Family Pass ¥798, Valid to Dec 2027](https://yumfam.com/attractions/suzhou-paradise-forest-world-annual-pass/) — 2026-11-08
-
-- [Beijing Bird Paradise Exploration Park from ¥59.9 (≈$8): Forest Bird Encounters in Wenyu River Park](https://yumfam.com/attractions/beijing-bird-paradise-exploration-park/) — 2026-11-06
-
-- [Hangzhou Koala Jungle Adventure from ¥99 (≈$14): Treetop Ropes Courses in the Forest at Senbo Resort](https://yumfam.com/attractions/hangzhou-koala-jungle-adventure/) — 2026-11-06
-
-- [Shanghai Trampoline Park (Bounce Town) from ¥39.9 (≈$6): All-Day Play for 1 Adult or 1 Adult + 1 Child](https://yumfam.com/attractions/shanghai-trampoline-park-tanli-town/) — 2026-11-06
 

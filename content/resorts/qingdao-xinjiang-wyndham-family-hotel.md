@@ -1,7 +1,7 @@
 ---
 title: "Qingdao Xinjiang Wyndham Hotel from ¥399 (≈$55): City-View Room + Hot Spring Vouchers + 50,000㎡ Pet Garden"
 date: 2026-11-04
-draft: false
+draft: true
 location: "Chengyang, Qingdao, Shandong"
 price: "from ¥399 (≈$55)"
 was_price: "¥999"

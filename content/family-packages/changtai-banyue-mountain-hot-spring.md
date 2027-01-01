@@ -1,7 +1,7 @@
 ---
 title: "Changtai Banyue Mountain Hot Spring — 1 Adult + 1 Child Ticket from ¥189 (≈$27), Any Day"
 date: 2026-10-12
-draft: false
+draft: true
 location: "Changtai, Zhangzhou, Fujian (~1 hour from Xiamen)"
 price: "¥189 (≈$27)"
 was_price: "¥399"

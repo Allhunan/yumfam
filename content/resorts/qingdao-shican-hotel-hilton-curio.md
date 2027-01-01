@@ -1,7 +1,7 @@
 ---
 title: "Qingdao Shican Hotel, Curio Collection by Hilton — 1 Night from ¥559 (≈$78), was ¥1,298"
 date: 2026-11-14
-draft: false
+draft: true
 location: "Sino-German Ecopark, West Coast New Area, Qingdao (under Longdou Mountain)"
 price: "¥559 (≈$78)"
 was_price: "¥1,298"

@@ -1,7 +1,7 @@
 ---
 title: "Dongguan San Zheng Banshan Hotel from ¥399 (≈$56): Garden Rooms, Buffet Meals & a Jungle Water Slide"
 date: 2026-11-07
-draft: false
+draft: true
 location: "Qiaotou, Dongguan, Guangdong"
 price: "from ¥399 (≈$56)"
 was_price: "¥999"

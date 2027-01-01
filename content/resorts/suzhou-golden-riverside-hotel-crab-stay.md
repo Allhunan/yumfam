@@ -1,7 +1,7 @@
 ---
 title: "Suzhou Golden Riverside Hotel from ¥398 (≈$55): Garden Room + Hairy Crab Pair + Kids' Park on Taihu Lake"
 date: 2026-11-03
-draft: false
+draft: true
 location: "Suzhou, Jiangsu"
 price: "from ¥398 (≈$55)"
 was_price: "¥599"

@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)"
 date: 2026-11-29
-draft: false
+draft: true
 location: "Tianyuan Hotel (Huandao Road Convention Centre branch), 1813 Huandao East Road, Siming, Xiamen — on the Huandao coastal road by the convention centre"
 price: "¥298 (≈$41)"
 was_price: "¥418"

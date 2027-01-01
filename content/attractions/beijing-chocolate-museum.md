@@ -1,7 +1,7 @@
 ---
 title: "Beijing Chocolate Museum from ¥29.9 (≈$4): Single Ticket with Stamp Booklet, was ¥198 — Family Ticket ¥198 with DIY"
 date: 2026-11-08
-draft: false
+draft: true
 location: "Xicheng District, Beijing"
 price: "from ¥29.9 (≈$4)"
 was_price: "¥198"

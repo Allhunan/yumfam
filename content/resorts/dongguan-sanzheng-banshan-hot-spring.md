@@ -1,7 +1,7 @@
 ---
 title: "Dongguan Sanzheng Banshan Hot Spring Resort: 2 Adults + 2 Kids from ¥699 (≈$97) — Hot Springs, Water World & New Kids Park"
 date: "2026-10-25"
-draft: "false"
+draft: true
 location: "Tangxia Sanzheng Banshan Hot Spring Hotel, 10 Yingbin Avenue, Tangxia Town, Dongguan, Guangdong (about 40 minutes' drive from Shenzhen, 10 minutes from Dongguan South railway station)"
 price: "from ¥699 (≈$97)"
 was_price: "¥1399"

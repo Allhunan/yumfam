@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228"
 date: 2026-12-11
-draft: false
+draft: true
 location: "Hyatt Regency Xiamen Wuyuan Bay, 1F Marketplace Café, Huli District, Xiamen"
 price: "¥99 (≈$14)"
 was_price: "¥228"

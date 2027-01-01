@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Brightland Kids' Play Park from ¥59 (≈$8): Dual-Park Card with Four Seasons Ice & Snow World"
 date: "2026-10-22"
-draft: "false"
+draft: true
 location: "Qingpu & Pudong, Shanghai"
 price: "from ¥59 (≈$8)"
 was_price: "¥80"

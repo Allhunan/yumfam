@@ -1,7 +1,7 @@
 ---
 title: "HNA Westin Guangzhou — 'Fish & Crab Feast' Buffet, 2 Adults + 2 Kids from ¥348"
 date: 2026-10-02
-draft: false
+draft: true
 location: "Guangzhou"
 price: "¥108–¥348 (≈$15–$48)"
 was_price: "¥209"

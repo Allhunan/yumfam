@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Zhengjia Polar Ocean World Family Ticket from ¥220 (≈$31): Mermaids, Belugas & a 360° Ocean Tunnel"
 date: 2026-12-08
-draft: false
+draft: true
 location: "Zhengjia Plaza (Grandview Mall), Tianhe, Guangzhou — 2nd & 3rd floors, west side"
 price: "from ¥220 (≈$31)"
 was_price: "¥339"

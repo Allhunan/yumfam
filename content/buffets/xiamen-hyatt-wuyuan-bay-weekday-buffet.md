@@ -1,7 +1,7 @@
 ---
 title: "Hyatt Regency Xiamen Wuyuan Bay Weekday Buffet — 1 Adult + 1 Kid Lunch ¥168 (≈$24)"
 date: 2026-10-10
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "¥168 (≈$24)"
 was_price: "¥228"

@@ -1,7 +1,7 @@
 ---
 title: "Xiamen InterContinental Seaview Hotel — Weekend 1 Adult + 1 Child Buffet from ¥158 (≈$22)"
 date: 2026-10-12
-draft: false
+draft: true
 location: "Xiamen, Fujian — Huandao Road"
 price: "¥158 (≈$22)"
 was_price: "¥262"

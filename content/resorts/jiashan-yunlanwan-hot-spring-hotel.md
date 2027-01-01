@@ -1,7 +1,7 @@
 ---
 title: "Jiashan Yunlanwan Hot Spring Hotel — 1 Night + Hot Springs from ¥659 (≈$92)"
 date: 2026-11-22
-draft: false
+draft: true
 location: "Yunlanwan Hot Spring Resort, No. 809 Wenquan Avenue, Dayun Town, Jiashan, Jiaxing, Zhejiang"
 price: "from ¥659 (≈$92)"
 was_price: "¥1,388"

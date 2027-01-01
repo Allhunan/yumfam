@@ -1,7 +1,7 @@
 ---
 title: "Zhangzhou Baixiang Yuanshan Hot Spring Hotel — Family Room from ¥799 (≈$113), was ¥1,999"
 date: 2026-10-13
-draft: false
+draft: true
 location: "Zhangzhou, Fujian"
 price: "¥799 (≈$113)"
 was_price: "¥1,999"

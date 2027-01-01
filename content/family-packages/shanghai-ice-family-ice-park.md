@@ -1,7 +1,7 @@
 ---
 title: "Shanghai ICE FAMILY Ice Park ¥61 (≈$8.50) for 2 Sessions: 90-Minute Skates at LaLaport Jinqiao"
 date: "2026-10-24"
-draft: "false"
+draft: true
 location: "ICE FAMILY (LaLaport), 4F, 738 Xinjinqiao Road, Jinqiao Economic & Technological Development Zone, Pudong, Shanghai"
 price: "¥61 (≈$8.50)"
 was_price: "¥200"

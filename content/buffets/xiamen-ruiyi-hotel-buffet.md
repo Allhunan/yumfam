@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Ruiyi Hotel Buffet from ¥184 (≈$26): 200+ Dishes with a Gulangyu View"
 date: 2026-12-01
-draft: false
+draft: true
 location: "Ruiyi Hotel (Swiss Grand Xiamen), 2F, 12 Lujiang Road, Siming, Xiamen — on the Lujiang waterfront by the ferry terminal, 10 minutes' walk from Zhongshan Road"
 price: "¥184 (≈$26)"
 was_price: "¥298"

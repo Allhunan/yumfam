@@ -1,7 +1,7 @@
 ---
 title: "Huizhou Yingfuxing Hotel: Garden Balcony Room from ¥399 (≈$55) — Weekends No Surcharge"
 date: "2026-10-26"
-draft: "false"
+draft: true
 location: "Huizhou Yingfuxing Hotel, Tonghu Country Garden Sci-Tech Town, Lilin Town, Huicheng District, Huizhou, Guangdong"
 price: "¥399 (≈$55) for 1 night"
 was_price: "¥799"

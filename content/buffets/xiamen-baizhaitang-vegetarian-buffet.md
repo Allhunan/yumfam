@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Baizhaitang Vegetarian Buffet — 1 Adult + 1 Kid ¥38.9 (≈$5.40): Hot Pot, Pizza & Desserts"
 date: 2026-12-01
-draft: false
+draft: true
 location: "Baizhaitang Vegetarian Buffet (Changsheng branch), 1F, Changsheng Building, 431 Changqing Road, Siming, Xiamen"
 price: "¥38.9 (≈$5.40)"
 was_price: "¥66"

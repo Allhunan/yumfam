@@ -1,7 +1,7 @@
 ---
 title: "Qiandaohu 3-Night All-Meals Stay from ¥239 (≈$33): JunTing Hotel by Central Lake"
 date: 2026-10-19
-draft: false
+draft: true
 location: "Qiandaohu (Thousand-Islet Lake), Hangzhou"
 price: "from ¥239 (≈$33)"
 was_price: "¥666"

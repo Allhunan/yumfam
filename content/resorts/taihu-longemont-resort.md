@@ -1,7 +1,7 @@
 ---
 title: "Taihu Longemont Resort — 1-Night Stay from ¥629 (≈$89) at Your Choice of 3 Themed Hotels + 2 Park Tickets"
 date: 2026-10-12
-draft: false
+draft: true
 location: "Huzhou (Changxing), Zhejiang — Taihu Lake resort area"
 price: "¥629 (≈$89)"
 was_price: "¥1,298"

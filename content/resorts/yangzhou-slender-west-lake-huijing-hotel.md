@@ -1,7 +1,7 @@
 ---
 title: "Yangzhou Slender West Lake Huijing Hotel — 2 Nights + 3 Buffet Meals a Day, from ¥579 (≈$82)"
 date: 2026-10-11
-draft: false
+draft: true
 location: "Yangzhou, Jiangsu"
 price: "¥579 (≈$82)"
 was_price: "¥399/night"

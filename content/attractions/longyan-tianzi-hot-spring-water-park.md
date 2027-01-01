@@ -1,7 +1,7 @@
 ---
 title: "Longyan Tianzi Hot Spring & Water Park — 1 Adult + 1 Kid from ¥128 (≈$18)"
 date: 2026-11-21
-draft: false
+draft: true
 location: "Tianzi Hot Spring Eco Tourism Area, No. 188 Jiantan, Yongding District, Longyan, Fujian"
 price: "from ¥128 (≈$18)"
 was_price: "¥288"

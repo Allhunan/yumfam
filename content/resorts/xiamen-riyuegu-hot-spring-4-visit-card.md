@@ -1,7 +1,7 @@
 ---
 title: "Riyuegu Hot Spring 4-Visit Card, Xiamen — ¥399 (≈$55) for 4 Visits, was ¥1,072"
 date: 2026-11-17
-draft: false
+draft: true
 location: "Haicang District, Xiamen, Fujian (free shuttle from Dongfu Metro Station)"
 price: "¥399 (≈$55) for 4 visits"
 was_price: "¥1,072"

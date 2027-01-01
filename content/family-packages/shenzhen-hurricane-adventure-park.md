@@ -1,7 +1,7 @@
 ---
 title: "Shenzhen Hurricane Adventure — Full-Sensory Immersive Park from ¥29.9 (≈$4)"
 date: 2026-10-31
-draft: false
+draft: true
 location: "Shenzhen, Guangdong"
 price: "from ¥29.9 (≈$4)"
 was_price: "¥88"

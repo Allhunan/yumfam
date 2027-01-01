@@ -1,7 +1,7 @@
 ---
 title: "Gubei Water Town Shuizhen Grand Hotel: 1 Night + Town Tickets + Hot Springs from ¥919 (≈$128)"
 date: "2026-10-26"
-draft: "false"
+draft: true
 location: "Shuizhen Grand Hotel, near the Gubei Water Town visitor centre, Miyun District, Beijing (about 2 hours' drive from central Beijing)"
 price: "¥919 (≈$128) for 1 night"
 was_price: "¥1120"

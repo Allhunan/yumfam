@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Langham Afternoon Tea Buffet from ¥128 (≈$18): 1 Adult + 1 Kid, Lunch or Dinner at Ming Court"
 date: 2026-12-04
-draft: false
+draft: true
 location: "Langham Xiamen, 4668 Xianyue Road, Huli District, Xiamen"
 price: "from ¥128 (≈$18)"
 was_price: "¥188"

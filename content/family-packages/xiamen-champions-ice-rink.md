@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Champions Ice Rink ¥148 (≈$21) for 2: 2 Hours on Xiamen's 1,600㎡ Olympic Real-Ice Sheet"
 date: "2026-10-24"
-draft: "false"
+draft: true
 location: "Champions Ice Rink, Zhonghua City South Zone 4F, 195 Siming South Road, Siming, Xiamen (Zhongshan Road commercial district)"
 price: "¥148 (≈$21)"
 was_price: "¥200"

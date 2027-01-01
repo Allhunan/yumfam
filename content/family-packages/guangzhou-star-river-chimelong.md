@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Star River Hotel — Near Chimelong, Buy-1-Get-1 2 Nights from ¥999"
 date: 2026-10-04
-draft: false
+draft: true
 location: "Guangzhou (Panyu)"
 price: "¥669–¥999 (≈$92–$138)"
 was_price: "¥1,288"

@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Shengzhixiang Hot Spring Resort — 1 Night + Unlimited Hot Springs for 2 Adults & 2 Kids, ¥568 (≈$80)"
 date: 2026-10-28
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥568 (≈$80)"
 was_price: "¥1,118"

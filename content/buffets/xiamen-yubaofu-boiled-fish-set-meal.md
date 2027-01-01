@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Yubaofu Boiled Live Fish Set Meal for 3–4 People — ¥138 (≈$19), Free Island-Wide Delivery"
 date: 2026-11-10
-draft: false
+draft: true
 location: "Siming District, Xiamen, Fujian"
 price: "¥138 (≈$19)"
 was_price: "¥269"

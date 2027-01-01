@@ -1,7 +1,7 @@
 ---
 title: "W Xiamen NINE Buffet from ¥158 (≈$22): German Food Theme Lunch or Dinner, 1 Adult + 1 Kid Under 1.4 m Free"
 date: 2026-11-08
-draft: false
+draft: true
 location: "Siming District, Xiamen, Fujian"
 price: "from ¥158 (≈$22)"
 was_price: "¥268"

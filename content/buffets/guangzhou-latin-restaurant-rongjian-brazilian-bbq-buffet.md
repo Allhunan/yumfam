@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba"
 date: 2026-12-02
-draft: false
+draft: true
 location: "Latin Restaurant, 3/F, Wing Kin Square (Rongjian Building), 29–31 Jianshe 6th Road, Yuexiu, Guangzhou"
 price: "from ¥106 (≈$15)"
 was_price: "¥138"

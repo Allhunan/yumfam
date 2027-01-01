@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Marco Polo Buffet from ¥178 (≈$25): Napoleon Pastry, Steamed Seafood & Sushi"
 date: 2026-12-01
-draft: false
+draft: true
 location: "Marco Polo Oriental Hotel Xiamen, 8 Jianye Road, Siming, Xiamen"
 price: "¥178 (≈$25)"
 was_price: "¥248"

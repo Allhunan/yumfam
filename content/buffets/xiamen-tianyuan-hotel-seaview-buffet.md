@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Tianyuan Hotel Seaview Buffet — from ¥158 (≈$22) per Adult (Kid under 1.2 m Free), was ¥208"
 date: 2026-10-13
-draft: false
+draft: true
 location: "Siming, Xiamen, Fujian"
 price: "from ¥158 (≈$22)"
 was_price: "¥208"

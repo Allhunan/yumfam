@@ -1,7 +1,7 @@
 ---
 title: "Tangcheng Yupin Hot Spring Hotel, Yongchun — 1 Night with Private Balcony Pool from ¥428 (≈$59), was ¥738"
 date: 2026-11-17
-draft: false
+draft: true
 location: "Yongchun County, Quanzhou, Fujian (about 15 minutes from the train station)"
 price: "¥428 (≈$59) for 1 night"
 was_price: "¥738"

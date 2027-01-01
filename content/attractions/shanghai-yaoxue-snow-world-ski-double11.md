@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Yaoxue Snow World: Unlimited Skiing for Two + Hot Springs — ¥999 (≈$141)"
 date: 2026-11-11
-draft: false
+draft: true
 location: "Lingang, Pudong New Area, Shanghai"
 price: "¥999 (≈$141)"
 was_price: "¥1,396"

@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Lingang Ice-Snow Mingcheng Hotel — 1 Night + 2 All-Day Snow-Play Tickets, ¥799 (≈$113)"
 date: 2026-10-08
-draft: false
+draft: true
 location: "Shanghai"
 price: "from ¥799 (≈$113)"
 was_price: "¥1,598"

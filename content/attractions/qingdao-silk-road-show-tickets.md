@@ -1,7 +1,7 @@
 ---
 title: "Qingdao Silk Road Eternal Love Show from ¥138 (≈$19): Adult Ticket with Free Entry for One Child Under 6"
 date: 2026-12-06
-draft: false
+draft: true
 location: "Silk Road Eternal Love Park, Jiaozhou, Qingdao, Shandong"
 price: "from ¥138 (≈$19)"
 was_price: "¥198"

@@ -1,7 +1,7 @@
 ---
 title: "Beijing Bird Paradise Exploration Park from ¥59.9 (≈$8): Forest Bird Encounters in Wenyu River Park"
 date: 2026-11-06
-draft: false
+draft: true
 location: "Chaoyang, Beijing"
 price: "from ¥59.9 (≈$8)"
 was_price: "¥129"

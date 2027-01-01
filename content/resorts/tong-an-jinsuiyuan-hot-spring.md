@@ -1,7 +1,7 @@
 ---
 title: "Tong'an Jinsuiyuan Hot Spring, Xiamen — ¥58 (≈$8) a Person, was ¥196"
 date: 2026-11-17
-draft: false
+draft: true
 location: "Tong'an District, Xiamen, Fujian (No. 398 Hongtang Road)"
 price: "¥58 (≈$8) per person"
 was_price: "¥196"

@@ -1,7 +1,7 @@
 ---
 title: "Zhangzhou Longjia Hot Spring Hotel — Private In-Room Hot Spring Stay from ¥558 (≈$78)"
 date: 2026-10-31
-draft: false
+draft: true
 location: "Zhangzhou, Fujian"
 price: "from ¥558 (≈$78)"
 was_price: "¥798"

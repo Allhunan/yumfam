@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Cave Adventure Park from ¥228 (≈$32): 1 Adult + 1 Child, 2.5 Hours Across 10 Cave Routes"
 date: 2026-11-05
-draft: false
+draft: true
 location: "Pazhou, Haizhu, Guangzhou, Guangdong"
 price: "from ¥228 (≈$32)"
 was_price: "¥318"

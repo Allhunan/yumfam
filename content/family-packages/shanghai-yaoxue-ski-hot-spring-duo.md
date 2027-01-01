@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Yaoxue Snow World Ski + Hot Spring for Two from ¥799 (≈$111): 4 Hours on All Slopes + Hot Spring Tickets"
 date: 2026-11-25
-draft: false
+draft: true
 location: "Lingang, Pudong, Shanghai — Yaoxue Snow World, Huchenghuan Road"
 price: "from ¥799 (≈$111)"
 was_price: "¥1,196"

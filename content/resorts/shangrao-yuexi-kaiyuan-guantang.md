@@ -1,7 +1,7 @@
 ---
 title: "Shangrao Yuexi Kaiyuan Guantang — Huizhou-Style Garden Resort by Lingshan Mountain, from ¥428 (≈$60)"
 date: 2026-10-29
-draft: false
+draft: true
 location: "Shangrao, Jiangxi"
 price: "from ¥428 (≈$60)"
 was_price: "¥1,386"

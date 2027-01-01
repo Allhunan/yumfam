@@ -1,7 +1,7 @@
 ---
 title: "Anxi Xihe Mountain Tea Resort — 4A Tea-Culture Park Stay + Breakfasts for 2 Adults & 2 Kids, from ¥299 (≈$42)"
 date: 2026-10-30
-draft: false
+draft: true
 location: "Anxi, Quanzhou, Fujian"
 price: "from ¥299 (≈$42)"
 was_price: "¥999"

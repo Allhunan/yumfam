@@ -1,7 +1,7 @@
 ---
 title: "Beijing Xiangshan Family Hotel — 2-Night All-Inclusive Package ¥1,098 (≈$155), was ¥3,936"
 date: 2026-10-15
-draft: false
+draft: true
 location: "Beijing Century Jinyuan Xiangshan Business Travel Hotel — Haidian, Beijing (350 m from Xiangshan metro station)"
 price: "from ¥599 (≈$85)"
 was_price: "¥1,896"

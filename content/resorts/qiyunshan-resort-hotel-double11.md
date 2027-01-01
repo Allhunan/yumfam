@@ -1,7 +1,7 @@
 ---
 title: "Qiyun Mountain Resort Hotel — Double 11 Deal: 1 Night + Scenic Combo from ¥369 (≈$52)"
 date: 2026-10-30
-draft: false
+draft: true
 location: "Huangshan, Anhui"
 price: "from ¥369 (≈$52)"
 was_price: "¥1,199"

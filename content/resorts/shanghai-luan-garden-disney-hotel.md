@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Luan Garden Hotel — 2 Nights from ¥548 (≈$76), Free Disney Shuttle"
 date: 2026-10-07
-draft: false
+draft: true
 location: "Shanghai (near Disney)"
 price: "from ¥279 (≈$39)"
 was_price: "¥699"

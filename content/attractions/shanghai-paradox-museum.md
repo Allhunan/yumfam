@@ -1,7 +1,7 @@
 ---
 title: "Paradox Museum Shanghai (The Bund) from ¥59 (≈$8): Single Ticket to 50+ Immersive Illusion Experiences, was ¥158"
 date: 2026-11-08
-draft: false
+draft: true
 location: "The Bund, Huangpu, Shanghai"
 price: "from ¥59 (≈$8)"
 was_price: "¥158"

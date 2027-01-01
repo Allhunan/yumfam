@@ -1,7 +1,7 @@
 ---
 title: "Guangzhou Aoyuan Sheraton — Korean-Themed Buffet Dinner, 2 Adults + 2 Kids ¥368 (≈$51)"
 date: 2026-10-07
-draft: false
+draft: true
 location: "Guangzhou (Panyu)"
 price: "from ¥78 (≈$11)"
 was_price: "¥664 (2A2C)"

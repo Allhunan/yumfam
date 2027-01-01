@@ -1,7 +1,7 @@
 ---
 title: "Shankouling Village Resort near Hefei — from ¥369 (≈$51) a Night incl. Breakfast, Noodles & Afternoon Tea, was ¥1,388"
 date: 2026-11-18
-draft: false
+draft: true
 location: "Shankouling Village, Changlinhe Town, Feidong County, Hefei, Anhui — about 1 hour from central Hefei"
 price: "from ¥369 (≈$51) a night"
 was_price: "¥1,388"

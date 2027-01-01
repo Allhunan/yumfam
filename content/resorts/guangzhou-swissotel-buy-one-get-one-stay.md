@@ -1,7 +1,7 @@
 ---
 title: "Swissôtel Guangzhou ¥899 (≈$127, was ¥2,188): Buy One Night Get One Free + Breakfast, or Stay with Seafood Buffet Dinner"
 date: 2026-12-13
-draft: false
+draft: true
 location: "Swissôtel Guangzhou (Accor), 1961 Huaguan Road, Tianhe District, Guangzhou"
 price: "¥899 (≈$127)"
 was_price: "¥2,188"

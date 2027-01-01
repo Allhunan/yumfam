@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Hilton Garden Inn Luniao — Forest Retreat with Rafting from ¥499 (≈$69)"
 date: 2026-10-06
-draft: false
+draft: true
 location: "Hangzhou (Yuhang, Luniao)"
 price: "from ¥499 (≈$69)"
 was_price: "¥1099"

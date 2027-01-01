@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Le Méridien Cantonese Dim Sum Set from ¥138 (≈$19): 10 Dishes for Two, Weekends at No Extra Charge"
 date: 2026-11-05
-draft: false
+draft: true
 location: "Huli, Xiamen, Fujian"
 price: "from ¥138 (≈$19)"
 was_price: "¥168"

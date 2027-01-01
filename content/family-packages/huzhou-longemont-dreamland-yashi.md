@@ -1,7 +1,7 @@
 ---
 title: "Huzhou Longemont Dreamland — Theme-Park Hotel Stay from ¥479 (≈$67)"
 date: 2026-10-06
-draft: false
+draft: true
 location: "Huzhou (Taihu, Changxing)"
 price: "from ¥479 (≈$67)"
 was_price: "¥798"

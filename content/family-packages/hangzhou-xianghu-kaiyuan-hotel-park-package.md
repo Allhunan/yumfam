@@ -1,7 +1,7 @@
 ---
 title: "Hangzhou Xianghu Kaiyuan Grand Hotel + Theme-Park Bundles from ¥499 (≈$70)"
 date: 2026-10-15
-draft: false
+draft: true
 location: "Xianghu National Tourist Resort — Xiaoshan, Hangzhou"
 price: "from ¥499 (≈$70)"
 was_price: "¥2,188"

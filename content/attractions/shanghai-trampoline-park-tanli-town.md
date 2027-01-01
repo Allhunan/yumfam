@@ -1,7 +1,7 @@
 ---
 title: "Shanghai Trampoline Park (Bounce Town) from ¥39.9 (≈$6): All-Day Play for 1 Adult or 1 Adult + 1 Child"
 date: 2026-11-06
-draft: false
+draft: true
 location: "Jiading, Shanghai"
 price: "from ¥39.9 (≈$6)"
 was_price: "¥159"

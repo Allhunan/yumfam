@@ -1,7 +1,7 @@
 ---
 title: "Hefei Yuanxiao'ao Magic Bookstore — 1,500㎡ Immersive Kids' Wonderland from ¥79 (≈$11)"
 date: 2026-10-30
-draft: false
+draft: true
 location: "Hefei, Anhui"
 price: "from ¥79 (≈$11)"
 was_price: "¥199"

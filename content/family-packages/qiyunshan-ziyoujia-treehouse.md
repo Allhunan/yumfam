@@ -1,7 +1,7 @@
 ---
 title: "Qiyun Mountain Ziyoujia Treehouse World — Sleep in a Treehouse + Full Scenic Ticket Pack, from ¥699 (≈$98)"
 date: 2026-10-29
-draft: false
+draft: true
 location: "Huangshan (Qiyun Mountain), Anhui"
 price: "from ¥699 (≈$98)"
 was_price: "¥2,599"

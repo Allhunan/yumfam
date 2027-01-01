@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Renaissance Hotel Saturday Dinner Buffet: 1 Adult + 1 Kid ¥178 (≈$25) — Hairy Crab Season"
 date: "2026-10-26"
-draft: "false"
+draft: true
 location: "Xiamen Renaissance Hotel, 66 Guanbin Road, Tong'an District, Xiamen, Fujian"
 price: "¥178 (≈$25) for 1 adult + 1 child"
 was_price: "¥298"

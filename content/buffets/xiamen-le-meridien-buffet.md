@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid"
 date: 2026-12-04
-draft: false
+draft: true
 location: "Xiamen Le Méridien Hotel, No. 6-13 Nanshan Guanjun Road, Huli District, Xiamen"
 price: "from ¥176 (≈$25)"
 was_price: "¥298"

@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Guangzhou HNA Westin Hotpot Buffet from ¥188 (≈$26): 1 Adult + 1 Child Lunch, No Holiday Surcharge](https://yumfam.com/buffets/guangzhou-hna-westin-hotpot-buffet-2027/) — 2027-01-01
+
 - [Xiamen Marriott Tong'an Dinner Buffet from ¥178 (≈$25): 1 Adult + 1 Child Under 1.4m, Fri–Sun, No New Year Surcharge](https://yumfam.com/buffets/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31
 
 - [Guangzhou Crowne Plaza Central Family Buffet from ¥168 (≈$24): 2 Adults + 2 Kids Lunch ¥289, Dinner ¥389 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
@@ -21,8 +23,6 @@
 
 - [Xiamen Portman Seven Star Bay Buffet ¥199 (≈$28, was ¥298): 1 Adult + 1 Kid, Valid to Mar 2027](https://yumfam.com/buffets/xiamen-portman-seven-star-bay-buffet-2027/) — 2026-12-12
 
-- [Xiamen Hyatt Wuyuan Bay Buffet Lunch ¥99 (≈$14): 1 Adult + 1 Kid Under 6, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekend-buffet-lunch/) — 2026-12-11
-
 - [Xiamen Baixiang Portman Candlelight Dinner for Two from ¥378 (≈$52): Ribeye, Grilled Squid & Wine by the Bay](https://yumfam.com/buffets/xiamen-baixiang-portman-candlelight-dinner/) — 2026-12-10
 
 - [Fuzhou Westin Zhiwei Noodle Semi-Buffet Lunch from ¥48 (≈$7): Weekday Noodles, Afternoon Tea & Min-Style Set](https://yumfam.com/buffets/fuzhou-westin-zhiwei-noodle-semi-buffet-lunch/) — 2026-12-08
@@ -33,27 +33,11 @@
 
 - [Xiamen Hotel Weekend Buffet from ¥118 (≈$17): Lunch or Dinner for 1 Adult + 1 Kid in a Garden Hotel](https://yumfam.com/buffets/xiamen-hotel-weekend-buffet/) — 2026-12-05
 
-- [Xiamen Langham Afternoon Tea Buffet from ¥128 (≈$18): 1 Adult + 1 Kid, Lunch or Dinner at Ming Court](https://yumfam.com/buffets/xiamen-langham-afternoon-tea-buffet/) — 2026-12-04
-
-- [Xiamen Le Méridien Weekend Buffet from ¥176 (≈$25): Lunch or Dinner for 1 Adult + 1 Kid](https://yumfam.com/buffets/xiamen-le-meridien-buffet/) — 2026-12-04
-
-- [Guangzhou Latin Restaurant (Rongjian) Brazilian BBQ Buffet from ¥106 (≈$15): 30+ Roast Meats, 100+ Dishes, Live Samba](https://yumfam.com/buffets/guangzhou-latin-restaurant-rongjian-brazilian-bbq-buffet/) — 2026-12-02
-
-- [Xiamen Baixiang Airport Hotel Buffet from ¥108 (≈$15): Lunch or Dinner + Dim Sum, Kids Eat Free](https://yumfam.com/buffets/xiamen-baixiang-airport-buffet/) — 2026-12-01
-
-- [Xiamen Baizhaitang Vegetarian Buffet — 1 Adult + 1 Kid ¥38.9 (≈$5.40): Hot Pot, Pizza & Desserts](https://yumfam.com/buffets/xiamen-baizhaitang-vegetarian-buffet/) — 2026-12-01
-
-- [Xiamen Marco Polo Buffet from ¥178 (≈$25): Napoleon Pastry, Steamed Seafood & Sushi](https://yumfam.com/buffets/xiamen-marco-polo-weekday-buffet/) — 2026-12-01
-
-- [Xiamen Ruiyi Hotel Buffet from ¥184 (≈$26): 200+ Dishes with a Gulangyu View](https://yumfam.com/buffets/xiamen-ruiyi-hotel-buffet/) — 2026-12-01
-
 - [Xiamen Shangri-La Dim-Sum Buffet from ¥128 (≈$18): 9th-Anniversary Deal with an 8-Visit Pass & Peking Duck](https://yumfam.com/buffets/xiamen-shangri-la-dim-sum-buffet/) — 2026-11-30
 
 - [Xiamen Kempinski Afternoon Tea Buffet — Around 120 Dishes from ¥148 (≈$21)](https://yumfam.com/buffets/xiamen-kempinski-afternoon-tea-buffet/) — 2026-11-29
 
 - [Xiamen Sheraton — 1 Adult + 1 Kid Buffet ¥128 (≈$18), Weekends & Holidays](https://yumfam.com/buffets/xiamen-sheraton-buffet-weekend/) — 2026-11-29
-
-- [Xiamen Tianyuan Hotel Buffet — 2 Adults + 2 Kids Lunch ¥298 (≈$41)](https://yumfam.com/buffets/xiamen-tianyuan-hotel-buffet/) — 2026-11-29
 
 - [Shenzhen Greater China Sheraton Buffet — Lunch for 1 Adult + 1 Child from ¥138 (≈$19)](https://yumfam.com/buffets/shenzhen-greater-china-sheraton-buffet/) — 2026-11-28
 
@@ -71,12 +55,6 @@
 
 - [Xiamen Jingmin Centre Hotel Weekend Buffet — 5-Visit Family Card ¥699 (≈$99)](https://yumfam.com/buffets/xiamen-jingmin-centre-buffet-card/) — 2026-11-12
 
-- [Xiamen Yubaofu Boiled Live Fish Set Meal for 3–4 People — ¥138 (≈$19), Free Island-Wide Delivery](https://yumfam.com/buffets/xiamen-yubaofu-boiled-fish-set-meal/) — 2026-11-10
-
-- [W Xiamen NINE Buffet from ¥158 (≈$22): German Food Theme Lunch or Dinner, 1 Adult + 1 Kid Under 1.4 m Free](https://yumfam.com/buffets/xiamen-w-hotel-nine-german-buffet/) — 2026-11-08
-
-- [Xiamen Le Méridien Cantonese Dim Sum Set from ¥138 (≈$19): 10 Dishes for Two, Weekends at No Extra Charge](https://yumfam.com/buffets/xiamen-le-meridien-dim-sum-set/) — 2026-11-05
-
 - [Xiamen Marco Polo Napoleon Pastry from ¥68 (≈$9): 2 Signature Slices or a 1-Pound Cake, Weekends at No Extra Charge](https://yumfam.com/buffets/xiamen-marco-polo-napoleon-pastry/) — 2026-11-05
 
 - [Xiamen SM voco Hotel Weekend Buffet from ¥178 (≈$25): 1 Adult + 1 Child Lunch or Dinner at the 'Shan' Restaurant](https://yumfam.com/buffets/xiamen-sm-voco-weekend-buffet/) — 2026-11-03
@@ -87,39 +65,15 @@
 
 - [Xiamen Xianglu International Hotel Buffet — Chaoshan Beef Hotpot Feast, ¥108 (≈$15)](https://yumfam.com/buffets/xiamen-xianglu-international-buffet/) — 2026-10-28
 
-- [Xiamen Renaissance Hotel Saturday Dinner Buffet: 1 Adult + 1 Kid ¥178 (≈$25) — Hairy Crab Season](https://yumfam.com/buffets/xiamen-renaissance-saturday-dinner-buffet/) — 2026-10-26
-
-- [Xiamen Le Méridien Hotel Buffet 4-Visit Card ¥598 (≈$84) for 1 Adult + 1 Kid: Lunch or Dinner + Hairy Crab + 600㎡ Kids' Playground](https://yumfam.com/buffets/xiamen-le-meridien-buffet-card-4visit/) — 2026-10-24
-
 - [Xiamen Marco Polo Hotel Buffet Lunch ¥148 (≈$21) for 1 Adult + 1 Kid: Famous Napoleon Cake, Steamed Seafood & Grill Stations](https://yumfam.com/buffets/xiamen-marco-polo-family-buffet-lunch/) — 2026-10-24
 
 - [Xiamen Marco Polo Buffet — ¥138 (≈$19)/Person: Steamed Seafood, Unlimited Sashimi & the Famous Napoleon Pastry](https://yumfam.com/buffets/xiamen-marco-polo-oriental-buffet/) — 2026-10-23
 
 - [Xiamen Haiyue Shanzhuang — 5-Visit Buffet Pass from ¥666 (≈$93): Lunch or Dinner, Weekends OK](https://yumfam.com/buffets/xiamen-haiyue-shanzhuang-buffet-pass/) — 2026-10-16
 
-- [Xiamen Millennium Harbourview Hotel — 1 Adult + 1 Kid Buffet ¥198 (≈$28), Weekends No Surcharge](https://yumfam.com/buffets/xiamen-millennium-harbourview-buffet/) — 2026-10-16
-
 - [Foshan Marriott Zhen Chu — Dinner Buffet from ¥279 (≈$39) for 1 Adult + 1 Kid (Wed/Thu/Sun)](https://yumfam.com/buffets/foshan-marriott-zhenchu-dinner-buffet/) — 2026-10-14
 
 - [Hyatt Regency Xiamen Wuyuan Bay Family Lunch — ¥119 (≈$17) for 1 Adult + 1 Kid, was ¥228](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-119-family-lunch/) — 2026-10-13
 
-- [Xiamen Tianyuan Hotel Seaview Buffet — from ¥158 (≈$22) per Adult (Kid under 1.2 m Free), was ¥208](https://yumfam.com/buffets/xiamen-tianyuan-hotel-seaview-buffet/) — 2026-10-13
-
-- [Xiamen InterContinental Seaview Hotel — Weekend 1 Adult + 1 Child Buffet from ¥158 (≈$22)](https://yumfam.com/buffets/xiamen-intercontinental-seaview-buffet/) — 2026-10-12
-
-- [Hyatt Regency Xiamen Wuyuan Bay Weekday Buffet — 1 Adult + 1 Kid Lunch ¥168 (≈$24)](https://yumfam.com/buffets/xiamen-hyatt-wuyuan-bay-weekday-buffet/) — 2026-10-10
-
-- [Xiamen 'Southeast Asia Food Festival' Weekend Buffet, from ¥108 (≈$15) — Free Hairy Crab](https://yumfam.com/buffets/xiamen-southeast-asia-food-festival-buffet/) — 2026-10-10
-
-- [Guangzhou Science City Poly Junya — 1 Night + Breakfast for 2 Adults + 2 Kids from ¥518 (≈$73); Buffet Tiers Fri–Sat](https://yumfam.com/buffets/guangzhou-science-city-poly-junya-buffet-stay/) — 2026-10-08
-
-- [Guangzhou Aoyuan Sheraton — Korean-Themed Buffet Dinner, 2 Adults + 2 Kids ¥368 (≈$51)](https://yumfam.com/buffets/guangzhou-aoyuan-sheraton-korean-buffet/) — 2026-10-07
-
-- [Xiamen Yuzhou Wyndham — Buffet + Adventure Island Play, 1 Adult + 1 Kid ¥198 (≈$28)](https://yumfam.com/buffets/xiamen-yuzhou-wyndham-buffet-adventure-island/) — 2026-10-07
-
-- [Guangzhou DoubleTree by Hilton — Seafood Hotpot Buffet from ¥188](https://yumfam.com/buffets/guangzhou-doubletree-seafood-hotpot-buffet/) — 2026-10-05
-
 - [Xiamen Beihaiwan — 'Crayfish Festival' Buffet, 1 Adult + 1 Kid from ¥118 (+ Free Playground Ticket)](https://yumfam.com/buffets/beihaiwan-crayfish-buffet/) — 2026-10-03
-
-- [HNA Westin Guangzhou — 'Fish & Crab Feast' Buffet, 2 Adults + 2 Kids from ¥348](https://yumfam.com/buffets/hna-westin-guangzhou-buffet/) — 2026-10-02
 

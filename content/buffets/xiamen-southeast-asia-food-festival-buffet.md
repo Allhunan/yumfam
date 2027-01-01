@@ -1,7 +1,7 @@
 ---
 title: "Xiamen 'Southeast Asia Food Festival' Weekend Buffet, from ¥108 (≈$15) — Free Hairy Crab"
 date: 2026-10-10
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥108 (≈$15)"
 was_price: "¥198"

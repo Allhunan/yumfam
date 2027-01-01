@@ -1,7 +1,7 @@
 ---
 title: "Xiamen Shengzhixiang Hot Spring Day Tickets — Single ¥99.9 (≈$14) or Family Ticket ¥198 (≈$28)"
 date: 2026-10-30
-draft: false
+draft: true
 location: "Xiamen, Fujian"
 price: "from ¥99.9 (≈$14)"
 was_price: "¥198"
