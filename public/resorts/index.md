@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/resorts/
 
 
+- [Dongshan Yuehua Hotel from ¥1,088 (≈$153): 2 Sea-View Nights, or 1 Night + Seafood Buffet Dinner](https://yumfam.com/resorts/dongshan-yuehua-hotel-sea-view-stay/) — 2027-01-02
+
+- [Lianzhou Wyndham Hot Spring Resort ¥698 (≈$98): 1 Night + Unlimited Outdoor Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/lianzhou-wyndham-hot-spring-resort/) — 2027-01-02
+
 - [Gulangyu Gulang Villa Hotel from ¥499 (≈$70): Beachfront Room + Breakfast for 2, Free Pier Shuttle](https://yumfam.com/resorts/gulangyu-gulang-villa-hotel-beach-stay/) — 2027-01-01
 
 - [Foshan Xiqiao Mountain Hampton by Hilton ¥499 (≈$70): Garden Room, Breakfast for 2 Adults + 2 Kids & a Choice of Meal, Cable Car or Treetop Adventure — No New Year Surcharge](https://yumfam.com/resorts/foshan-xiqiaoshan-hampton-new-year-stay/) — 2026-12-31

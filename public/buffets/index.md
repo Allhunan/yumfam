@@ -3,6 +3,8 @@
 - URL: https://yumfam.com/buffets/
 
 
+- [Xiamen Wuyuan Shuxiang Hotel Weekend Buffet Lunch from ¥148 (≈$21) for 1 Adult + 1 Child](https://yumfam.com/buffets/xiamen-wuyuan-shuxiang-weekend-buffet/) — 2027-01-02
+
 - [Guangzhou HNA Westin Hotpot Buffet from ¥188 (≈$26): 1 Adult + 1 Child Lunch, No Holiday Surcharge](https://yumfam.com/buffets/guangzhou-hna-westin-hotpot-buffet-2027/) — 2027-01-01
 
 - [Xiamen Marriott Tong'an Dinner Buffet from ¥178 (≈$25): 1 Adult + 1 Child Under 1.4m, Fri–Sun, No New Year Surcharge](https://yumfam.com/buffets/xiamen-marriott-tongan-dinner-buffet-new-year/) — 2026-12-31

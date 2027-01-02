@@ -5,6 +5,26 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 ## Latest
 
 
+- [xiamen wuyuan shuxiang weekend buffet](https://yumfam.com/go/xiamen-wuyuan-shuxiang-weekend-buffet/) — 2027-01-02
+
+- [Xiamen Wuyuan Shuxiang Hotel Weekend Buffet Lunch from ¥148 (≈$21) for 1 Adult + 1 Child](https://yumfam.com/buffets/xiamen-wuyuan-shuxiang-weekend-buffet/) — 2027-01-02
+
+- [Shanghai Linhai Snow Garden ¥29.9 (≈$4): All-Day Snow Play, Slides & Egg Hunt in Pudong](https://yumfam.com/attractions/shanghai-linhai-snow-garden/) — 2027-01-02
+
+- [shanghai linhai snow garden](https://yumfam.com/go/shanghai-linhai-snow-garden/) — 2027-01-02
+
+- [Qingdao Sports Town Ski Season from ¥39.9 (≈$6): Skiing, Snow Play & 4 Kids' Parks](https://yumfam.com/attractions/qingdao-sports-town-ski-season/) — 2027-01-02
+
+- [qingdao sports town ski season](https://yumfam.com/go/qingdao-sports-town-ski-season/) — 2027-01-02
+
+- [Lianzhou Wyndham Hot Spring Resort ¥698 (≈$98): 1 Night + Unlimited Outdoor Hot Springs for 2 Adults + 2 Kids](https://yumfam.com/resorts/lianzhou-wyndham-hot-spring-resort/) — 2027-01-02
+
+- [lianzhou wyndham hot spring resort](https://yumfam.com/go/lianzhou-wyndham-hot-spring-resort/) — 2027-01-02
+
+- [dongshan yuehua hotel sea view stay](https://yumfam.com/go/dongshan-yuehua-hotel-sea-view-stay/) — 2027-01-02
+
+- [Dongshan Yuehua Hotel from ¥1,088 (≈$153): 2 Sea-View Nights, or 1 Night + Seafood Buffet Dinner](https://yumfam.com/resorts/dongshan-yuehua-hotel-sea-view-stay/) — 2027-01-02
+
 - [Taicang Alps Snow World Night Ski Ticket ¥299 (≈$42): Unlimited Advanced Slopes + Ice Park, Gear Included](https://yumfam.com/attractions/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
 
 - [taicang alps snow world night ski ticket](https://yumfam.com/go/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
@@ -44,24 +64,4 @@ YumFam — Family-friendly hotel buffet guides and resort deals across China, in
 - [Anji Yunyue Resort Ski Stay from ¥399 (≈$56): Mountain-View Balcony Room, Breakfast & Guanyintang Ski Passes for 2](https://yumfam.com/family-packages/anji-yunyue-resort-guanyintang-ski-stay/) — 2026-12-31
 
 - [anji yunyue resort guanyintang ski stay](https://yumfam.com/go/anji-yunyue-resort-guanyintang-ski-stay/) — 2026-12-31
-
-- [qingyuan lianzhou ramada yao hot spring stay](https://yumfam.com/go/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
-
-- [Qingyuan Lianzhou Ramada Resort from ¥448 (≈$63): Yao Hot Spring, Luoshen Valley Tickets & Breakfast — New Year Tiers from ¥698](https://yumfam.com/resorts/qingyuan-lianzhou-ramada-yao-hot-spring-stay/) — 2026-12-30
-
-- [qingyuan fogang xilegu new year hot spring stay](https://yumfam.com/go/qingyuan-fogang-xilegu-new-year-hot-spring-stay/) — 2026-12-30
-
-- [Qingyuan Fogang Xilegu Hot Spring from ¥388 (≈$55): New Year's Eve Music Festival Tiers from ¥568, Phoenix Hot Spring & Kids' Park](https://yumfam.com/resorts/qingyuan-fogang-xilegu-new-year-hot-spring-stay/) — 2026-12-30
-
-- [gubei water town new year two hotel stay](https://yumfam.com/go/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
-
-- [Gubei Water Town New Year Stay ¥1,088 (≈$153): Zhiguang or William Edgar Hotel, Town Tickets, Night Great Wall or Dinner & Hot Spring](https://yumfam.com/resorts/gubei-water-town-new-year-two-hotel-stay/) — 2026-12-30
-
-- [guangzhou nansha lingnan oriental lantern fair stay](https://yumfam.com/go/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
-
-- [Guangzhou Nansha Lingnan Oriental Hotel from ¥499 (≈$70): Lantern Fair Tickets, Kids' Park & Infinity Pool — New Year No Surcharge](https://yumfam.com/resorts/guangzhou-nansha-lingnan-oriental-lantern-fair-stay/) — 2026-12-30
-
-- [Guangzhou Crowne Plaza Central Family Buffet from ¥168 (≈$24): 2 Adults + 2 Kids Lunch ¥289, Dinner ¥389 — New Year & Spring Festival Included](https://yumfam.com/buffets/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
-
-- [guangzhou crowne plaza central family buffet 2027](https://yumfam.com/go/guangzhou-crowne-plaza-central-family-buffet-2027/) — 2026-12-30
 

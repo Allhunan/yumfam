@@ -1,7 +1,7 @@
 ---
 title: "Qiandaohu Powei Yiqu Resort from ¥299 (≈$42)/Night with 3 Daily Meals — Autumn 4-Night Bundle ¥699"
 date: "2026-10-23"
-draft: "false"
+draft: true
 location: "Alpha City, Pearl Peninsula, Qiandaohu, Hangzhou, Zhejiang"
 price: "¥299 (≈$42) per night with meals"
 was_price: "¥899"

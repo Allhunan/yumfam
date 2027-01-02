@@ -53,8 +53,6 @@
 
 - [Rizhao Senbo Resort: Seaside Family Stay from ¥599 (≈$83) — Weekends & New Year No Surcharge](https://yumfam.com/family-packages/rizhao-senbo-resort/) — 2026-10-26
 
-- [Qiandaohu Powei Yiqu Resort from ¥299 (≈$42)/Night with 3 Daily Meals — Autumn 4-Night Bundle ¥699](https://yumfam.com/family-packages/qiandaohu-powei-yiqu-resort/) — 2026-10-23
-
 - [Suzhou Gulliver Parent-Child Resort Hotel from ¥399 (≈$56): Themed Room + Breakfast + Petting Zoo & Indoor Kids' Park](https://yumfam.com/family-packages/suzhou-gulliver-parent-child-resort/) — 2026-10-23
 
 - [Disney 100 Years of Wonder Exhibition — China Premiere in Beijing (from ¥108)](https://yumfam.com/family-packages/disney-100-years-exhibition-beijing/) — 2026-10-20

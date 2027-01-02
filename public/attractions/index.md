@@ -3,6 +3,10 @@
 - URL: https://yumfam.com/attractions/
 
 
+- [Qingdao Sports Town Ski Season from ¥39.9 (≈$6): Skiing, Snow Play & 4 Kids' Parks](https://yumfam.com/attractions/qingdao-sports-town-ski-season/) — 2027-01-02
+
+- [Shanghai Linhai Snow Garden ¥29.9 (≈$4): All-Day Snow Play, Slides & Egg Hunt in Pudong](https://yumfam.com/attractions/shanghai-linhai-snow-garden/) — 2027-01-02
+
 - [Beijing Longtan Ice & Snow Building-Block Kingdom from ¥99 (≈$14): 28 Snow Rides, Unlimited Play](https://yumfam.com/attractions/beijing-longtan-ice-snow-building-block-kingdom/) — 2027-01-01
 
 - [Taicang Alps Snow World Night Ski Ticket ¥299 (≈$42): Unlimited Advanced Slopes + Ice Park, Gear Included](https://yumfam.com/attractions/taicang-alps-snow-world-night-ski-ticket/) — 2027-01-01
